@@ -491,7 +491,7 @@ function newestSoldFirst(list: Property[]): Property[] {
   return list.map((p) => (p.status === "sold" ? sold.shift()! : p));
 }
 const publishedTime = (p: Property) => Date.parse(p.publishedAt) || 0;
-/** Novinky (posledních 30 dní) jdou dopředu, nejnovější první; ostatní drží pořadí z adminu. */
+/** Novinky (posledních 14 dní) jdou dopředu, nejnovější první; ostatní drží pořadí z adminu. */
 function newFirst(a: Property, b: Property) {
   const aNew = isNewListing(a);
   const bNew = isNewListing(b);

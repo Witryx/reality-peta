@@ -1,6 +1,5 @@
 import { SiteText } from "@/components/SiteText";
-import { useEffect, useMemo, useState } from "react";
-import { WheelGesturesPlugin } from "embla-carousel-wheel-gestures";
+import { useEffect, useState } from "react";
 import type { Property } from "@/data/types";
 import { PropertyCard } from "./PropertyCard";
 import {
@@ -13,8 +12,6 @@ import {
 
 export function PropertyCarousel({ properties }: { properties: Property[] }) {
   const [reducedMotion, setReducedMotion] = useState(false);
-  // Dvouprstý posun na touchpadu / vodorovné kolečko myši.
-  const plugins = useMemo(() => [WheelGesturesPlugin()], []);
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -38,15 +35,7 @@ export function PropertyCarousel({ properties }: { properties: Property[] }) {
       className="relative mt-10 min-w-0"
       aria-label="Aktuální nemovitosti"
       aria-roledescription="listovatelná nabídka"
-      // dragFree: nabídku jde chytit a táhnout plynule, zastaví se tam, kde ji pustíš.
-      opts={{
-        align: "start",
-        slidesToScroll: 1,
-        dragFree: true,
-        containScroll: "trimSnaps",
-        duration: reducedMotion ? 0 : 25,
-      }}
-      plugins={plugins}
+      opts={{ align: "start", slidesToScroll: 1, duration: reducedMotion ? 0 : 25 }}
     >
       <CarouselContent className="-ml-6">
         {

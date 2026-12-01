@@ -3635,6 +3635,19 @@
 .compact-grid::-webkit-scrollbar {
   display: none;
 }
+@media (pointer: fine) {
+  .compact-grid {
+    cursor: grab;
+  }
+}
+.compact-grid.is-dragging {
+  scroll-snap-type: none;
+  cursor: grabbing;
+  user-select: none;
+}
+.compact-grid.is-dragging * {
+  cursor: grabbing;
+}
 .compact-grid > .compact-card {
   flex: 0 0 46%;
   scroll-snap-align: start;
