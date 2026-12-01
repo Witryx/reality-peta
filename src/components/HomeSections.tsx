@@ -18,6 +18,7 @@ import { useSiteConfig, useWebsiteImageHidden } from "@/lib/website-context";
 import { SiteText } from "./SiteText";
 import { PropertyCard } from "./PropertyCard";
 import { DesertSides } from "./DesertSides";
+import { attachDragScroll } from "@/hooks/use-drag-scroll";
 import { SiteImage } from "./SiteImage";
 import { egyptPhoto } from "@/data/website-image-defaults";
 
@@ -104,42 +105,7 @@ export function CompactPropertyGrid({
     window.addEventListener("resize", measure);
     const hold = () => (pausedUntil.current = Date.now() + 6000);
     // Myší jde řadu chytit a táhnout (prst a touchpad posouvají řadu nativně).
-    let drag: { x: number; left: number; moved: boolean } | null = null;
-    let suppressClick = false;
-    const onDown = (e: PointerEvent) => {
-      if (e.pointerType !== "mouse" || e.button !== 0) return;
-      drag = { x: e.clientX, left: node.scrollLeft, moved: false };
-    };
-    const onMove = (e: PointerEvent) => {
-      if (!drag) return;
-      const dx = e.clientX - drag.x;
-      if (!drag.moved && Math.abs(dx) < 6) return;
-      if (!drag.moved) {
-        drag.moved = true;
-        node.classList.add("is-dragging");
-      }
-      pausedUntil.current = Date.now() + 8000;
-      node.scrollLeft = drag.left - dx;
-      e.preventDefault();
-    };
-    const onUp = () => {
-      if (!drag) return;
-      suppressClick = drag.moved;
-      drag = null;
-      node.classList.remove("is-dragging");
-    };
-    const onClick = (e: MouseEvent) => {
-      if (!suppressClick) return;
-      suppressClick = false;
-      e.preventDefault();
-      e.stopPropagation();
-    };
-    const noNativeDrag = (e: DragEvent) => e.preventDefault();
-    node.addEventListener("pointerdown", onDown);
-    window.addEventListener("pointermove", onMove);
-    window.addEventListener("pointerup", onUp);
-    node.addEventListener("click", onClick, true);
-    node.addEventListener("dragstart", noNativeDrag);
+    const detachDrag = attachDragScroll(node, () => (pausedUntil.current = Date.now() + 8000));
     const events = ["pointerdown", "pointerenter", "wheel", "focusin", "touchstart"] as const;
     events.forEach((e) => node.addEventListener(e, hold, { passive: true }));
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -158,11 +124,7 @@ export function CompactPropertyGrid({
       node.removeEventListener("scroll", measure);
       window.removeEventListener("resize", measure);
       events.forEach((e) => node.removeEventListener(e, hold));
-      node.removeEventListener("pointerdown", onDown);
-      window.removeEventListener("pointermove", onMove);
-      window.removeEventListener("pointerup", onUp);
-      node.removeEventListener("click", onClick, true);
-      node.removeEventListener("dragstart", noNativeDrag);
+      detachDrag();
     };
   }, []);
   if (!properties.length) return null;

@@ -1,6 +1,7 @@
 import { SiteText } from "@/components/SiteText";
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { attachDragScroll } from "@/hooks/use-drag-scroll";
 import { processSteps, services, testimonials } from "@/data/content";
 import { aboutStory } from "@/data/about-copy";
 import {
@@ -14,17 +15,9 @@ import {
 } from "lucide-react";
 import { LeadForm } from "./LeadForm";
 import { ContactLinks } from "./ContactLinks";
-import { Plus, ArrowUpRight } from "lucide-react";
+import { Plus, ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
 import { GoogleRating } from "./GoogleRating";
-import {
-  type CarouselApi,
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "./ui/carousel";
 
 export function SectionHead({
   eyebrow,
@@ -135,56 +128,69 @@ export function ProcessList({ journey = false }: { journey?: boolean }) {
 }
 
 /**
- * Client references: they move on by themselves every 5 seconds and can be browsed with
- * the arrows or by swiping. A manual step pauses the automatic one for 10 seconds.
+ * Client references in a horizontal rail like the homepage offers: they move on by themselves
+ * every 6 seconds and can be dragged with the mouse, swiped, scrolled with a touchpad or
+ * browsed with the arrows. Any manual move pauses the automatic one for 10 seconds.
  */
 export function Testimonials() {
-  const [reducedMotion, setReducedMotion] = useState(false);
-  const [api, setApi] = useState<CarouselApi>();
+  const rail = useRef<HTMLDivElement>(null);
+  const pausedUntil = useRef(0);
+  const [edges, setEdges] = useState({ prev: false, next: true });
+  const step = (dir: 1 | -1) => {
+    const node = rail.current;
+    if (!node) return;
+    pausedUntil.current = Date.now() + 10000;
+    const card = node.firstElementChild as HTMLElement | null;
+    node.scrollBy({ left: dir * ((card?.offsetWidth ?? 320) + 18), behavior: "smooth" });
+  };
   useEffect(() => {
-    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const update = () => setReducedMotion(media.matches);
-    update();
-    media.addEventListener("change", update);
-    return () => media.removeEventListener("change", update);
-  }, []);
-  useEffect(() => {
-    if (!api || reducedMotion) return;
-    let pausedUntil = 0;
-    const hold = () => (pausedUntil = Date.now() + 10000);
-    api.on("pointerDown", hold);
-    const root = api.rootNode().closest(".testimonials-carousel");
-    root?.addEventListener("click", hold);
-    root?.addEventListener("focusin", hold);
-    const timer = window.setInterval(() => {
-      if (Date.now() < pausedUntil || document.hidden) return;
-      api.scrollNext();
-    }, 5000);
+    const node = rail.current;
+    if (!node) return;
+    const hold = () => (pausedUntil.current = Date.now() + 10000);
+    const measure = () => {
+      const max = node.scrollWidth - node.clientWidth;
+      setEdges({ prev: node.scrollLeft > 4, next: node.scrollLeft < max - 4 });
+    };
+    measure();
+    node.addEventListener("scroll", measure, { passive: true });
+    window.addEventListener("resize", measure);
+    const events = ["pointerdown", "pointerenter", "wheel", "focusin", "touchstart"] as const;
+    events.forEach((e) => node.addEventListener(e, hold, { passive: true }));
+    const detachDrag = attachDragScroll(node, hold);
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const timer = reduced
+      ? 0
+      : window.setInterval(() => {
+          if (Date.now() < pausedUntil.current || document.hidden) return;
+          if (node.scrollWidth <= node.clientWidth + 2) return;
+          const card = node.firstElementChild as HTMLElement | null;
+          const atEnd = node.scrollLeft + node.clientWidth >= node.scrollWidth - 4;
+          node.scrollTo({
+            left: atEnd ? 0 : node.scrollLeft + (card?.offsetWidth ?? 320) + 18,
+            behavior: "smooth",
+          });
+        }, 6000);
     return () => {
       window.clearInterval(timer);
-      api.off("pointerDown", hold);
-      root?.removeEventListener("click", hold);
-      root?.removeEventListener("focusin", hold);
+      node.removeEventListener("scroll", measure);
+      window.removeEventListener("resize", measure);
+      events.forEach((e) => node.removeEventListener(e, hold));
+      detachDrag();
     };
-  }, [api, reducedMotion]);
+  }, []);
   return (
     <>
       <GoogleRating />
-      <Carousel
+      <div
         className="testimonials-carousel mt-10 min-w-0"
+        role="region"
         aria-label="Reference klientů"
-        setApi={setApi}
-        opts={{
-          align: "start",
-          loop: true,
-          duration: reducedMotion ? 0 : 25,
-        }}
       >
-        <CarouselContent>
+        <div ref={rail} className="compact-grid testimonial-rail">
           {testimonials.map((t, index) => (
-            <CarouselItem
-              key={t.name}
-              className="md:basis-1/2 lg:basis-[42%]"
+            <div
+              key={"title" in t ? t.title : t.name}
+              className="testimonial-item"
               aria-label={`${index + 1} z ${testimonials.length}`}
             >
               {"kind" in t && t.kind === "case" ? (
@@ -202,22 +208,15 @@ export function Testimonials() {
                     <span className="font-semibold">
                       <SiteText>{t.context}</SiteText>
                     </span>
-                    <span className="block text-muted-foreground">
-                      <SiteText>{`Klient: ${t.name}`}</SiteText>
-                    </span>
                   </figcaption>
                 </figure>
               ) : (
                 <figure className="flex h-full flex-col rounded-lg bg-card p-6 shadow-soft sm:p-8">
                   <div className="mb-4 flex items-center gap-2" aria-label="Hodnocení 5 z 5">
                     <span className="flex text-review-star" aria-hidden="true">
-                      {
-                        <SiteText>
-                          {Array.from({ length: 5 }).map((_, i) => (
-                            <Star key={i} className="h-4 w-4 fill-current" />
-                          ))}
-                        </SiteText>
-                      }
+                      {Array.from({ length: 5 }).map((_, i) => (
+                        <Star key={i} className="h-4 w-4 fill-current" />
+                      ))}
                     </span>
                     <span className="text-sm font-semibold">5/5</span>
                   </div>
@@ -237,22 +236,34 @@ export function Testimonials() {
                   </figcaption>
                 </figure>
               )}
-            </CarouselItem>
+            </div>
           ))}
-        </CarouselContent>
+        </div>
         <div className="mt-5 flex justify-end gap-2">
-          <CarouselPrevious
-            className="static size-11 translate-y-0 bg-card"
+          <Button
+            variant="outline"
+            size="icon"
+            className="size-11 bg-card disabled:opacity-40"
+            onClick={() => step(-1)}
+            disabled={!edges.prev}
             aria-label="Předchozí reference"
             title="Předchozí reference"
-          />
-          <CarouselNext
-            className="static size-11 translate-y-0 bg-card"
+          >
+            <ArrowLeft className="h-4 w-4" />
+          </Button>
+          <Button
+            variant="outline"
+            size="icon"
+            className="size-11 bg-card disabled:opacity-40"
+            onClick={() => step(1)}
+            disabled={!edges.next}
             aria-label="Další reference"
             title="Další reference"
-          />
+          >
+            <ArrowRight className="h-4 w-4" />
+          </Button>
         </div>
-      </Carousel>
+      </div>
     </>
   );
 }

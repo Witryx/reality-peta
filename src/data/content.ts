@@ -74,12 +74,31 @@ export const processSteps = [
   },
 ];
 
-/** Skutečné reference klientů (jen se souhlasem). */
-export const testimonials = [
+/**
+ * Skutečné reference klientů z Google profilu „Petr Pavlát - reality“ (texty beze změn, jen
+ * u dlouhých souvislý výběr). Jména zkrácena na iniciálu příjmení. `kind: "case"` je karta
+ * „Z praxe“ – vlastní slova makléře, ne recenze.
+ */
+type Review = { name: string; context: string; text: string; isDemo: false };
+type CaseCard = {
+  kind: "case";
+  name?: string;
+  title: string;
+  context: string;
+  text: string;
+  isDemo: false;
+};
+export const testimonials: (Review | CaseCard)[] = [
   {
     name: "Dan K.",
     context: "Koupě bytu pro rodinu",
     text: "Pan Pavlát jedná rychle, dovedl značně stlačit prodejní cenu, a tak jsme díky němu nakonec koupili byt v lepší lokalitě, než jsme původně zamýšleli.",
+    isDemo: false,
+  },
+  {
+    name: "Qido K.",
+    context: "Prodej bytu za 14 dní",
+    text: "Kvalitní pomoc s prodejem a řešením všech náležitostí spojených s prodejem nemovitosti, rychlé a férové jednání, mohu vřele doporučit. Prodávat sám a nervovat se s tím za to určitě nestojí.",
     isDemo: false,
   },
   {
@@ -89,9 +108,100 @@ export const testimonials = [
     isDemo: false,
   },
   {
-    name: "Qido K.",
-    context: "Prodej bytu za 14 dní",
-    text: "Kvalitní pomoc s prodejem a řešením všech náležitostí spojených s prodejem nemovitosti, rychlé a férové jednání, mohu vřele doporučit. Prodávat sám a nervovat se s tím za to určitě nestojí.",
+    name: "Aleš P.",
+    context: "Recenze na Googlu",
+    text: "Pan Pavlát je velmi milý, pečlivý a ochotný člověk, se kterým se nám dobře komunikovalo. Vždy nás vyslechl a vyhověl nám v tom, co jsme potřebovali. Včas a dopodrobna nás informoval o všech záležitostech.",
+    isDemo: false,
+  },
+  {
+    name: "Martin F.",
+    context: "Právně složitější prodej",
+    text: "Dokončili jsme prodej s p. Pavlátem. Tím, že se jednalo o právně i administrativně složitější obchod, bych chtěl dát pozitivní recenzi, že vše dopadlo dobře. Děkuji.",
+    isDemo: false,
+  },
+  {
+    name: "Miloš S.",
+    context: "Koupě nemovitosti v zahraničí",
+    text: "Se službami jsem byl velmi spokojen, hlavně byl zajištěn kompletní servis při koupi nemovitosti v zahraničí + nadstandardní služby. S čímkoli jsme se na něj obrátili, okamžitě byla zajištěna pomoc.",
+    isDemo: false,
+  },
+  {
+    name: "Jaroslava K.",
+    context: "Prodej části domu",
+    text: "Jsem velice spokojená s panem Pavlátem při prodeji části domu. Přes veškeré překážky s vlastníky domu má trpělivost. Moc mu za spolupráci děkuji.",
+    isDemo: false,
+  },
+  {
+    kind: "case",
+    title: "Spoluvlastnický podíl: férově a doložitelně",
+    context: "Prodej spoluvlastnického podílu",
+    text: "Podíl vždy nejdřív nabídnu k odkupu ostatním spoluvlastníkům, i s potřebnými podklady. Každý krok mám písemně zdokumentovaný. Ne vždy se všichni dohodnou – i tehdy ale můj klient může podíl prodat a postup zůstává korektní.",
+    isDemo: false,
+  },
+  {
+    name: "Denisa H.",
+    context: "Recenze na Googlu",
+    text: "Velmi oceňuji jeho přístup, který byl nejen odborný, ale také osobní. Bylo vidět, že mu záleží na spokojenosti klienta a že jeho práce není jen o uzavření obchodu, ale o vytvoření dlouhodobé spokojenosti.",
+    isDemo: false,
+  },
+  {
+    name: "Tomáš S.",
+    context: "Prodej nemovitosti",
+    text: "S panem Pavlátem mám za stranu prodávající jen velmi pozitivní zkušenost. Celý prodej proběhl rychle a bez komplikací. Přístup pana Pavláta je profesionální a jeho služby doporučuji.",
+    isDemo: false,
+  },
+  {
+    name: "Linda",
+    context: "Recenze na Googlu",
+    text: "Se vším nám trpělivě pomáhal, vše srozumitelně vysvětlil a vždy byl připraven poradit. Oceňujeme jeho profesionální, vstřícný a chápavý přístup.",
+    isDemo: false,
+  },
+  {
+    name: "Erika N.",
+    context: "Pomoc i s rekonstrukcí",
+    text: "Pan Pavlát byl moc ochotný, sehnal mi firmu na rekonstrukci nemovitosti. Celou dobu trvání rekonstrukce pečlivě dohlížel, aby rekonstrukce proběhla v pořádku.",
+    isDemo: false,
+  },
+  {
+    name: "Jan J.",
+    context: "Recenze na Googlu",
+    text: "Skvělý přístup, velké nasazení, dobrá komunikace s druhou stranou, umí i slevy, to se vždycky hodí. Jistota a spolehlivost.",
+    isDemo: false,
+  },
+  {
+    name: "Kateřina B.",
+    context: "Recenze na Googlu",
+    text: "Oceňuji upřímné jednání, individuální přístup a rychlé jednání. Jste moje první volba!",
+    isDemo: false,
+  },
+  {
+    name: "Nura A.",
+    context: "Recenze na Googlu",
+    text: "Pan Petr Pavlát byl velmi profesionální, ochotný a spolehlivý. Celý proces proběhl hladce díky jeho skvělé komunikaci a přístupu. Mohu jen doporučit!",
+    isDemo: false,
+  },
+  {
+    name: "Tomáš K.",
+    context: "Recenze na Googlu",
+    text: "Skvělé služby, profesionální a rychlý makléř.",
+    isDemo: false,
+  },
+  {
+    name: "Lenka M.",
+    context: "Recenze na Googlu",
+    text: "Super, nejlepší z nejlepších.",
+    isDemo: false,
+  },
+  {
+    name: "Šárka D.",
+    context: "Recenze na Googlu",
+    text: "Služby pana Petra Pavláta vřele doporučuji.",
+    isDemo: false,
+  },
+  {
+    name: "Barbora S.",
+    context: "Recenze na Googlu",
+    text: "Perfektní služby, doporučuji.",
     isDemo: false,
   },
 ];

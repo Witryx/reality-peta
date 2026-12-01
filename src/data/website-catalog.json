@@ -708,6 +708,21 @@
     "groups": ["Nabídka"]
   },
   {
+    "key": "text_ad0a8872",
+    "default": "V této kategorii teď nic není.",
+    "groups": ["Nabídka"]
+  },
+  {
+    "key": "text_2c05d75f",
+    "default": "Prodané nemovitosti",
+    "groups": ["Nabídka", "Reference"]
+  },
+  {
+    "key": "text_5b016778",
+    "default": "Nemovitosti, které už mají nové majitele.",
+    "groups": ["Nabídka"]
+  },
+  {
     "key": "text_4d2982f8",
     "default": "cz",
     "groups": ["Nabídka"]
@@ -716,11 +731,6 @@
     "key": "text_5e72c68",
     "default": "egypt",
     "groups": ["Nabídka", "Detail nemovitosti"]
-  },
-  {
-    "key": "text_ad0a8872",
-    "default": "V této kategorii teď nic není.",
-    "groups": ["Nabídka"]
   },
   {
     "key": "text_75531294",
@@ -872,11 +882,6 @@
     "default": "Spokojení klienti jsou moje nejlepší vizitka",
     "groups": ["Reference"],
     "role": "heading"
-  },
-  {
-    "key": "text_2c05d75f",
-    "default": "Prodané nemovitosti",
-    "groups": ["Reference"]
   },
   {
     "key": "text_29e321fe",
@@ -1854,13 +1859,13 @@
     "groups": ["Nabídka", "Detail nemovitosti"]
   },
   {
-    "key": "text_c8d7259a",
-    "default": "Ukázka",
+    "key": "text_86748b03",
+    "default": "Novinka",
     "groups": ["Nabídka"]
   },
   {
-    "key": "text_86748b03",
-    "default": "Novinka",
+    "key": "text_c8d7259a",
+    "default": "Ukázka",
     "groups": ["Nabídka"]
   },
   {
@@ -2051,7 +2056,7 @@
   {
     "key": "text_9b2538b1",
     "default": "case",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference"]
+    "groups": ["Společné sekce", "Úvodní stránka", "Reference", "Služby a reference"]
   },
   {
     "key": "text_ff94e48b",
@@ -2537,7 +2542,7 @@
   {
     "key": "text_2fd0bf5a",
     "default": "Prodej nemovitosti",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": ["Služby a reference", "Úvodní stránka", "Služby", "Reference"],
     "role": "heading"
   },
   {
@@ -2704,16 +2709,6 @@
     "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
   },
   {
-    "key": "text_80c4ef80",
-    "default": "Vera A.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
-  },
-  {
-    "key": "text_7c2b98c9",
-    "default": "Koupě nemovitosti v zahraničí",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
-  },
-  {
     "key": "text_2123c41e",
     "default": "Během pár dnů našel naši vysněnou nemovitost v zahraničí a zajistil veškerý právní předpis. Děkujeme za profesionální přístup.",
     "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
@@ -2731,6 +2726,202 @@
   {
     "key": "text_4f0e7f33",
     "default": "Kvalitní pomoc s prodejem a řešením všech náležitostí spojených s prodejem nemovitosti, rychlé a férové jednání, mohu vřele doporučit. Prodávat sám a nervovat se s tím za to určitě nestojí.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_80c4ef80",
+    "default": "Vera A.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_7c2b98c9",
+    "default": "Koupě nemovitosti v zahraničí",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_ed2ae8fc",
+    "default": "Aleš P.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_e448bb6b",
+    "default": "Recenze na Googlu",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_420bc9a6",
+    "default": "Pan Pavlát je velmi milý, pečlivý a ochotný člověk, se kterým se nám dobře komunikovalo. Vždy nás vyslechl a vyhověl nám v tom, co jsme potřebovali. Včas a dopodrobna nás informoval o všech záležitostech.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_4fee476",
+    "default": "Martin F.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_bc80a349",
+    "default": "Právně složitější prodej",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_94500fd6",
+    "default": "Dokončili jsme prodej s p. Pavlátem. Tím, že se jednalo o právně i administrativně složitější obchod, bych chtěl dát pozitivní recenzi, že vše dopadlo dobře. Děkuji.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_5a6cdd8e",
+    "default": "Miloš S.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_9d51d5a8",
+    "default": "Se službami jsem byl velmi spokojen, hlavně byl zajištěn kompletní servis při koupi nemovitosti v zahraničí + nadstandardní služby. S čímkoli jsme se na něj obrátili, okamžitě byla zajištěna pomoc.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_1f855073",
+    "default": "Jaroslava K.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_1152406",
+    "default": "Prodej části domu",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_c174162d",
+    "default": "Jsem velice spokojená s panem Pavlátem při prodeji části domu. Přes veškeré překážky s vlastníky domu má trpělivost. Moc mu za spolupráci děkuji.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_66cfa813",
+    "default": "Spoluvlastnický podíl: férově a doložitelně",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"],
+    "role": "heading"
+  },
+  {
+    "key": "text_3a94fb22",
+    "default": "Prodej spoluvlastnického podílu",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_fa5d7968",
+    "default": "Podíl vždy nejdřív nabídnu k odkupu ostatním spoluvlastníkům, i s potřebnými podklady. Každý krok mám písemně zdokumentovaný. Ne vždy se všichni dohodnou – i tehdy ale můj klient může podíl prodat a postup zůstává korektní.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_1b67d54b",
+    "default": "Denisa H.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_e08d8323",
+    "default": "Velmi oceňuji jeho přístup, který byl nejen odborný, ale také osobní. Bylo vidět, že mu záleží na spokojenosti klienta a že jeho práce není jen o uzavření obchodu, ale o vytvoření dlouhodobé spokojenosti.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_550c6f26",
+    "default": "Tomáš S.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_d1e16429",
+    "default": "S panem Pavlátem mám za stranu prodávající jen velmi pozitivní zkušenost. Celý prodej proběhl rychle a bez komplikací. Přístup pana Pavláta je profesionální a jeho služby doporučuji.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_9817d84f",
+    "default": "Linda",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_8fb1758c",
+    "default": "Se vším nám trpělivě pomáhal, vše srozumitelně vysvětlil a vždy byl připraven poradit. Oceňujeme jeho profesionální, vstřícný a chápavý přístup.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_ec06ae3",
+    "default": "Erika N.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_60564ea3",
+    "default": "Pomoc i s rekonstrukcí",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_b479da67",
+    "default": "Pan Pavlát byl moc ochotný, sehnal mi firmu na rekonstrukci nemovitosti. Celou dobu trvání rekonstrukce pečlivě dohlížel, aby rekonstrukce proběhla v pořádku.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_b9a9e82a",
+    "default": "Jan J.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_2b2234b9",
+    "default": "Skvělý přístup, velké nasazení, dobrá komunikace s druhou stranou, umí i slevy, to se vždycky hodí. Jistota a spolehlivost.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_394c9bc3",
+    "default": "Kateřina B.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_cc530614",
+    "default": "Oceňuji upřímné jednání, individuální přístup a rychlé jednání. Jste moje první volba!",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_342c96c8",
+    "default": "Nura A.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_1d3f7ec",
+    "default": "Pan Petr Pavlát byl velmi profesionální, ochotný a spolehlivý. Celý proces proběhl hladce díky jeho skvělé komunikaci a přístupu. Mohu jen doporučit!",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_f548022e",
+    "default": "Tomáš K.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_2884e76a",
+    "default": "Skvělé služby, profesionální a rychlý makléř.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_48006bf",
+    "default": "Lenka M.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_4ec3b185",
+    "default": "Super, nejlepší z nejlepších.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_5a2c6afe",
+    "default": "Šárka D.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_dc2d8492",
+    "default": "Služby pana Petra Pavláta vřele doporučuji.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_c1fb27b1",
+    "default": "Barbora S.",
+    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+  },
+  {
+    "key": "text_f2facff0",
+    "default": "Perfektní služby, doporučuji.",
     "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
   },
   {

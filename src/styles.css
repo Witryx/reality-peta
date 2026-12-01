@@ -2946,6 +2946,22 @@
 .testimonials-carousel figure {
   position: relative;
 }
+/* Reference: stejná posuvná řada jako nabídky – ~1,1 / 2,1 / 2,4 karty, další vykukuje. */
+.testimonial-rail > .testimonial-item {
+  flex: 0 0 88%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+@media (min-width: 768px) {
+  .testimonial-rail > .testimonial-item {
+    flex-basis: 47%;
+  }
+}
+@media (min-width: 1024px) {
+  .testimonial-rail > .testimonial-item {
+    flex-basis: 40%;
+  }
+}
 .testimonial-mark {
   position: absolute;
   top: 0.25rem;
