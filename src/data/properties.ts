@@ -5,7 +5,7 @@ import house from "@/assets/prop-house.jpg";
 import egyptApartment from "@/assets/egypt-apartment.jpg";
 import egyptVilla from "@/assets/egypt-villa.jpg";
 import egyptResort from "@/assets/egypt-resort.jpg";
-import type { Property, PropertyStatus } from "./types";
+import { isNewListing, type Property, type PropertyStatus } from "./types";
 import { createServerFn } from "@tanstack/react-start";
 import { formalAddress } from "@/lib/formal-address";
 
@@ -490,10 +490,17 @@ function newestSoldFirst(list: Property[]): Property[] {
   const sold = list.filter((p) => p.status === "sold").sort((a, b) => soldTime(b) - soldTime(a));
   return list.map((p) => (p.status === "sold" ? sold.shift()! : p));
 }
+const publishedTime = (p: Property) => Date.parse(p.publishedAt) || 0;
+/** Novinky (posledních 30 dní) jdou dopředu, nejnovější první; ostatní drží pořadí z adminu. */
+function newFirst(a: Property, b: Property) {
+  const aNew = isNewListing(a);
+  const bNew = isNewListing(b);
+  if (aNew !== bNew) return aNew ? -1 : 1;
+  if (aNew) return publishedTime(b) - publishedTime(a);
+  return a.sortOrder - b.sortOrder;
+}
 const everything = async () =>
-  newestSoldFirst(
-    (await readProperties()).map(publicCopy).sort((a, b) => a.sortOrder - b.sortOrder),
-  );
+  newestSoldFirst((await readProperties()).map(publicCopy).sort(newFirst));
 /** Připravované nabídky („Připravuji“) nejsou v běžných výpisech ani na detailu. */
 const sorted = async () => (await everything()).filter((p) => p.status !== "upcoming");
 

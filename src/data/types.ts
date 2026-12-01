@@ -124,6 +124,15 @@ export function egyptEur(p: Property) {
   return Math.ceil(p.price / EGYPT_EUR_RATE / 1000) * 1000;
 }
 
+/** Dny, po které nově zveřejněná aktivní nabídka nese štítek „Novinka“ a řadí se dopředu. */
+export const NEW_LISTING_DAYS = 30;
+/** Aktivní nabídka zveřejněná v posledních 30 dnech (podle data zveřejnění v adminu). */
+export function isNewListing(p: Property, now = Date.now()) {
+  if (p.status !== "active") return false;
+  const published = Date.parse(p.publishedAt);
+  return Number.isFinite(published) && now - published < NEW_LISTING_DAYS * 86_400_000;
+}
+
 export function formatPrice(p: Property) {
   if (p.market === "egypt" && p.price) {
     const eur = egyptEur(p);

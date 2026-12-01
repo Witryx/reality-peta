@@ -253,6 +253,18 @@
   background: var(--card);
   border-color: var(--border);
 }
+.property-new-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 2px 8px #0000001a;
+}
 .property-price-note {
   border-left: 3px solid var(--accent);
   border-radius: 0 8px 8px 0;

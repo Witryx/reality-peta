@@ -6,6 +6,7 @@ import hero from "@/assets/hero.jpg";
 import portrait from "@/assets/petr-pavlat-portrait.png.asset.json";
 import { BrandImage } from "@/components/BrandImage";
 import { listEgypt, listProperties, listUpcoming } from "@/data/properties";
+import { isNewListing } from "@/data/types";
 import { pageHead, websiteValues } from "@/lib/seo";
 import { site } from "@/config/site";
 import { SectionHead, Testimonials, ValuationSection } from "@/components/Sections";
@@ -28,7 +29,12 @@ import { HeroChains } from "@/components/HeroChains";
  * teasers; reserved ones only fill the row up to four cards. Sold ones stay on /nabidka.
  */
 async function homepageOffer() {
-  const czech = (await listProperties()).sort((a, b) => Number(b.featured) - Number(a.featured));
+  // Novinky zůstávají vpředu (řadí je už listProperties), doporučené hned za nimi.
+  const czech = (await listProperties()).sort(
+    (a, b) =>
+      Number(isNewListing(b)) - Number(isNewListing(a)) ||
+      (isNewListing(a) ? 0 : Number(b.featured) - Number(a.featured)),
+  );
   const upcoming = await listUpcoming();
   const shown = [...czech.filter((p) => p.status === "active"), ...upcoming];
   if (shown.length >= 4) return shown;

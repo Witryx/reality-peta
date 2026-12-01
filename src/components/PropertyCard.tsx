@@ -2,7 +2,7 @@ import { photoAt, photoSrcSet } from "@/lib/photo-src";
 import { SiteText } from "@/components/SiteText";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, CalendarDays, Camera, MapPin, Ruler } from "lucide-react";
-import { formatPrice, statusLabel, type Property } from "@/data/types";
+import { formatPrice, isNewListing, statusLabel, type Property } from "@/data/types";
 
 export function StatusBadge({
   status,
@@ -72,6 +72,11 @@ export function PropertyCard({ p, eager = false }: { p: Property; eager?: boolea
           )}
           <div className="absolute left-3 top-3 flex gap-2">
             <StatusBadge status={p.status} prominent={p.status === "active"} />
+            {isNewListing(p) && (
+              <span className="property-new-badge">
+                <SiteText>{"Novinka"}</SiteText>
+              </span>
+            )}
             {p.isDemo && (
               <span className="rounded-full bg-placeholder px-3 py-1 text-xs font-medium text-accent-foreground">
                 <SiteText>{"Ukázka"}</SiteText>

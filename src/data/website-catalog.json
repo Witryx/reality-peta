@@ -1859,6 +1859,11 @@
     "groups": ["Nabídka"]
   },
   {
+    "key": "text_86748b03",
+    "default": "Novinka",
+    "groups": ["Nabídka"]
+  },
+  {
     "key": "text_ecabacd1",
     "default": "Nastěhování:",
     "groups": ["Nabídka"]
