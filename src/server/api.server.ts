@@ -24,6 +24,7 @@ import {
 import { adminProperty, audit, saveProperty } from "./properties.server";
 import { leadSchema } from "./validation";
 import { notifyNewLead, sendLeadEmail } from "./lead-notify.server";
+import { sendMetaLead } from "./meta-capi.server";
 import {
   loadNotifyConfig,
   notificationSettingsView,
@@ -235,7 +236,10 @@ export async function handleApi(request: Request, suppliedDb?: Database): Promis
           ],
         );
       });
-      await notifyNewLead(d, url.origin, await loadNotifyConfig(db));
+      await Promise.all([
+        notifyNewLead(d, url.origin, await loadNotifyConfig(db)),
+        sendMetaLead(d, request),
+      ]);
       return json({ ok: true }, 201);
     }
     if (url.pathname === "/api/admin/login" && request.method === "POST") {

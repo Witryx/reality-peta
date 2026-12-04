@@ -18,6 +18,35 @@ declare global {
   }
 }
 
+const metaMap: Partial<Record<ConversionEvent, "Contact" | "Lead" | "CompleteRegistration">> = {
+  form_submit_contact: "Contact",
+  form_submit_valuation: "Lead",
+  property_inquiry: "Lead",
+  guide_download: "CompleteRegistration",
+  phone_click: "Contact",
+  whatsapp_click: "Contact",
+};
+
+const cookie = (name: string) =>
+  document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`))?.[1] || undefined;
+
+/**
+ * Pole pro serverovou kopii události do Meta (Conversions API), která se posílají spolu s formulářem
+ * na /api/leads. Server je použije jen se souhlasem s marketingovými cookies. Vrácené meta_event_id
+ * se pak předá do track(), aby Meta prohlížečovou a serverovou událost spárovala.
+ */
+export function metaServerFields(event: ConversionEvent) {
+  if (typeof window === "undefined") return {};
+  return {
+    meta_event: metaMap[event],
+    meta_event_id: crypto.randomUUID(),
+    meta_consent: readConsent()?.marketing === true,
+    meta_fbp: cookie("_fbp"),
+    meta_fbc: cookie("_fbc"),
+    meta_source_url: location.href,
+  };
+}
+
 /** Telefon do mezinárodního tvaru (+420…), jak ho chce Google. */
 export function toE164(phone?: string | null) {
   const d = (phone || "").replace(/[^\d+]/g, "").replace(/^00/, "+");
@@ -36,6 +65,7 @@ export function track(
   event: ConversionEvent,
   params: Record<string, string | number | undefined> = {},
   user?: { email?: string | null; phone?: string | null },
+  eventId?: string,
 ) {
   if (typeof window === "undefined") return;
   const consent = readConsent();
@@ -60,16 +90,10 @@ export function track(
   }
   if (consent.marketing) {
     if (window.fbq && tracking.metaPixelId) {
-      const metaMap: Partial<Record<ConversionEvent, string>> = {
-        form_submit_contact: "Contact",
-        form_submit_valuation: "Lead",
-        property_inquiry: "Lead",
-        guide_download: "CompleteRegistration",
-        phone_click: "Contact",
-        whatsapp_click: "Contact",
-      };
       const m = metaMap[event];
-      if (m) window.fbq("track", m, { content_name: event });
+      // Stejné eventID jako u serverové kopie (Conversions API) – Meta je spáruje a nezapočítá dvakrát.
+      if (m)
+        window.fbq("track", m, { content_name: event }, eventId ? { eventID: eventId } : undefined);
       else window.fbq("trackCustom", event);
     }
   }

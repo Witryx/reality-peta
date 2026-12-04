@@ -164,6 +164,13 @@ export const leadSchema = z
     attribution: text(500).nullable().optional(),
     consent: z.literal(true),
     website: text(200).optional(),
+    // Serverová kopie události pro Meta Conversions API; posílá se jen se souhlasem s marketingem.
+    meta_event: z.enum(["Contact", "Lead", "CompleteRegistration"]).optional(),
+    meta_event_id: text(64).optional(),
+    meta_consent: z.boolean().optional(),
+    meta_fbp: text(200).optional(),
+    meta_fbc: text(500).optional(),
+    meta_source_url: text(1000).optional(),
   })
   .superRefine((v, ctx) => {
     if (v.kind === "contact" && (v.message?.length ?? 0) < 5)

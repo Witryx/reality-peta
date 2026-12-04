@@ -5,7 +5,7 @@ import { api } from "@/lib/api";
 import { copyKey } from "@/lib/site-copy";
 import { WebsiteContentContext } from "@/lib/website-context";
 vi.mock("@/lib/api", () => ({ api: vi.fn() }));
-vi.mock("@/lib/analytics", () => ({ track: vi.fn() }));
+vi.mock("@/lib/analytics", () => ({ track: vi.fn(), metaServerFields: () => ({}) }));
 vi.mock("@tanstack/react-router", () => ({
   Link: ({ to, ...props }: { to: string }) => <a href={to} {...props} />,
 }));

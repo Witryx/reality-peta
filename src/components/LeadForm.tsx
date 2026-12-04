@@ -4,7 +4,7 @@ import { Link } from "@tanstack/react-router";
 import { z } from "zod";
 import { CheckCircle2 } from "lucide-react";
 import { api } from "@/lib/api";
-import { track } from "@/lib/analytics";
+import { metaServerFields, track } from "@/lib/analytics";
 import { attributionSummary } from "@/lib/attribution";
 import { Button } from "./ui/button";
 import { ArrowUpRight } from "lucide-react";
@@ -126,6 +126,7 @@ export function LeadForm({
     setErrors({});
     setState("sending");
     const d = parsed.data as Record<string, string | boolean | undefined>;
+    const meta = metaServerFields(eventMap[kind]);
     try {
       await api("/api/leads", {
         method: "POST",
@@ -142,16 +143,22 @@ export function LeadForm({
           attribution: attributionSummary(),
           consent: true,
           website: fd.get("website") || "",
+          ...meta,
         }),
       });
     } catch {
       setState("error");
       return;
     }
-    track(eventMap[kind], propertySlug ? { property_slug: propertySlug } : {}, {
-      email: d["email"] as string,
-      phone: (d["phone"] as string) || null,
-    });
+    track(
+      eventMap[kind],
+      propertySlug ? { property_slug: propertySlug } : {},
+      {
+        email: d["email"] as string,
+        phone: (d["phone"] as string) || null,
+      },
+      meta.meta_event_id,
+    );
     setState("done");
   }
 

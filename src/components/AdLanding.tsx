@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, CheckCircle2, Download, MessageCircle } from "lucide-react";
 import { api } from "@/lib/api";
-import { track, type ConversionEvent } from "@/lib/analytics";
+import { metaServerFields, track, type ConversionEvent } from "@/lib/analytics";
 import { attributionSummary } from "@/lib/attribution";
 import { useSiteConfig } from "@/lib/website-context";
 import { SiteText } from "./SiteText";
@@ -66,6 +66,7 @@ export function StepForm({
       return setError("Pro odeslání je nutný souhlas se zpracováním údajů.");
     setError("");
     setSending(true);
+    const meta = metaServerFields(event);
     try {
       await api("/api/leads", {
         method: "POST",
@@ -77,9 +78,10 @@ export function StepForm({
           attribution: attributionSummary(),
           consent: true,
           website: fd.get("website") || "",
+          ...meta,
         }),
       });
-      track(event, { placement: "landing" }, { email, phone });
+      track(event, { placement: "landing" }, { email, phone }, meta.meta_event_id);
       setStep(3);
     } catch {
       setError("Odeslání se nepovedlo. Zkuste to prosím znovu, nebo mi rovnou zavolejte.");
@@ -252,6 +254,7 @@ export function GuideOffer() {
     if (name.length < 2 || !emailOk(email)) return setError("Vyplňte prosím jméno a e-mail.");
     if (fd.get("consent") !== "on")
       return setError("Pro odeslání je nutný souhlas se zpracováním údajů.");
+    const meta = metaServerFields("guide_download");
     try {
       await api("/api/leads", {
         method: "POST",
@@ -264,9 +267,10 @@ export function GuideOffer() {
           attribution: attributionSummary(),
           consent: true,
           website: fd.get("website") || "",
+          ...meta,
         }),
       });
-      track("guide_download", { placement: "landing" }, { email });
+      track("guide_download", { placement: "landing" }, { email }, meta.meta_event_id);
       setDone(true);
     } catch {
       setError("Odeslání se nepovedlo. Zkuste to prosím znovu.");
