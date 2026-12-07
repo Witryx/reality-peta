@@ -2,7 +2,7 @@ import { photoAt, photoSrcSet } from "@/lib/photo-src";
 import { SiteText } from "@/components/SiteText";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, CalendarDays, Camera, MapPin, Ruler } from "lucide-react";
-import { formatPrice, isNewListing, statusLabel, type Property } from "@/data/types";
+import { formatPrice, isNewListing, isRecentSale, statusLabel, type Property } from "@/data/types";
 
 export function StatusBadge({
   status,
@@ -116,7 +116,7 @@ export function PropertyCard({ p, eager = false }: { p: Property; eager?: boolea
               <div className="min-w-0">
                 <p className="property-card-price">
                   {p.status === "sold" ? (
-                    "Prodáno"
+                    isRecentSale(p) ? "Právě prodáno" : "Prodáno"
                   ) : upcoming ? (
                     <SiteText>{"Inzerát před zveřejněním"}</SiteText>
                   ) : (
