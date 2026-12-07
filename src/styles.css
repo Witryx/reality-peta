@@ -6096,3 +6096,25 @@
 .property-lightbox-stage {
   touch-action: pan-y pinch-zoom;
 }
+
+/* „Právě prodáno“: fresh sale on the homepage, quiet brand accent with a soft glow. */
+.property-card-just-sold {
+  display: inline-block;
+  padding: 0.15em 0.65em;
+  border: 1px solid rgb(189 92 23 / 0.35);
+  border-radius: 999px;
+  background: rgb(247 166 0 / 0.1);
+  color: var(--stelar-brown);
+  font-weight: 600;
+  animation: just-sold-glow 3s ease-in-out infinite;
+}
+@keyframes just-sold-glow {
+  50% {
+    box-shadow: 0 0 6px rgb(247 166 0 / 0.3);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .property-card-just-sold {
+    animation: none;
+  }
+}

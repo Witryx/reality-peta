@@ -116,7 +116,7 @@ export function PropertyCard({ p, eager = false }: { p: Property; eager?: boolea
               <div className="min-w-0">
                 <p className="property-card-price">
                   {p.status === "sold" ? (
-                    isRecentSale(p) ? "Právě prodáno" : "Prodáno"
+                    isRecentSale(p) ? <span className="property-card-just-sold">Právě prodáno</span> : "Prodáno"
                   ) : upcoming ? (
                     <SiteText>{"Inzerát před zveřejněním"}</SiteText>
                   ) : (
