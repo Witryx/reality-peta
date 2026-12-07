@@ -84,7 +84,7 @@ export async function saveProperty(db: Database, adminId: string, input: unknown
             );
         }
         // Remember when the listing became sold: the newest sale leads the sold list and
-        // stays on the homepage for 30 days. Kept while it stays sold, cleared otherwise.
+        // stays on the homepage for 14 days. Kept while it stays sold, cleared otherwise.
         const [previous] = id
           ? await tx.query<{ status: string | null; sold_at: string | null }>(
               "SELECT data->>'status' AS status, data->>'soldAt' AS sold_at FROM properties WHERE id=$1",

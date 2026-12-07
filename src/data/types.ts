@@ -150,8 +150,8 @@ export function formatPrice(p: Property) {
   return p.offerType === "rent" ? `${v} / měsíc` : v;
 }
 
-const RECENT_SALE_DAYS = 30;
-/** Sold within the last 30 days: still shown on the homepage as a fresh result. */
+const RECENT_SALE_DAYS = 14;
+/** Sold within the last 14 days: still shown on the homepage as a fresh result. */
 export function isRecentSale(p: Property, now = Date.now()): boolean {
   return (
     p.status === "sold" &&
