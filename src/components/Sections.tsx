@@ -14,6 +14,7 @@ import {
   Star,
 } from "lucide-react";
 import { LeadForm } from "./LeadForm";
+import { ValuationWizard } from "./ValuationWizard";
 import { ContactLinks } from "./ContactLinks";
 import { Plus, ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
@@ -409,11 +410,7 @@ export function ValuationSection({
             </div>
           )}
           {tab === "valuation" || !tabs ? (
-            <LeadForm
-              kind="valuation"
-              submitLabel="Získat odhad nemovitosti zdarma"
-              defaultMessage={defaultMessage}
-            />
+            <ValuationWizard defaultMessage={defaultMessage} />
           ) : (
             <LeadForm kind="contact" submitLabel={choice ? "Odeslat dotaz" : "Odeslat zprávu"} />
           )}

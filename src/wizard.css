@@ -1,0 +1,163 @@
+/* Průvodce odhadem ceny („Odhad ceny 2.0“) v jazyce Půdorys:
+   postup jako kótovací čára, měď jen na aktuální značce. */
+.wz {
+  container-type: inline-size;
+  display: grid;
+  gap: 28px;
+}
+
+/* Kótovací čára s číslovanými značkami kroků. */
+.wz-dim {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  /* Koncové značky kóty. */
+  background:
+    linear-gradient(var(--bp-line), var(--bp-line)) left top / 1px 11px no-repeat,
+    linear-gradient(var(--bp-line), var(--bp-line)) right top / 1px 11px no-repeat;
+}
+.wz-dim::before,
+.wz-dim::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  height: 1px;
+}
+.wz-dim::before {
+  width: 100%;
+  background: var(--border);
+}
+/* Ujetá část kóty. */
+.wz-dim::after {
+  width: calc(var(--wz-progress, 0) * 100%);
+  background: var(--ink);
+  transition: width 0.45s cubic-bezier(0.3, 0.6, 0.2, 1);
+}
+.wz-dim li {
+  position: relative;
+  padding-top: 22px;
+  text-align: center;
+  white-space: nowrap;
+}
+/* Značka kóty: krátká šikmá čárka na ose. */
+.wz-dim li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 11px;
+  background: var(--bp-line);
+  opacity: 0.45;
+  transform: rotate(45deg);
+}
+.wz-dim li .bp-code {
+  opacity: 0.55;
+}
+.wz-dim li[data-done]::before,
+.wz-dim li[data-done] .bp-code {
+  opacity: 1;
+}
+.wz-dim li[aria-current="step"]::before {
+  width: 2px;
+  background: var(--accent);
+  opacity: 1;
+}
+.wz-dim li[aria-current="step"] .bp-code {
+  color: var(--ink);
+  opacity: 1;
+}
+
+.wz-step {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+  animation: wz-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes wz-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+/* Popisek kroku nad nadpisem jen tam, kde se názvy nevejdou na kótu. */
+.wz-here {
+  display: none;
+  margin-bottom: -8px;
+}
+.wz-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 5cqi, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.wz-heading:focus {
+  outline: none;
+}
+.wz-heading:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+
+/* Dlaždice voleb (vzhled sdílí .intent-choice). */
+.wz-options {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.wz-options label {
+  min-height: 48px;
+}
+
+.wz-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.wz-next {
+  flex: 1 1 12rem;
+  justify-content: center;
+}
+.wz-back,
+.wz-next {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+
+@container (min-width: 440px) {
+  .wz-options-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@container (max-width: 439px) {
+  /* Na úzké kótě zůstanou jen čísla; názvy dál čtou čtečky. */
+  .wz-dim-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .wz-here {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wz-step {
+    animation: none;
+  }
+  .wz-dim::after {
+    transition: none;
+  }
+}

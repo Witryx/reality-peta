@@ -16,8 +16,26 @@ type State =
   | { step: "manual"; address: string; notFound: boolean };
 
 /** Našeptávač adres z RÚIAN podle vzoru WAI-ARIA combobox (šipky, Enter, Esc). */
-function AddressSearch({ onPick }: { onPick: (item: Suggestion) => void }) {
-  const [value, setValue] = useState("");
+export function AddressSearch({
+  onPick,
+  value: controlled,
+  onChange,
+  hint,
+  error,
+}: {
+  onPick: (item: Suggestion) => void;
+  /** Řízená hodnota: volající pak dostává i volný text, který není z našeptávače. */
+  value?: string | undefined;
+  onChange?: ((text: string) => void) | undefined;
+  hint?: string | undefined;
+  error?: string | undefined;
+}) {
+  const [inner, setInner] = useState("");
+  const value = controlled ?? inner;
+  const setValue = (text: string) => {
+    setInner(text);
+    onChange?.(text);
+  };
   const [items, setItems] = useState<Suggestion[]>([]);
   const [active, setActive] = useState(-1);
   const [open, setOpen] = useState(false);
@@ -38,7 +56,8 @@ function AddressSearch({ onPick }: { onPick: (item: Suggestion) => void }) {
         .then((data) => {
           setItems(data.items);
           setActive(-1);
-          setOpen(true);
+          // Obnovená hodnota (průvodce odhadem) nesmí seznam otevřít bez zaměření pole.
+          setOpen(document.activeElement?.id === id);
         })
         .catch(() => undefined);
     }, 250);
@@ -46,7 +65,7 @@ function AddressSearch({ onPick }: { onPick: (item: Suggestion) => void }) {
       window.clearTimeout(timer);
       controller.abort();
     };
-  }, [value]);
+  }, [value, id]);
 
   function pick(item: Suggestion) {
     picked.current = item.text;
@@ -68,6 +87,8 @@ function AddressSearch({ onPick }: { onPick: (item: Suggestion) => void }) {
         aria-controls={`${id}-list`}
         aria-autocomplete="list"
         aria-activedescendant={active >= 0 ? `${id}-${active}` : undefined}
+        aria-invalid={!!error}
+        aria-describedby={error ? `${id}-err` : `${id}-hint`}
         autoComplete="off"
         placeholder="Začněte psát ulici a číslo domu"
         maxLength={120}
@@ -106,9 +127,14 @@ function AddressSearch({ onPick }: { onPick: (item: Suggestion) => void }) {
           </li>
         ))}
       </ul>
-      <p className="mt-2 text-sm text-muted-foreground">
+      {error && (
+        <p id={`${id}-err`} className="mt-1 text-sm text-destructive">
+          <SiteText>{error}</SiteText>
+        </p>
+      )}
+      <p id={`${id}-hint`} className="mt-2 text-sm text-muted-foreground">
         <SiteText>
-          {"Adresy našeptává veřejný registr RÚIAN. Vyberte svou adresu ze seznamu."}
+          {hint ?? "Adresy našeptává veřejný registr RÚIAN. Vyberte svou adresu ze seznamu."}
         </SiteText>
       </p>
     </div>

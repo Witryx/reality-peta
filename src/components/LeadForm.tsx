@@ -57,7 +57,7 @@ const eventMap = {
  * line-drawn smiley that winks with a little sparkle and now and then gives a thumbs-up.
  * Reduced motion keeps the tick.
  */
-function SuccessCoin() {
+export function SuccessCoin() {
   return (
     <span className="success-coin" aria-hidden="true">
       <span className="coin-inner">
