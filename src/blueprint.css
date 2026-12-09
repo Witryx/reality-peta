@@ -458,3 +458,81 @@
     display: none !important;
   }
 }
+
+/* Egypt: map of central Hurghada (nine OSM tiles, loaded on request) */
+.eg-map {
+  position: relative;
+  aspect-ratio: 1;
+  max-width: 34rem;
+  overflow: hidden;
+  border: 1.5px solid var(--bp-line);
+  background: var(--surface);
+}
+.eg-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  filter: grayscale(1) contrast(0.92);
+}
+.eg-tiles img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.eg-map-ask {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+.eg-pin {
+  position: absolute;
+  display: grid;
+  min-width: 1.75rem;
+  height: 1.75rem;
+  place-items: center;
+  translate: -50% -50%;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  outline: 2px solid #fff;
+}
+/* 24×24 minimum target (WCAG 2.5.8) is met by the 28 px pin itself. */
+.eg-pin:hover,
+.eg-pin:focus-visible {
+  background: var(--ink);
+  z-index: 1;
+}
+.eg-attribution {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0.125rem 0.375rem;
+  background: rgb(255 255 255 / 0.85);
+  font-size: 0.6875rem;
+}
+.eg-legend {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.5rem;
+  max-width: 34rem;
+  font-size: 0.875rem;
+}
+.eg-legend li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+.eg-legend a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

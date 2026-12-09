@@ -18,6 +18,9 @@ import { PropertyContactCta } from "@/components/PropertyContactCta";
 import { listEgypt } from "@/data/properties";
 import { site } from "@/config/site";
 import { track } from "@/lib/analytics";
+import { EgyptMap } from "@/components/EgyptMap";
+import { FloorPlan } from "@/components/Blueprint";
+import { egyptDecor, egyptRooms } from "@/data/floorplan";
 
 export const Route = createFileRoute("/egypt")({
   loader: () => listEgypt(),
@@ -128,6 +131,34 @@ function Page() {
           </p>
         )}
         <PropertyContactCta buyer />
+      </section>
+
+      {/* 2b. Where the flats are + what the price covers, drawn as a flat. */}
+      <section className="bp-sheet py-16 md:py-24">
+        <div className="container-page">
+          <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+            <SectionHead
+              eyebrow="Kde byty jsou"
+              title="Centrum Hurghady, ne okraj"
+              intro="Na mapě vidíte byty z aktuální nabídky. Každý z nich jsem osobně prošel."
+            />
+            <EgyptMap properties={egypt} />
+          </div>
+          <div className="mt-16 md:mt-24">
+            <SectionHead
+              eyebrow="Co je v ceně"
+              title="Byt připravený k nastěhování"
+              intro="Vyberte si místnost a uvidíte, co pro Vás zařídím."
+            />
+            <FloorPlan
+              rooms={egyptRooms}
+              decor={egyptDecor}
+              title="BYT V HURGHADĚ · CO JE V CENĚ"
+              name="egypt-plan"
+              caption="Půdorys je ilustrační"
+            />
+          </div>
+        </div>
       </section>
 
       {/* 3. Why buy with me and how the purchase goes. */}
