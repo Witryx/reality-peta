@@ -8,6 +8,7 @@ import { ProcessList, SectionHead } from "@/components/Sections";
 import { DimensionLine, FloorPlan } from "@/components/Blueprint";
 import { serviceDecor, serviceRooms } from "@/data/floorplan";
 import { FaqSection } from "@/components/FaqSection";
+import { SaleTaxCheck } from "@/components/SaleTaxCheck";
 import { EgyptSection } from "@/components/EgyptSection";
 
 export const Route = createFileRoute("/sluzby")({
@@ -80,6 +81,16 @@ function Page() {
           <DimensionLine className="bp-journey-dim">
             <SiteText>{"Prodej obvykle trvá 2–6 měsíců při správné ceně"}</SiteText>
           </DimensionLine>
+        </div>
+      </section>
+      <section className="bp-sheet py-20 md:py-28">
+        <div className="container-page">
+          <SectionHead
+            eyebrow="Daň z prodeje"
+            title="Zaplatíte z prodeje daň?"
+            intro="Odpovězte na několik otázek. Hned uvidíte, zda je příjem z prodeje pravděpodobně osvobozen od daně z příjmů."
+          />
+          <SaleTaxCheck />
         </div>
       </section>
       <FaqSection />

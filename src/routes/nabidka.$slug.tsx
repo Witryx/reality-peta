@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { track } from "@/lib/analytics";
 import { SiteText } from "@/components/SiteText";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { BellRing, KeyRound, Lock, MapPin } from "lucide-react";
@@ -12,6 +14,7 @@ import { LeadForm } from "@/components/LeadForm";
 import { ContactLinks, Placeholder } from "@/components/ContactLinks";
 import { ConsentEmbed } from "@/components/ConsentEmbed";
 import { PropertyParameters } from "@/components/PropertyParameters";
+import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { PropertyGallery } from "@/components/PropertyGallery";
 import { PropertyMap } from "@/components/PropertyMap";
 import { PropertyContactCta } from "@/components/PropertyContactCta";
@@ -94,6 +97,22 @@ export const Route = createFileRoute("/nabidka/$slug")({
             },
           }).replace(/</g, "\\u003c"),
         },
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Nabídka", item: `${site.url}/nabidka` },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: p.title,
+                item: `${site.url}/nabidka/${p.slug}`,
+              },
+            ],
+          }),
+        },
       ],
     };
   },
@@ -112,6 +131,10 @@ export const Route = createFileRoute("/nabidka/$slug")({
 
 function Detail() {
   const { p, similar } = Route.useLoaderData();
+  // Meta ViewContent for a viewed listing; track() itself waits for consent.
+  useEffect(() => {
+    track("view_content");
+  }, [p.id]);
   if (isTeaser(p)) return <UpcomingTeaser p={p} />;
   const shared = p.status === "upcoming";
   const closed = p.status !== "active" && !shared;
@@ -177,6 +200,12 @@ function Detail() {
 
           {p.priceNote && <p className="property-price-note mt-6">{p.priceNote}</p>}
           <PropertyParameters p={p} />
+          {/* Hypotéka jen u prodeje v Česku s cenou v Kč, kterou stránka zároveň ukazuje. */}
+          {p.offerType === "sale" &&
+            (p.status === "active" || p.status === "reserved") &&
+            (p.market ?? "cz") === "cz" &&
+            !p.priceEur &&
+            p.price !== null && <MortgageCalculator key={p.id} price={p.price} />}
 
           <h2 className="mt-14 text-3xl">
             <SiteText>{"Lokalita"}</SiteText>
