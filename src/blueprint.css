@@ -61,7 +61,7 @@
 .bp-drawing {
   position: relative;
   display: none;
-  aspect-ratio: 720 / 508;
+  aspect-ratio: 764 / 508;
 }
 .bp-drawing svg {
   position: absolute;
@@ -109,8 +109,73 @@
   opacity: 0.55;
 }
 .bp-furniture * {
-  stroke-width: 0.75;
-  opacity: 0.38;
+  stroke-width: 0.9;
+  opacity: 0.5;
+  transition:
+    opacity 0.4s ease,
+    stroke 0.4s ease;
+}
+/* Místnost pod kurzorem: zařízení ztmavne a obtáhne se mědí. */
+[data-hot] > .bp-furniture * {
+  opacity: 1;
+  stroke: var(--accent);
+}
+/* Koupelna a WC: jemná dlažba a malý popisek. */
+.bp-tiles {
+  fill: color-mix(in oklab, var(--surface) 70%, var(--background));
+}
+.bp-extra-label {
+  font-family: var(--font-sans);
+  font-size: 7.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-anchor: middle;
+  fill: var(--ink);
+  opacity: 0.6;
+}
+.bp-sill {
+  stroke-dasharray: 3 3;
+}
+/* Popisek místnosti vpravo, když levou stranu zabírají dveře. */
+.bp-room[data-align="right"] {
+  align-items: flex-end;
+  text-align: right;
+}
+.bp-room[data-align="right"] .bp-code {
+  left: auto;
+  right: clamp(12px, 1.5vw, 20px);
+}
+.bp-room[data-align="right"] .bp-room-arrow {
+  display: none;
+}
+/* Přepínač zvuku v rohu výkresu. */
+.bp-sound {
+  position: absolute;
+  left: 8.4%;
+  bottom: 0.5%;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  padding: 2px 4px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  cursor: pointer;
+}
+.bp-sound svg {
+  width: 14px;
+  height: 14px;
+}
+.bp-sound:hover,
+.bp-sound[aria-pressed="true"] {
+  color: var(--accent);
+}
+.bp-sound:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
 }
 /* Otvor ve zdi: překryje čáru barvou papíru. */
 .bp-gap {
@@ -340,7 +405,43 @@
 .motion-visible :is(.bp-openings, .bp-chain, .bp-entry, .bp-stamp, .bp-furniture) {
   opacity: 1;
 }
+/* Dveře se po nakreslení zdí otevřou: křídlo se otočí z roviny zdi a oblouk se dokreslí. */
+.motion-ready .bp-door-leaf {
+  transform-origin: 0 0;
+  transform: rotate(90deg);
+  transition: transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1) calc(2.1s + var(--i, 0) * 110ms);
+}
+.motion-visible .bp-door-leaf {
+  transform: none;
+}
+.motion-ready .bp-door-arc {
+  stroke-dasharray: 1;
+  stroke-dashoffset: -1;
+  transition: stroke-dashoffset 0.9s cubic-bezier(0.3, 0.7, 0.2, 1) calc(2.1s + var(--i, 0) * 110ms);
+}
+.motion-visible .bp-door-arc {
+  stroke-dashoffset: 0;
+}
+/* Zařízení se rozsvěcí postupně, místnost po místnosti. */
+.motion-ready .bp-furniture {
+  transition: opacity 0.8s ease calc(2.2s + var(--i, 0) * 160ms);
+}
+/* Vstupní šipka jemně ukazuje dovnitř. */
+@keyframes bp-enter {
+  50% {
+    transform: translateX(4px);
+  }
+}
+.motion-visible .bp-entry path {
+  animation: bp-enter 2.4s ease-in-out 3.2s 3;
+}
 @media (prefers-reduced-motion: reduce) {
+  .bp-entry path {
+    animation: none;
+  }
+  .bp-furniture * {
+    transition: none;
+  }
   .bp-room,
   .bp-room-arrow,
   .bp-room .bp-code {

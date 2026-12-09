@@ -23,7 +23,9 @@ export interface PlanRoom {
   /** Venkovní část (terasa) se kreslí čárkovaně. */
   outdoor?: boolean;
   /** Zařízení nakreslené tenkou linkou. */
-  furniture?: "hall" | "desk" | "shelves" | "safe" | "studio" | "living" | "terrace" | "meter";
+  furniture?: "hall" | "desk" | "bed" | "storage" | "kitchen" | "living" | "terrace" | "meter";
+  /** Popisek zarovnaný vpravo (když levou stranu zabírají dveře). */
+  align?: "right";
 }
 
 /** Stavební detaily výkresu: obvodová zeď, dveře, okna a vstup. */
@@ -33,15 +35,25 @@ export interface PlanDecor {
   /** Bod na zdi, směr zdi (h = vodorovná, v = svislá), flip = otevírání na druhou stranu, open = průchod bez křídla. */
   doors: { x: number; y: number; wall: "h" | "v"; flip?: boolean; open?: boolean }[];
   windows: { x: number; y: number; len: number; wall: "h" | "v" }[];
-  entry: { x: number };
+  /** Vstupní dveře: dole (x) nebo v levé zdi (y). */
+  entry: { x: number } | { y: number };
+  /** Místnosti bez vlastní služby (koupelna, WC) – jen dokreslují skutečný byt. */
+  extras: {
+    x: number;
+    y: number;
+    w: number;
+    h: number;
+    label: string;
+    fixture: "bath" | "wc" | "bathwc";
+  }[];
 }
 
 export const serviceRooms: PlanRoom[] = [
   {
     id: "vstup",
     furniture: "hall",
-    code: "01 / VSTUP",
-    name: "Vstupní hala",
+    code: "01 / PŘEDSÍŇ",
+    name: "Předsíň",
     title: "První hovor a prověrka nemovitosti",
     worry: "Nevím, kde začít.",
     text: "Začneme krátkým hovorem. Řeknete mi, co řešíte, a já si nemovitost prověřím dřív, než cokoli navrhnu.",
@@ -54,9 +66,10 @@ export const serviceRooms: PlanRoom[] = [
     risk: "Překvapení v katastru se ukáže na začátku, ne před podpisem smlouvy.",
     cta: { label: "Prověřit nemovitost", to: "/proverka" },
     x: 20,
-    y: 220,
-    w: 160,
-    h: 200,
+    y: 190,
+    w: 380,
+    h: 100,
+    align: "right",
   },
   {
     id: "pracovna",
@@ -77,13 +90,13 @@ export const serviceRooms: PlanRoom[] = [
     x: 20,
     y: 20,
     w: 200,
-    h: 200,
+    h: 170,
   },
   {
-    id: "knihovna",
-    furniture: "shelves",
-    code: "03 / KNIHOVNA",
-    name: "Knihovna",
+    id: "loznice",
+    furniture: "bed",
+    code: "03 / LOŽNICE",
+    name: "Ložnice",
     title: "Právní servis",
     worry: "Bojím se podvodu a chyb ve smlouvách.",
     text: "Smlouvy připravuje advokát a peníze jdou přes úschovu. Řeším i dědictví, spoluvlastnické podíly a exekuce.",
@@ -97,14 +110,14 @@ export const serviceRooms: PlanRoom[] = [
     cta: { label: "Probrat Vaši situaci", to: "/kontakt" },
     x: 220,
     y: 20,
-    w: 200,
-    h: 200,
+    w: 210,
+    h: 170,
   },
   {
-    id: "trezor",
-    furniture: "safe",
-    code: "04 / TREZOR",
-    name: "Trezor",
+    id: "komora",
+    furniture: "storage",
+    code: "04 / KOMORA",
+    name: "Komora",
     title: "Financování a daně",
     worry: "Kupující nedostane hypotéku. Nevím, jestli budu danit.",
     text: "Financování kupujícího si ověřím dřív, než nemovitost zarezervuji. K daním Vás propojím s daňovým poradcem.",
@@ -115,16 +128,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Rezervace nespadne kvůli hypotéce, o které se dalo vědět předem.",
     cta: { label: "Probrat financování", to: "/kontakt" },
-    x: 420,
-    y: 20,
-    w: 120,
-    h: 200,
+    x: 200,
+    y: 290,
+    w: 200,
+    h: 130,
   },
   {
-    id: "atelier",
-    furniture: "studio",
-    code: "05 / ATELIÉR",
-    name: "Ateliér",
+    id: "kuchyne",
+    furniture: "kitchen",
+    code: "05 / KUCHYNĚ",
+    name: "Kuchyně",
     title: "Foto, video a inzerce",
     worry: "Moje nemovitost se ztratí mezi ostatními.",
     text: "Nemovitost ukážu pravdivě a v dobrém světle. Nabídku dostanu k lidem, kteří takové bydlení opravdu hledají.",
@@ -136,10 +149,10 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Nabídku uvidí správní zájemci hned v prvních dnech.",
     cta: { label: "Probrat prezentaci", to: "/kontakt" },
-    x: 540,
+    x: 430,
     y: 20,
-    w: 160,
-    h: 200,
+    w: 150,
+    h: 170,
   },
   {
     id: "obyvak",
@@ -157,16 +170,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Domů Vám přijdou jen lidé, kteří o koupi opravdu uvažují.",
     cta: { label: "Domluvit první hovor", to: "/kontakt" },
-    x: 180,
-    y: 220,
-    w: 320,
-    h: 200,
+    x: 400,
+    y: 190,
+    w: 300,
+    h: 230,
   },
   {
-    id: "terasa",
+    id: "balkon",
     furniture: "terrace",
-    code: "07 / TERASA",
-    name: "Terasa",
+    code: "07 / BALKON",
+    name: "Balkon",
     title: "Kupní smlouva a předání",
     worry: "Co když se to na konci pokazí?",
     text: "Dotáhnu podpis kupní smlouvy, zápis v katastru i předání. Jsem u toho až do posledního klíče.",
@@ -177,10 +190,10 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Nezůstanou po Vás nedoplatky ani nejasnosti kolem předání.",
     cta: { label: "Domluvit první hovor", to: "/kontakt" },
-    x: 500,
-    y: 220,
-    w: 200,
-    h: 200,
+    x: 580,
+    y: 20,
+    w: 120,
+    h: 170,
     outdoor: true,
   },
 ];
@@ -190,7 +203,7 @@ export const egyptRooms: PlanRoom[] = [
   {
     id: "zarizeni",
     furniture: "living",
-    code: "01 / POKOJ",
+    code: "01 / OBÝVÁK",
     name: "Obývací pokoj",
     title: "Plně zařízený byt",
     worry: "Nechci na dálku vybavovat byt.",
@@ -205,29 +218,29 @@ export const egyptRooms: PlanRoom[] = [
     x: 20,
     y: 20,
     w: 380,
-    h: 240,
+    h: 210,
   },
   {
     id: "energie",
     furniture: "meter",
-    code: "02 / TECHNIKA",
-    name: "Technická místnost",
+    code: "04 / KOMORA",
+    name: "Komora",
     title: "Převod energií, vody a internetu",
     worry: "Nevím, jak se v Egyptě přepisují služby.",
     text: "Převod elektřiny, vody a internetu vyřídíme za Vás na místě.",
     items: ["Převod elektřiny", "Převod vody", "Zřízení nebo převod internetu"],
     risk: "Nemusíte na úřady v cizí zemi a v cizím jazyce.",
     cta: { label: "Zeptat se na postup", to: "/kontakt" },
-    x: 400,
-    y: 20,
-    w: 300,
-    h: 140,
+    x: 20,
+    y: 230,
+    w: 230,
+    h: 190,
   },
   {
     id: "sprava",
-    furniture: "hall",
-    code: "03 / PŘEDSÍŇ",
-    name: "Předsíň",
+    furniture: "bed",
+    code: "02 / LOŽNICE",
+    name: "Ložnice",
     title: "Správa a úklid v nepřítomnosti",
     worry: "Kdo se o byt postará, když tam nebudu?",
     text: "Když jste v Česku, o byt se na místě staráme. Před Vaším příjezdem je uklizeno.",
@@ -235,15 +248,15 @@ export const egyptRooms: PlanRoom[] = [
     risk: "Byt nezůstane měsíce bez dozoru.",
     cta: { label: "Zeptat se na správu", to: "/kontakt" },
     x: 400,
-    y: 160,
+    y: 20,
     w: 300,
-    h: 260,
+    h: 210,
   },
   {
     id: "pravo",
-    furniture: "desk",
-    code: "04 / PRACOVNA",
-    name: "Pracovna",
+    furniture: "hall",
+    code: "03 / PŘEDSÍŇ",
+    name: "Předsíň",
     title: "Právní servis v ceně",
     worry: "Nerozumím egyptským smlouvám.",
     text: "Koupi provází egyptský právník, kterého osobně znám. Smlouvy Vám vysvětlím česky.",
@@ -254,48 +267,63 @@ export const egyptRooms: PlanRoom[] = [
     ],
     risk: "Podepisujete jen to, čemu rozumíte.",
     cta: { label: "Zeptat se na koupi", to: "/kontakt" },
-    x: 20,
-    y: 260,
-    w: 380,
-    h: 160,
+    x: 250,
+    y: 230,
+    w: 250,
+    h: 190,
   },
 ];
 
 export const serviceDecor: PlanDecor = {
-  outline: "M20 20H700V220H500V420H20Z",
+  // Byt 3+kk: balkon vpravo nahoře leží mimo obvodovou zeď.
+  outline: "M20 20H580V190H700V420H20Z",
   // Dveře jsou mimo popisky místností (ty sedí vlevo dole a vlevo nahoře).
   doors: [
-    { x: 118, y: 420, wall: "h", flip: true },
-    { x: 126, y: 220, wall: "h", flip: true },
-    { x: 180, y: 262, wall: "v" },
-    { x: 372, y: 220, wall: "h", flip: true },
-    { x: 452, y: 220, wall: "h", flip: true },
-    { x: 640, y: 220, wall: "h", flip: true },
-    { x: 500, y: 262, wall: "v", open: true },
+    { x: 20, y: 224, wall: "v" },
+    { x: 170, y: 190, wall: "h" },
+    { x: 350, y: 190, wall: "h" },
+    { x: 70, y: 290, wall: "h", flip: true },
+    { x: 153, y: 290, wall: "h", flip: true },
+    { x: 340, y: 290, wall: "h", flip: true },
+    { x: 400, y: 206, wall: "v", open: true },
+    { x: 500, y: 190, wall: "h", open: true },
+    { x: 620, y: 190, wall: "h", flip: true },
   ],
   windows: [
-    { x: 80, y: 20, len: 80, wall: "h" },
-    { x: 280, y: 20, len: 80, wall: "h" },
-    { x: 580, y: 20, len: 80, wall: "h" },
-    { x: 20, y: 70, len: 80, wall: "v" },
-    { x: 290, y: 420, len: 150, wall: "h" },
+    { x: 70, y: 20, len: 90, wall: "h" },
+    { x: 20, y: 70, len: 70, wall: "v" },
+    { x: 280, y: 20, len: 90, wall: "h" },
+    { x: 470, y: 20, len: 70, wall: "h" },
+    { x: 700, y: 250, len: 110, wall: "v" },
+    { x: 480, y: 420, len: 140, wall: "h" },
+    { x: 20, y: 335, len: 50, wall: "v" },
   ],
-  entry: { x: 96 },
+  entry: { y: 241 },
+  extras: [
+    { x: 20, y: 290, w: 120, h: 130, label: "KOUPELNA", fixture: "bath" },
+    { x: 140, y: 290, w: 60, h: 130, label: "WC", fixture: "wc" },
+  ],
 };
 
 export const egyptDecor: PlanDecor = {
   outline: "M20 20H700V420H20Z",
   doors: [
-    { x: 583, y: 420, wall: "h" },
-    { x: 400, y: 200, wall: "v", flip: true },
-    { x: 400, y: 70, wall: "v" },
-    { x: 300, y: 260, wall: "h", flip: true },
+    { x: 430, y: 420, wall: "h" },
+    { x: 270, y: 230, wall: "h" },
+    { x: 450, y: 230, wall: "h", flip: true },
+    { x: 250, y: 330, wall: "v", flip: true },
+    { x: 500, y: 300, wall: "v" },
   ],
   windows: [
     { x: 80, y: 20, len: 200, wall: "h" },
-    { x: 20, y: 90, len: 100, wall: "v" },
-    { x: 20, y: 300, len: 80, wall: "v" },
-    { x: 700, y: 60, len: 60, wall: "v" },
+    { x: 20, y: 80, len: 100, wall: "v" },
+    { x: 480, y: 20, len: 120, wall: "h" },
+    { x: 700, y: 80, len: 90, wall: "v" },
+    { x: 700, y: 300, len: 50, wall: "v" },
   ],
-  entry: { x: 600 },
+  entry: { x: 447 },
+  extras: [{ x: 500, y: 230, w: 200, h: 190, label: "KOUPELNA A WC", fixture: "bathwc" }],
 };
+
+// Pořadí v seznamu (mobil) podle čísel místností.
+egyptRooms.sort((a, b) => a.code.localeCompare(b.code));

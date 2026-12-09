@@ -1,6 +1,7 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Volume2, VolumeX } from "lucide-react";
+import { playSound, setSoundEnabled, soundEnabled } from "@/lib/sound";
 import type { PlanDecor, PlanRoom } from "@/data/floorplan";
 import { BlueprintDrawing, PLAN_VIEW as VIEW } from "./BlueprintDrawing";
 import { SiteText } from "./SiteText";
@@ -55,7 +56,20 @@ function RoomContent({ room }: { room: PlanRoom }) {
 }
 
 /** Místnost ve výkresu: skutečné tlačítko položené přesně nad svůj obdélník v SVG. */
-export function Room({ room, onOpen }: { room: PlanRoom; onOpen: (room: PlanRoom) => void }) {
+export function Room({
+  room,
+  onOpen,
+  onHot,
+}: {
+  room: PlanRoom;
+  onOpen: (room: PlanRoom) => void;
+  /** Hlásí výkresu, nad kterou místností je kurzor nebo fokus (zvýrazní její zařízení). */
+  onHot?: (id: string | null) => void;
+}) {
+  const enter = () => {
+    onHot?.(room.id);
+    playSound("tick");
+  };
   return (
     <button
       type="button"
@@ -66,7 +80,15 @@ export function Room({ room, onOpen }: { room: PlanRoom; onOpen: (room: PlanRoom
         width: pct(room.w, VIEW.w),
         height: pct(room.h, VIEW.h),
       }}
-      onClick={() => onOpen(room)}
+      data-align={room.align}
+      onClick={() => {
+        playSound("open");
+        onOpen(room);
+      }}
+      onPointerEnter={enter}
+      onPointerLeave={() => onHot?.(null)}
+      onFocus={() => onHot?.(room.id)}
+      onBlur={() => onHot?.(null)}
       aria-haspopup="dialog"
     >
       <span className="bp-code">{room.code}</span>
@@ -149,13 +171,29 @@ export function FloorPlan({
   caption: string;
 }) {
   const [open, setOpen] = useState<PlanRoom | null>(null);
+  const [hot, setHot] = useState<string | null>(null);
+  const [sound, setSound] = useState(false);
+  // Uloženou volbu zvuku čteme až v prohlížeči, aby se serverové HTML nelišilo.
+  useEffect(() => setSound(soundEnabled()), []);
   return (
     <div className="bp-plan" data-reveal="plan">
-      <div className="bp-drawing">
-        <BlueprintDrawing rooms={rooms} decor={decor} title={title} />
+      <div className="bp-drawing" data-hot={hot ?? undefined}>
+        <BlueprintDrawing rooms={rooms} decor={decor} title={title} hot={hot} />
         {rooms.map((room) => (
-          <Room key={room.id} room={room} onOpen={setOpen} />
+          <Room key={room.id} room={room} onOpen={setOpen} onHot={setHot} />
         ))}
+        <button
+          type="button"
+          className="bp-sound"
+          aria-pressed={sound}
+          onClick={() => {
+            setSoundEnabled(!sound);
+            setSound(!sound);
+          }}
+        >
+          {sound ? <Volume2 aria-hidden /> : <VolumeX aria-hidden />}
+          <SiteText>{sound ? "Zvuk zapnutý" : "Zvuk vypnutý"}</SiteText>
+        </button>
       </div>
       <DimensionLine className="bp-plan-dim">
         <SiteText>{caption}</SiteText>

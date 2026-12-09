@@ -1853,6 +1853,20 @@
     ]
   },
   {
+    "key": "text_c0b75cd4",
+    "default": "Zvuk zapnutý",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_318c6838",
+    "default": "Zvuk vypnutý",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
     "key": "text_bc578dd4",
     "default": ".bp-drawing,.bp-plan-dim{display:none!important}.bp-cut{display:grid!important}",
     "groups": [
@@ -5571,8 +5585,8 @@
     ]
   },
   {
-    "key": "text_bfafd53e",
-    "default": "Vstupní hala",
+    "key": "text_f4c50d4d",
+    "default": "Předsíň",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5630,6 +5644,13 @@
   {
     "key": "text_4e1ed5ef",
     "default": "Překvapení v katastru se ukáže na začátku, ne před podpisem smlouvy.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_78e32de5",
+    "default": "right",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5706,8 +5727,8 @@
     ]
   },
   {
-    "key": "text_224662e9",
-    "default": "Knihovna",
+    "key": "text_e122ae4f",
+    "default": "Ložnice",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5777,8 +5798,8 @@
     ]
   },
   {
-    "key": "text_fccdea5",
-    "default": "Trezor",
+    "key": "text_d69eb2be",
+    "default": "Komora",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5841,8 +5862,8 @@
     ]
   },
   {
-    "key": "text_41e31423",
-    "default": "Ateliér",
+    "key": "text_2725ca46",
+    "default": "Kuchyně",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5975,8 +5996,8 @@
     ]
   },
   {
-    "key": "text_cc8c3353",
-    "default": "Terasa",
+    "key": "text_d9ade8bc",
+    "default": "Balkon",
     "groups": [
       "Půdorys služeb"
     ]
@@ -6082,13 +6103,6 @@
     ]
   },
   {
-    "key": "text_5d5f98ce",
-    "default": "Technická místnost",
-    "groups": [
-      "Půdorys služeb"
-    ]
-  },
-  {
     "key": "text_af7561ca",
     "default": "Převod energií, vody a internetu",
     "groups": [
@@ -6141,13 +6155,6 @@
   {
     "key": "text_f53e5c9f",
     "default": "Zeptat se na postup",
-    "groups": [
-      "Půdorys služeb"
-    ]
-  },
-  {
-    "key": "text_f4c50d4d",
-    "default": "Předsíň",
     "groups": [
       "Půdorys služeb"
     ]
@@ -6262,6 +6269,48 @@
   {
     "key": "text_4d8148c2",
     "default": "Zeptat se na koupi",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_fed4ab62",
+    "default": "KOUPELNA",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_30cb3740",
+    "default": "bath",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_3df7ce8f",
+    "default": "WC",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_5e47b2cf",
+    "default": "wc",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_1d370d81",
+    "default": "KOUPELNA A WC",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_d5187442",
+    "default": "bathwc",
     "groups": [
       "Půdorys služeb"
     ]
