@@ -1,0 +1,349 @@
+/* „Půdorys“ – vizuální jazyk verze 2.0: tenké linky, kóty, modrotisková mřížka.
+   Staví jen na stávajících tokenech webu (ink, sea, accent, surface). */
+:root {
+  --bp-line: color-mix(in oklab, var(--ink) 78%, var(--background));
+  --bp-grid: color-mix(in oklab, var(--ink) 5%, transparent);
+  --bp-material: color-mix(in oklab, var(--accent) 9%, var(--background));
+  --bp-material-strong: color-mix(in oklab, var(--accent) 20%, var(--background));
+}
+
+/* Arch výkresu: jemná mřížka pod obsahem sekce. */
+.bp-sheet {
+  background-color: var(--background);
+  background-image:
+    linear-gradient(var(--bp-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bp-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Technický popisek: malé kapitálky s prostrkáním. */
+.bp-code,
+.bp-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bp-line);
+}
+
+/* Kóta: čára s koncovými značkami a popiskem uprostřed. */
+.bp-dim {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bp-line);
+}
+.bp-dim::before {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 9px;
+  transform: translateY(-50%);
+  border-inline: 1px solid var(--bp-line);
+  background: linear-gradient(var(--bp-line), var(--bp-line)) center / 100% 1px no-repeat;
+}
+.bp-dim > span {
+  position: relative;
+  padding-inline: 14px;
+  background: var(--bp-dim-bg, var(--background));
+  text-align: center;
+}
+
+/* Výkres na počítači: bílý papír, antracitové linky, měď jen jako drobný akcent. */
+.bp-plan {
+  margin-top: 48px;
+}
+.bp-drawing {
+  position: relative;
+  display: none;
+  aspect-ratio: 720 / 508;
+}
+.bp-drawing svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.bp-plan-dim {
+  display: none;
+}
+.bp-fill {
+  fill: var(--background);
+}
+/* Tenké linky drží šířku v pixelech; kreslené zdi ne (pathLength a kreslení by se rozešly). */
+.bp-drawing svg :is(.bp-thin, .bp-hair, .bp-furniture *) {
+  vector-effect: non-scaling-stroke;
+}
+.bp-line,
+.bp-wall,
+.bp-thin,
+.bp-hair,
+.bp-furniture * {
+  fill: none;
+  stroke: var(--ink);
+}
+/* Příčky. */
+.bp-line {
+  stroke-width: 1.5;
+}
+.bp-line[data-outdoor] {
+  stroke-width: 1;
+  stroke-dasharray: 0.014 0.009;
+}
+/* Obvodová zeď – nejsilnější čára výkresu. */
+.bp-wall {
+  stroke-width: 4.5;
+  stroke-linejoin: miter;
+}
+.bp-thin {
+  stroke-width: 1.25;
+}
+.bp-hair {
+  stroke-width: 0.75;
+  opacity: 0.55;
+}
+.bp-furniture * {
+  stroke-width: 0.75;
+  opacity: 0.38;
+}
+/* Otvor ve zdi: překryje čáru barvou papíru. */
+.bp-gap {
+  fill: var(--background);
+  stroke: none;
+}
+.bp-entry text,
+.bp-stamp {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  fill: var(--ink);
+}
+.bp-stamp {
+  opacity: 0.6;
+}
+.bp-room {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: clamp(12px, 1.5vw, 20px);
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  /* Výplň se násobí s výkresem, takže linky zařízení zůstávají vidět. */
+  mix-blend-mode: multiply;
+  transition: background-color 0.4s ease;
+}
+.bp-room:hover,
+.bp-room:focus-visible {
+  background: var(--surface);
+}
+.bp-room:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -6px;
+}
+.bp-room .bp-code {
+  position: absolute;
+  top: clamp(12px, 1.5vw, 20px);
+  left: clamp(12px, 1.5vw, 20px);
+  transition: color 0.4s ease;
+}
+.bp-room:hover .bp-code,
+.bp-room:focus-visible .bp-code {
+  color: var(--accent);
+}
+.bp-room-arrow {
+  position: absolute;
+  top: clamp(10px, 1.4vw, 18px);
+  right: clamp(10px, 1.4vw, 18px);
+  width: 16px;
+  height: 16px;
+  color: var(--accent);
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+.bp-room:hover .bp-room-arrow,
+.bp-room:focus-visible .bp-room-arrow {
+  opacity: 1;
+  transform: none;
+}
+.bp-room-name {
+  font-family: var(--font-display);
+  font-size: clamp(17px, 1.75vw, 25px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.bp-room-title {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--muted-foreground);
+}
+
+/* Panel místnosti a rozbalené patro. */
+.bp-panel {
+  max-height: min(88dvh, 720px);
+  overflow-y: auto;
+  gap: 10px;
+  border-color: var(--bp-line);
+  border-radius: 2px;
+}
+.bp-worry {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--accent);
+}
+.bp-list {
+  display: grid;
+  gap: 8px;
+}
+.bp-list li {
+  position: relative;
+  padding-left: 22px;
+  line-height: 1.5;
+}
+.bp-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 12px;
+  height: 1px;
+  background: var(--bp-line);
+}
+.bp-risk {
+  padding-left: 14px;
+  border-left: 2px solid var(--accent);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Mobil: řez domem po patrech. */
+.bp-cut {
+  display: grid;
+  border-left: 2.5px solid var(--bp-line);
+}
+.bp-floor {
+  border-bottom: 1px solid var(--bp-line);
+  background: var(--bp-material);
+}
+.bp-floor:first-child {
+  border-top: 1px solid var(--bp-line);
+}
+.bp-floor summary {
+  display: grid;
+  gap: 4px;
+  padding: 18px 44px 18px 18px;
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+}
+.bp-floor summary::-webkit-details-marker {
+  display: none;
+}
+.bp-floor summary::after {
+  content: "+";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--bp-line);
+}
+.bp-floor[open] summary::after {
+  content: "–";
+}
+.bp-floor summary:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -3px;
+}
+.bp-floor-body {
+  padding: 4px 18px 24px;
+  background: var(--background);
+}
+
+@media (min-width: 768px) {
+  .bp-drawing {
+    display: block;
+  }
+  .bp-plan-dim {
+    display: flex;
+  }
+  .bp-cut {
+    display: none;
+  }
+}
+
+/* Kreslení výkresu: jen když PageMotion běží (tedy s JS a bez omezeného pohybu). */
+.motion-ready .bp-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.8s cubic-bezier(0.3, 0.6, 0.2, 1) calc(var(--i, 0) * 140ms);
+}
+.motion-ready .bp-fill {
+  opacity: 0;
+  transition: opacity 0.9s ease calc(0.9s + var(--i, 0) * 140ms);
+}
+.motion-visible .bp-draw {
+  stroke-dashoffset: 0;
+}
+.motion-visible .bp-fill {
+  opacity: 1;
+}
+/* Čárkovaná terasa by při kreslení ztratila čárky – jen se prolne. */
+.motion-ready .bp-line[data-outdoor] {
+  stroke-dasharray: 0.014 0.009;
+  stroke-dashoffset: 0;
+  opacity: 0;
+  transition: opacity 0.9s ease 1.2s;
+}
+.motion-visible .bp-line[data-outdoor] {
+  opacity: 1;
+}
+
+/* Cesta bytem: proces prodeje s kótou celkové délky. */
+.bp-journey-dim {
+  --bp-dim-bg: var(--ink);
+  color: color-mix(in oklab, var(--ink-foreground) 80%, transparent);
+  margin-top: 40px;
+}
+.bp-journey-dim::before {
+  border-color: currentColor;
+  background-image: linear-gradient(currentColor, currentColor);
+}
+.bp-phase {
+  margin-top: 14px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+/* Dveře, okna, kóty a zařízení se objeví až po nakreslení zdí. */
+.motion-ready :is(.bp-openings, .bp-chain, .bp-entry, .bp-stamp, .bp-furniture) {
+  opacity: 0;
+  transition: opacity 1s ease 1.9s;
+}
+.motion-visible :is(.bp-openings, .bp-chain, .bp-entry, .bp-stamp, .bp-furniture) {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bp-room,
+  .bp-room-arrow,
+  .bp-room .bp-code {
+    transition: none;
+  }
+}

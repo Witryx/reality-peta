@@ -4,7 +4,9 @@ import { useWebsiteImageHidden } from "@/lib/website-context";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import kitchen from "@/assets/prop-kitchen.jpg";
 import { pageHead, websiteValues } from "@/lib/seo";
-import { ProcessList, SectionHead, ServicesGrid } from "@/components/Sections";
+import { ProcessList, SectionHead } from "@/components/Sections";
+import { DimensionLine, FloorPlan } from "@/components/Blueprint";
+import { serviceDecor, serviceRooms } from "@/data/floorplan";
 import { FaqSection } from "@/components/FaqSection";
 import { EgyptSection } from "@/components/EgyptSection";
 
@@ -26,13 +28,21 @@ function Page() {
   const hidden = useWebsiteImageHidden("image.services");
   return (
     <>
-      <section className="container-page py-16 md:py-24">
-        <SectionHead
-          eyebrow="Služby napříč Českem"
-          title="Vše kolem vašeho bydlení na jednom místě"
-          intro="Ať prodáváte, kupujete, pronajímáte nebo hledáte cestu v náročné životní situaci, nejprve vás vyslechnu. Společně vybereme postup, který dává smysl právě vám."
-        />
-        <ServicesGrid cta />
+      <section className="bp-sheet py-16 md:py-24">
+        <div className="container-page">
+          <SectionHead
+            eyebrow="Služby napříč Českem"
+            title="Vše kolem vašeho bydlení na jednom místě"
+            intro="Projděte si prodej jako byt. Každá místnost je jedna část mé práce a jedna starost, kterou za Vás vyřeším."
+          />
+          <FloorPlan
+            rooms={serviceRooms}
+            decor={serviceDecor}
+            title="PŮDORYS SLUŽEB · VÝKRES 01"
+            name="sluzby"
+            caption="Od prvního hovoru po předání klíčů"
+          />
+        </div>
       </section>
       <EgyptSection />
       <section
@@ -66,7 +76,10 @@ function Page() {
       <section className="bg-ink py-20 text-ink-foreground md:py-28">
         <div className="container-page [&_.eyebrow]:text-ink-foreground/60 [&_p]:text-ink-foreground/75">
           <SectionHead eyebrow="Jak pracuji" title="Proces prodeje" />
-          <ProcessList />
+          <ProcessList journey />
+          <DimensionLine className="bp-journey-dim">
+            <SiteText>{"Prodej obvykle trvá 2–6 měsíců při správné ceně"}</SiteText>
+          </DimensionLine>
         </div>
       </section>
       <FaqSection />

@@ -23,6 +23,8 @@ import { ArrowUpRight } from "lucide-react";
 import { CollaborationStrip } from "@/components/CollaborationStrip";
 import { SituationPicker } from "@/components/SituationPicker";
 import { HeroChains } from "@/components/HeroChains";
+import { FloorPlan } from "@/components/Blueprint";
+import { serviceDecor, serviceRooms } from "@/data/floorplan";
 
 /**
  * Homepage shows what is for sale now: active Czech listings (featured first), then „Připravuji“
@@ -160,6 +162,23 @@ function Home() {
           </div>
           <CompactPropertyGrid properties={featured} className="mt-8" />
           <PresentationNote />
+        </div>
+      </section>
+
+      <section className="bp-sheet border-t py-16 md:py-24">
+        <div className="container-page">
+          <SectionHead
+            eyebrow="Jak pracuji"
+            title="Celý prodej pod jednou střechou"
+            intro="Vyberte místnost a uvidíte, co v ní pro Vás udělám."
+          />
+          <FloorPlan
+            rooms={serviceRooms}
+            decor={serviceDecor}
+            title="PŮDORYS SLUŽEB · VÝKRES 01"
+            name="uvod-sluzby"
+            caption="Od prvního hovoru po předání klíčů"
+          />
         </div>
       </section>
 
