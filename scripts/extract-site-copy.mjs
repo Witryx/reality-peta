@@ -46,6 +46,7 @@ const groups = {
   "AdLandingChrome.tsx": "Reklamní stránky",
   "Blueprint.tsx": "Půdorys služeb",
   "proverka.tsx": "Prověrka nemovitosti",
+  "dan-z-prodeje.tsx": "Kalkulačky",
   "Proverka.tsx": "Prověrka nemovitosti",
   "EgyptMap.tsx": "Egypt",
   "ValuationWizard.tsx": "Odhad ceny",

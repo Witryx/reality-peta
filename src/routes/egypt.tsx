@@ -5,12 +5,7 @@ import { pageHead, websiteValues } from "@/lib/seo";
 import { EgyptSection } from "@/components/EgyptSection";
 import { AboutCard } from "@/components/AboutCard";
 import { EgyptScene } from "@/components/SectionVisuals";
-import {
-  CompactPropertyGrid,
-  EgyptReasons,
-  EgyptSteps,
-  egyptOfferOrder,
-} from "@/components/HomeSections";
+import { CompactPropertyGrid, EgyptSteps, egyptOfferOrder } from "@/components/HomeSections";
 import { SectionHead } from "@/components/Sections";
 import { EgyptAlertForm } from "@/components/AdLanding";
 import { ContactLinks } from "@/components/ContactLinks";
@@ -130,35 +125,15 @@ function Page() {
             </SiteText>
           </p>
         )}
-        <PropertyContactCta buyer />
-      </section>
-
-      {/* 2b. Where the flats are + what the price covers, drawn as a flat. */}
-      <section className="bp-sheet py-16 md:py-24">
-        <div className="container-page">
-          <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
-            <SectionHead
-              eyebrow="Kde byty jsou"
-              title="Centrum Hurghady, ne okraj"
-              intro="Na mapě vidíte byty z aktuální nabídky. Každý z nich jsem osobně prošel."
-            />
-            <EgyptMap properties={egypt} />
-          </div>
-          <div className="mt-16 md:mt-24">
-            <SectionHead
-              eyebrow="Co je v ceně"
-              title="Byt připravený k nastěhování"
-              intro="Vyberte si místnost a uvidíte, co pro Vás zařídím."
-            />
-            <FloorPlan
-              rooms={egyptRooms}
-              decor={egyptDecor}
-              title="BYT V HURGHADĚ · CO JE V CENĚ"
-              name="egypt-plan"
-              caption="Půdorys je ilustrační"
-            />
-          </div>
+        <div className="mt-14 grid items-center gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+          <SectionHead
+            eyebrow="Kde byty jsou"
+            title="Centrum Hurghady, ne okraj"
+            intro="Na mapě vidíte byty z aktuální nabídky. Každý z nich jsem osobně prošel."
+          />
+          <EgyptMap properties={egypt} />
         </div>
+        <PropertyContactCta buyer />
       </section>
 
       {/* 3. Why buy with me and how the purchase goes. */}
@@ -169,7 +144,13 @@ function Page() {
             title="V každém bytě jsem osobně byl"
             intro="Nabízím jen byty v centru Hurghady, kde se žije celý rok. Víte přesně, co kupujete i kolik zaplatíte."
           />
-          <EgyptReasons />
+          <FloorPlan
+            rooms={egyptRooms}
+            decor={egyptDecor}
+            title="BYT V HURGHADĚ · CO JE V CENĚ"
+            name="egypt-plan"
+            caption="Klikněte na místnost a uvidíte, co je v ceně"
+          />
           <EgyptSteps />
         </div>
       </section>

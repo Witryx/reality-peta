@@ -4,9 +4,11 @@
  */
 export interface PlanRoom {
   id: string;
-  /** Technický popisek jako na výkresu, např. „01 / VSTUP“. */
+  /** Číslo kroku, např. „KROK 1“. Místnosti se řadí podle něj. */
   code: string;
+  /** Krátký název služby – hlavní popisek ve výkresu. */
   name: string;
+  /** Delší název služby – nadpis panelu. */
   title: string;
   /** Obava klienta, kterou místnost řeší. */
   worry: string;
@@ -48,12 +50,13 @@ export interface PlanDecor {
   }[];
 }
 
+// Id místností jsou jen klíče obsahu; kroky jdou bytem dokola od vstupu (zařízení je kulisa).
 export const serviceRooms: PlanRoom[] = [
   {
     id: "vstup",
     furniture: "hall",
-    code: "01 / PŘEDSÍŇ",
-    name: "Předsíň",
+    code: "KROK 1",
+    name: "První hovor",
     title: "První hovor a prověrka nemovitosti",
     worry: "Nevím, kde začít.",
     text: "Začneme krátkým hovorem. Řeknete mi, co řešíte, a já si nemovitost prověřím dřív, než cokoli navrhnu.",
@@ -74,8 +77,8 @@ export const serviceRooms: PlanRoom[] = [
   {
     id: "pracovna",
     furniture: "desk",
-    code: "02 / PRACOVNA",
-    name: "Pracovna",
+    code: "KROK 2",
+    name: "Ocenění",
     title: "Ocenění a strategie ceny",
     worry: "Bojím se, že prodám levně.",
     text: "Cenu stavím na skutečných prodejích v okolí, ne na cenách z inzerátů. Dostanete číslo i jeho zdůvodnění.",
@@ -94,9 +97,9 @@ export const serviceRooms: PlanRoom[] = [
   },
   {
     id: "loznice",
-    furniture: "bed",
-    code: "03 / LOŽNICE",
-    name: "Ložnice",
+    furniture: "storage",
+    code: "KROK 6",
+    name: "Právní servis",
     title: "Právní servis",
     worry: "Bojím se podvodu a chyb ve smlouvách.",
     text: "Smlouvy připravuje advokát a peníze jdou přes úschovu. Řeším i dědictví, spoluvlastnické podíly a exekuce.",
@@ -108,16 +111,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Peníze se uvolní až ve chvíli, kdy je převod bezpečně hotový.",
     cta: { label: "Probrat Vaši situaci", to: "/kontakt" },
-    x: 220,
-    y: 20,
-    w: 210,
-    h: 170,
+    x: 200,
+    y: 290,
+    w: 200,
+    h: 130,
   },
   {
     id: "komora",
-    furniture: "storage",
-    code: "04 / KOMORA",
-    name: "Komora",
+    furniture: "living",
+    code: "KROK 5",
+    name: "Financování a daně",
     title: "Financování a daně",
     worry: "Kupující nedostane hypotéku. Nevím, jestli budu danit.",
     text: "Financování kupujícího si ověřím dřív, než nemovitost zarezervuji. K daním Vás propojím s daňovým poradcem.",
@@ -128,16 +131,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Rezervace nespadne kvůli hypotéce, o které se dalo vědět předem.",
     cta: { label: "Probrat financování", to: "/kontakt" },
-    x: 200,
-    y: 290,
-    w: 200,
-    h: 130,
+    x: 400,
+    y: 190,
+    w: 300,
+    h: 230,
   },
   {
     id: "kuchyne",
-    furniture: "kitchen",
-    code: "05 / KUCHYNĚ",
-    name: "Kuchyně",
+    furniture: "bed",
+    code: "KROK 3",
+    name: "Foto a inzerce",
     title: "Foto, video a inzerce",
     worry: "Moje nemovitost se ztratí mezi ostatními.",
     text: "Nemovitost ukážu pravdivě a v dobrém světle. Nabídku dostanu k lidem, kteří takové bydlení opravdu hledají.",
@@ -149,16 +152,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Nabídku uvidí správní zájemci hned v prvních dnech.",
     cta: { label: "Probrat prezentaci", to: "/kontakt" },
-    x: 430,
+    x: 220,
     y: 20,
-    w: 150,
+    w: 210,
     h: 170,
   },
   {
     id: "obyvak",
-    furniture: "living",
-    code: "06 / OBÝVÁK",
-    name: "Obývací pokoj",
+    furniture: "kitchen",
+    code: "KROK 4",
+    name: "Prohlídky",
     title: "Prohlídky a vyjednávání",
     worry: "Nechci cizí lidi bez kontroly.",
     text: "Zájemce si předem ověřím a prohlídky vedu osobně. O ceně a podmínkách jednám za Vás.",
@@ -170,16 +173,16 @@ export const serviceRooms: PlanRoom[] = [
     ],
     risk: "Domů Vám přijdou jen lidé, kteří o koupi opravdu uvažují.",
     cta: { label: "Domluvit první hovor", to: "/kontakt" },
-    x: 400,
-    y: 190,
-    w: 300,
-    h: 230,
+    x: 430,
+    y: 20,
+    w: 150,
+    h: 170,
   },
   {
     id: "balkon",
     furniture: "terrace",
-    code: "07 / BALKON",
-    name: "Balkon",
+    code: "KROK 7",
+    name: "Předání klíčů",
     title: "Kupní smlouva a předání",
     worry: "Co když se to na konci pokazí?",
     text: "Dotáhnu podpis kupní smlouvy, zápis v katastru i předání. Jsem u toho až do posledního klíče.",
@@ -203,8 +206,8 @@ export const egyptRooms: PlanRoom[] = [
   {
     id: "zarizeni",
     furniture: "living",
-    code: "01 / OBÝVÁK",
-    name: "Obývací pokoj",
+    code: "V CENĚ 1",
+    name: "Zařízený byt",
     title: "Plně zařízený byt",
     worry: "Nechci na dálku vybavovat byt.",
     text: "Byt přebíráte zařízený a připravený k bydlení. V každém bytě, který nabízím, jsem osobně byl.",
@@ -223,8 +226,8 @@ export const egyptRooms: PlanRoom[] = [
   {
     id: "energie",
     furniture: "meter",
-    code: "04 / KOMORA",
-    name: "Komora",
+    code: "V CENĚ 4",
+    name: "Energie a internet",
     title: "Převod energií, vody a internetu",
     worry: "Nevím, jak se v Egyptě přepisují služby.",
     text: "Převod elektřiny, vody a internetu vyřídíme za Vás na místě.",
@@ -239,8 +242,8 @@ export const egyptRooms: PlanRoom[] = [
   {
     id: "sprava",
     furniture: "bed",
-    code: "02 / LOŽNICE",
-    name: "Ložnice",
+    code: "V CENĚ 2",
+    name: "Správa a úklid",
     title: "Správa a úklid v nepřítomnosti",
     worry: "Kdo se o byt postará, když tam nebudu?",
     text: "Když jste v Česku, o byt se na místě staráme. Před Vaším příjezdem je uklizeno.",
@@ -255,8 +258,8 @@ export const egyptRooms: PlanRoom[] = [
   {
     id: "pravo",
     furniture: "hall",
-    code: "03 / PŘEDSÍŇ",
-    name: "Předsíň",
+    code: "V CENĚ 3",
+    name: "Právní servis",
     title: "Právní servis v ceně",
     worry: "Nerozumím egyptským smlouvám.",
     text: "Koupi provází egyptský právník, kterého osobně znám. Smlouvy Vám vysvětlím česky.",
@@ -327,3 +330,4 @@ export const egyptDecor: PlanDecor = {
 
 // Pořadí v seznamu (mobil) podle čísel místností.
 egyptRooms.sort((a, b) => a.code.localeCompare(b.code));
+serviceRooms.sort((a, b) => a.code.localeCompare(b.code));

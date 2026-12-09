@@ -53,6 +53,7 @@ function Listing() {
   return (
     <div className="container-page py-16 md:py-24">
       <SectionHead
+        as="h1"
         eyebrow="Nabídka"
         title="Nemovitosti"
         intro="Každou nemovitost osobně znám a rád vám o ní řeknu víc."

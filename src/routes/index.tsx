@@ -23,8 +23,8 @@ import { ArrowUpRight } from "lucide-react";
 import { CollaborationStrip } from "@/components/CollaborationStrip";
 import { SituationPicker } from "@/components/SituationPicker";
 import { HeroChains } from "@/components/HeroChains";
-import { FloorPlan } from "@/components/Blueprint";
-import { serviceDecor, serviceRooms } from "@/data/floorplan";
+import { Proverka } from "@/components/Proverka";
+import { serviceRooms } from "@/data/floorplan";
 
 /**
  * Homepage shows what is for sale now: active Czech listings (featured first), then „Připravuji“
@@ -160,52 +160,59 @@ function Home() {
               <SiteText>{"Celá nabídka i prodané"}</SiteText>
             </Link>
           </div>
-          <CompactPropertyGrid properties={featured} className="mt-8" />
+          {featured.length ? (
+            <CompactPropertyGrid properties={featured} className="mt-8" />
+          ) : (
+            <p className="mt-8 rounded-lg border border-dashed bg-card p-8 text-muted-foreground">
+              <SiteText>
+                {
+                  "Nové nabídky právě připravuji. Podívejte se na prodané nemovitosti, nebo mi napište, co hledáte."
+                }
+              </SiteText>
+            </p>
+          )}
           <PresentationNote />
         </div>
       </section>
 
-      <section className="bp-sheet border-t py-16 md:py-24">
-        <div className="container-page">
-          <SectionHead
-            eyebrow="Jak pracuji"
-            title="Celý prodej pod jednou střechou"
-            intro="Vyberte místnost a uvidíte, co v ní pro Vás udělám."
-          />
-          <FloorPlan
-            rooms={serviceRooms}
-            decor={serviceDecor}
-            title="PŮDORYS SLUŽEB · VÝKRES 01"
-            name="uvod-sluzby"
-            caption="Od prvního hovoru po předání klíčů"
-          />
+      <section className="bp-sheet border-t py-12 md:py-16" aria-labelledby="kroky-uvod">
+        <div className="container-page bp-strip">
+          <div>
+            <p className="bp-code">
+              <SiteText>{"Jak pracuji"}</SiteText>
+            </p>
+            <h2 id="kroky-uvod" className="mt-3 text-3xl leading-tight md:text-4xl">
+              <SiteText>{"Celý prodej v sedmi krocích"}</SiteText>
+            </h2>
+            <ol className="bp-steps mt-4">
+              {serviceRooms.map((room) => (
+                <li key={room.id}>
+                  <SiteText>{room.name}</SiteText>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <Link to="/sluzby" className="btn btn-primary">
+            <SiteText>{"Projít kroky prodeje"}</SiteText>
+          </Link>
         </div>
       </section>
 
       <section className="border-t py-16 md:py-24" aria-labelledby="proverka-uvod">
-        <div className="container-page grid items-center gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
-          <div>
-            <p className="bp-code">
-              <SiteText>{"Prověrka nemovitosti"}</SiteText>
-            </p>
-            <h2 id="proverka-uvod" className="mt-3 text-3xl leading-tight md:text-5xl">
-              <SiteText>{"Víte, co o Vaší nemovitosti říká katastr?"}</SiteText>
-            </h2>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              <SiteText>
-                {
-                  "Zadejte adresu. Ukážu Vám parcelu, katastrální mapu a co je dobré ověřit před prodejem."
-                }
-              </SiteText>
-            </p>
-          </div>
-          <div className="lg:justify-self-end">
-            <Link to="/proverka" className="btn btn-primary">
-              <SiteText>{"Prověřit nemovitost"}</SiteText>
-            </Link>
-            <p className="mt-3 text-sm text-muted-foreground">
-              <SiteText>{"Zdarma, z veřejných dat ČÚZK."}</SiteText>
-            </p>
+        <div className="container-page">
+          <p className="bp-code">
+            <SiteText>{"Prověrka nemovitosti"}</SiteText>
+          </p>
+          <h2 id="proverka-uvod" className="mt-3 max-w-3xl text-3xl leading-tight md:text-5xl">
+            <SiteText>{"Víte, co o Vaší nemovitosti říká katastr?"}</SiteText>
+          </h2>
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
+            <SiteText>
+              {"Napište adresu. Hned uvidíte parcelu a katastrální mapu. Zdarma a bez registrace."}
+            </SiteText>
+          </p>
+          <div className="mt-8">
+            <Proverka />
           </div>
         </div>
       </section>

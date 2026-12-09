@@ -8,7 +8,6 @@ import { ProcessList, SectionHead } from "@/components/Sections";
 import { DimensionLine, FloorPlan } from "@/components/Blueprint";
 import { serviceDecor, serviceRooms } from "@/data/floorplan";
 import { FaqSection } from "@/components/FaqSection";
-import { SaleTaxCheck } from "@/components/SaleTaxCheck";
 import { EgyptSection } from "@/components/EgyptSection";
 
 export const Route = createFileRoute("/sluzby")({
@@ -32,9 +31,10 @@ function Page() {
       <section className="bp-sheet py-16 md:py-24">
         <div className="container-page">
           <SectionHead
+            as="h1"
             eyebrow="Služby napříč Českem"
             title="Vše kolem vašeho bydlení na jednom místě"
-            intro="Projděte si prodej jako byt. Každá místnost je jedna část mé práce a jedna starost, kterou za Vás vyřeším."
+            intro="Prodej má sedm kroků. Klikněte na kterýkoli z nich a uvidíte, co přesně pro Vás udělám."
           />
           <FloorPlan
             rooms={serviceRooms}
@@ -85,12 +85,16 @@ function Page() {
       </section>
       <section className="bp-sheet py-20 md:py-28">
         <div className="container-page">
-          <SectionHead
-            eyebrow="Daň z prodeje"
-            title="Zaplatíte z prodeje daň?"
-            intro="Odpovězte na několik otázek. Hned uvidíte, zda je příjem z prodeje pravděpodobně osvobozen od daně z příjmů."
-          />
-          <SaleTaxCheck />
+          <div className="bp-strip">
+            <SectionHead
+              eyebrow="Daň z prodeje"
+              title="Zaplatíte z prodeje daň?"
+              intro="Odpovězte na pár otázek a hned uvidíte, jestli se Vás daň z příjmů pravděpodobně týká."
+            />
+            <Link to="/dan-z-prodeje" className="btn btn-primary">
+              <SiteText>{"Zjistit, jestli platím daň"}</SiteText>
+            </Link>
+          </div>
         </div>
       </section>
       <FaqSection />

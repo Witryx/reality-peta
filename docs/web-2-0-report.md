@@ -17,6 +17,17 @@ Větev `web-2-0`, nic není pushnuté ani nasazené. Produkční databáze ani `
 
 Už existovalo a zůstává: „Připravuji pro Vás“, „Pomoc s koupí“, tipařský pruh, pravidlo 14 dní pro Novinku a Prodáno, na mobilu v patičce „Uložit kontakt“, QR jen na počítači, blokace AI robotů v `robots.txt`, ceny Egypta v Kč + EUR zaokrouhleně nahoru.
 
+## Úpravy po Tvé kontrole (9. 12. odpoledne)
+
+- **Půdorys se čte jako kroky 1–7**, ne jako hádanka: velkým písmem je služba, číslo kroku jde bytem popořadě od vstupu. Zařízení místností je jen kulisa.
+- **Úvod je kratší**: místo celého půdorysu jen pruh „Celý prodej v sedmi krocích“ s odkazem na Služby. Prověrka má pole pro adresu přímo na úvodu.
+- Když není žádná aktivní nabídka, úvod to řekne větou místo prázdné sekce.
+- Mobilní úvod: třetí údaj („Právník a finance“) se už neuřezává.
+- Služby, Nabídka, Reference a Kontakt mají hlavní nadpis (h1).
+- **Nová stránka `/dan-z-prodeje`** s testem daně (ve Službách zůstal jen odkaz). Je v sitemapě.
+- Stránka Prověrky má navíc tři důvody, proč prověřovat před prodejem.
+- Egypt: mapa je hned u nabídky bytů, půdorys „Co je v ceně“ nahradil čtyři karty v „Proč se mnou“.
+
 ## Ověření
 
 - `npx tsc --noEmit`: 0 chyb (výchozí stav měl 10).

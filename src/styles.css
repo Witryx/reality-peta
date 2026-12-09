@@ -4381,6 +4381,12 @@
   font-size: clamp(0.92rem, 0.75rem + 0.9vw, 1.2rem);
   white-space: nowrap;
 }
+/* Úzký mobil: třetí údaj by se jinak uřízl o okraj. */
+@media (max-width: 480px) {
+  .home-page .hero-facts strong {
+    white-space: normal;
+  }
+}
 .home-page .hero-facts li {
   padding-inline: clamp(0.5rem, 0.3rem + 1vw, 0.9rem);
 }

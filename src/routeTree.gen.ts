@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as BytyUMoreRouteImport } from './routes/byty-u-more'
 import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as DanZProdejeRouteImport } from './routes/dan-z-prodeje'
 import { Route as Design20RouteImport } from './routes/design-2-0'
 import { Route as EgyptRouteImport } from './routes/egypt'
 import { Route as KontaktRouteImport } from './routes/kontakt'
@@ -48,6 +49,11 @@ const BytyUMoreRoute = BytyUMoreRouteImport.update({
 const CookiesRoute = CookiesRouteImport.update({
   id: '/cookies',
   path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DanZProdejeRoute = DanZProdejeRouteImport.update({
+  id: '/dan-z-prodeje',
+  path: '/dan-z-prodeje',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Design20Route = Design20RouteImport.update({
@@ -136,6 +142,7 @@ export interface FileRoutesByFullPath {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/dan-z-prodeje': typeof DanZProdejeRoute
   '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
@@ -158,6 +165,7 @@ export interface FileRoutesByTo {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/dan-z-prodeje': typeof DanZProdejeRoute
   '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
@@ -181,6 +189,7 @@ export interface FileRoutesById {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/dan-z-prodeje': typeof DanZProdejeRoute
   '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
@@ -205,6 +214,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/dan-z-prodeje'
     | '/design-2-0'
     | '/egypt'
     | '/kontakt'
@@ -227,6 +237,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/dan-z-prodeje'
     | '/design-2-0'
     | '/egypt'
     | '/kontakt'
@@ -249,6 +260,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/dan-z-prodeje'
     | '/design-2-0'
     | '/egypt'
     | '/kontakt'
@@ -272,6 +284,7 @@ export interface RootRouteChildren {
   AdminRoute: typeof AdminRoute
   BytyUMoreRoute: typeof BytyUMoreRoute
   CookiesRoute: typeof CookiesRoute
+  DanZProdejeRoute: typeof DanZProdejeRoute
   Design20Route: typeof Design20Route
   EgyptRoute: typeof EgyptRoute
   KontaktRoute: typeof KontaktRoute
@@ -318,6 +331,13 @@ declare module '@tanstack/react-router' {
       path: '/cookies'
       fullPath: '/cookies'
       preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dan-z-prodeje': {
+      id: '/dan-z-prodeje'
+      path: '/dan-z-prodeje'
+      fullPath: '/dan-z-prodeje'
+      preLoaderRoute: typeof DanZProdejeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/design-2-0': {
@@ -440,6 +460,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRoute: AdminRoute,
   BytyUMoreRoute: BytyUMoreRoute,
   CookiesRoute: CookiesRoute,
+  DanZProdejeRoute: DanZProdejeRoute,
   Design20Route: Design20Route,
   EgyptRoute: EgyptRoute,
   KontaktRoute: KontaktRoute,

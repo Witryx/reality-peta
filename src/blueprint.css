@@ -637,3 +637,46 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+/* Ve výkresu je hlavní popisek služba a číslo kroku; delší název je až v panelu. */
+.bp-drawing .bp-room-title {
+  display: none;
+}
+.bp-room .bp-code {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+}
+/* Úzký pruh na úvodu s odkazem na Služby. */
+.bp-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+.bp-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+.bp-steps li::before {
+  content: counter(list-item) " ";
+  font-weight: 700;
+  color: var(--accent);
+}
+.bp-points {
+  display: grid;
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .bp-points {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.bp-points li {
+  border-top: 1.5px solid var(--bp-line);
+  padding-top: 1rem;
+}

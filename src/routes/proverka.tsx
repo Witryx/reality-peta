@@ -37,6 +37,41 @@ function Page() {
         <div className="mt-10">
           <Proverka />
         </div>
+        <h2 className="mt-16 text-3xl leading-tight md:mt-24 md:text-4xl">
+          <SiteText>{"Proč si nemovitost prověřit před prodejem"}</SiteText>
+        </h2>
+        <ul className="bp-points mt-8">
+          <li>
+            <h3 className="font-display text-xl">
+              <SiteText>{"Víte, co přesně prodáváte"}</SiteText>
+            </h3>
+            <p className="mt-2 text-muted-foreground">
+              <SiteText>
+                {"Uvidíte parcelu, katastrální území a druh pozemku tak, jak jsou zapsané."}
+              </SiteText>
+            </p>
+          </li>
+          <li>
+            <h3 className="font-display text-xl">
+              <SiteText>{"Nic Vás nepřekvapí u podpisu"}</SiteText>
+            </h3>
+            <p className="mt-2 text-muted-foreground">
+              <SiteText>
+                {"Zástavy, věcná břemena a plomby ověřím ručně a pošlu Vám je v celém reportu."}
+              </SiteText>
+            </p>
+          </li>
+          <li>
+            <h3 className="font-display text-xl">
+              <SiteText>{"Je to zdarma a nezávazně"}</SiteText>
+            </h3>
+            <p className="mt-2 text-muted-foreground">
+              <SiteText>
+                {"Pracuji s veřejnými daty katastru. Nic neplatíte a k ničemu se nezavazujete."}
+              </SiteText>
+            </p>
+          </li>
+        </ul>
       </div>
     </section>
   );

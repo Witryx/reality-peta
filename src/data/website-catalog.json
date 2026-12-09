@@ -113,6 +113,45 @@
     ]
   },
   {
+    "key": "text_721a1073",
+    "default": "Daň z prodeje nemovitosti – orientační test",
+    "groups": [
+      "Kalkulačky – vyhledávače"
+    ]
+  },
+  {
+    "key": "text_70301d72",
+    "default": "Odpovězte na pár otázek a zjistěte, zda je příjem z prodeje Vaší nemovitosti pravděpodobně osvobozen od daně z příjmů.",
+    "groups": [
+      "Kalkulačky – vyhledávače"
+    ]
+  },
+  {
+    "key": "text_aa753aa5",
+    "default": "Daň z prodeje",
+    "groups": [
+      "Kalkulačky",
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_464d60fe",
+    "default": "Zaplatíte z prodeje daň?",
+    "groups": [
+      "Kalkulačky",
+      "Služby"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_bdd2b581",
+    "default": "Odpovězte na pár otázek a hned uvidíte, jestli se Vás daň z příjmů pravděpodobně týká.",
+    "groups": [
+      "Kalkulačky",
+      "Služby"
+    ]
+  },
+  {
     "key": "text_1c5b07d8",
     "default": "Nemovitosti v Egyptě – bydlení u Rudého moře",
     "groups": [
@@ -259,36 +298,6 @@
     ]
   },
   {
-    "key": "text_cf5a3519",
-    "default": "Co je v ceně",
-    "groups": [
-      "Egypt"
-    ]
-  },
-  {
-    "key": "text_3dca1290",
-    "default": "Byt připravený k nastěhování",
-    "groups": [
-      "Egypt",
-      "Půdorys služeb"
-    ],
-    "role": "heading"
-  },
-  {
-    "key": "text_bc1b3804",
-    "default": "Vyberte si místnost a uvidíte, co pro Vás zařídím.",
-    "groups": [
-      "Egypt"
-    ]
-  },
-  {
-    "key": "text_a737be8d",
-    "default": "BYT V HURGHADĚ · CO JE V CENĚ",
-    "groups": [
-      "Egypt"
-    ]
-  },
-  {
     "key": "text_d8c8ab08",
     "default": "Proč se mnou",
     "groups": [
@@ -306,6 +315,13 @@
   {
     "key": "text_9636f8b6",
     "default": "Nabízím jen byty v centru Hurghady, kde se žije celý rok. Víte přesně, co kupujete i kolik zaplatíte.",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_a737be8d",
+    "default": "BYT V HURGHADĚ · CO JE V CENĚ",
     "groups": [
       "Egypt"
     ]
@@ -524,6 +540,13 @@
     ]
   },
   {
+    "key": "text_69e839cc",
+    "default": "Nové nabídky právě připravuji. Podívejte se na prodané nemovitosti, nebo mi napište, co hledáte.",
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
     "key": "text_39109d5d",
     "default": "Jak pracuji",
     "groups": [
@@ -532,26 +555,18 @@
     ]
   },
   {
-    "key": "text_837c2e90",
-    "default": "Celý prodej pod jednou střechou",
+    "key": "text_a2ac4d29",
+    "default": "Celý prodej v sedmi krocích",
     "groups": [
       "Úvodní stránka"
     ],
     "role": "heading"
   },
   {
-    "key": "text_41839a2c",
-    "default": "Vyberte místnost a uvidíte, co v ní pro Vás udělám.",
+    "key": "text_7fdb0e50",
+    "default": "Projít kroky prodeje",
     "groups": [
       "Úvodní stránka"
-    ]
-  },
-  {
-    "key": "text_eec67478",
-    "default": "PŮDORYS SLUŽEB · VÝKRES 01",
-    "groups": [
-      "Úvodní stránka",
-      "Služby"
     ]
   },
   {
@@ -571,23 +586,8 @@
     "role": "heading"
   },
   {
-    "key": "text_b79a31af",
-    "default": "Zadejte adresu. Ukážu Vám parcelu, katastrální mapu a co je dobré ověřit před prodejem.",
-    "groups": [
-      "Úvodní stránka"
-    ]
-  },
-  {
-    "key": "text_22aa994f",
-    "default": "Prověřit nemovitost",
-    "groups": [
-      "Úvodní stránka",
-      "Půdorys služeb"
-    ]
-  },
-  {
-    "key": "text_be753f61",
-    "default": "Zdarma, z veřejných dat ČÚZK.",
+    "key": "text_cb3f3bb2",
+    "default": "Napište adresu. Hned uvidíte parcelu a katastrální mapu. Zdarma a bez registrace.",
     "groups": [
       "Úvodní stránka"
     ]
@@ -1401,6 +1401,59 @@
     ]
   },
   {
+    "key": "text_d80bf8b",
+    "default": "Proč si nemovitost prověřit před prodejem",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_f2257725",
+    "default": "Víte, co přesně prodáváte",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_cf425ca4",
+    "default": "Uvidíte parcelu, katastrální území a druh pozemku tak, jak jsou zapsané.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_e1fe2fee",
+    "default": "Nic Vás nepřekvapí u podpisu",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_b241a6d1",
+    "default": "Zástavy, věcná břemena a plomby ověřím ručně a pošlu Vám je v celém reportu.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_6b3769a5",
+    "default": "Je to zdarma a nezávazně",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_be38d1f8",
+    "default": "Pracuji s veřejnými daty katastru. Nic neplatíte a k ničemu se nezavazujete.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
     "key": "text_afdda4ee",
     "default": "Reference klientů",
     "groups": [
@@ -1481,8 +1534,15 @@
     "role": "heading"
   },
   {
-    "key": "text_55e3fe71",
-    "default": "Projděte si prodej jako byt. Každá místnost je jedna část mé práce a jedna starost, kterou za Vás vyřeším.",
+    "key": "text_a021c6a4",
+    "default": "Prodej má sedm kroků. Klikněte na kterýkoli z nich a uvidíte, co přesně pro Vás udělám.",
+    "groups": [
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_eec67478",
+    "default": "PŮDORYS SLUŽEB · VÝKRES 01",
     "groups": [
       "Služby"
     ]
@@ -1525,23 +1585,8 @@
     ]
   },
   {
-    "key": "text_aa753aa5",
-    "default": "Daň z prodeje",
-    "groups": [
-      "Služby"
-    ]
-  },
-  {
-    "key": "text_464d60fe",
-    "default": "Zaplatíte z prodeje daň?",
-    "groups": [
-      "Služby"
-    ],
-    "role": "heading"
-  },
-  {
-    "key": "text_b97247e0",
-    "default": "Odpovězte na několik otázek. Hned uvidíte, zda je příjem z prodeje pravděpodobně osvobozen od daně z příjmů.",
+    "key": "text_c535a01f",
+    "default": "Zjistit, jestli platím daň",
     "groups": [
       "Služby"
     ]
@@ -5585,8 +5630,8 @@
     ]
   },
   {
-    "key": "text_f4c50d4d",
-    "default": "Předsíň",
+    "key": "text_d97a7f3e",
+    "default": "První hovor",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5649,6 +5694,13 @@
     ]
   },
   {
+    "key": "text_22aa994f",
+    "default": "Prověřit nemovitost",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
     "key": "text_78e32de5",
     "default": "right",
     "groups": [
@@ -5656,8 +5708,8 @@
     ]
   },
   {
-    "key": "text_4624efab",
-    "default": "Pracovna",
+    "key": "text_5e9ce008",
+    "default": "Ocenění",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5727,13 +5779,6 @@
     ]
   },
   {
-    "key": "text_e122ae4f",
-    "default": "Ložnice",
-    "groups": [
-      "Půdorys služeb"
-    ]
-  },
-  {
     "key": "text_aca9d7b7",
     "default": "Právní servis",
     "groups": [
@@ -5798,13 +5843,6 @@
     ]
   },
   {
-    "key": "text_d69eb2be",
-    "default": "Komora",
-    "groups": [
-      "Půdorys služeb"
-    ]
-  },
-  {
     "key": "text_aa924224",
     "default": "Financování a daně",
     "groups": [
@@ -5862,8 +5900,8 @@
     ]
   },
   {
-    "key": "text_2725ca46",
-    "default": "Kuchyně",
+    "key": "text_60404df4",
+    "default": "Foto a inzerce",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5933,8 +5971,8 @@
     ]
   },
   {
-    "key": "text_6f867019",
-    "default": "Obývací pokoj",
+    "key": "text_58bd71",
+    "default": "Prohlídky",
     "groups": [
       "Půdorys služeb"
     ]
@@ -5996,8 +6034,8 @@
     ]
   },
   {
-    "key": "text_d9ade8bc",
-    "default": "Balkon",
+    "key": "text_5dedf905",
+    "default": "Předání klíčů",
     "groups": [
       "Půdorys služeb"
     ]
@@ -6053,6 +6091,13 @@
     ]
   },
   {
+    "key": "text_e4b7eecd",
+    "default": "Zařízený byt",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
     "key": "text_1cdd4c82",
     "default": "Plně zařízený byt",
     "groups": [
@@ -6082,6 +6127,13 @@
     ]
   },
   {
+    "key": "text_3dca1290",
+    "default": "Byt připravený k nastěhování",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
     "key": "text_9df2bde8",
     "default": "Osobní znalost každého bytu",
     "groups": [
@@ -6098,6 +6150,13 @@
   {
     "key": "text_5c1e3323",
     "default": "Zeptat se na byt",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_8ea7fda0",
+    "default": "Energie a internet",
     "groups": [
       "Půdorys služeb"
     ]
@@ -6155,6 +6214,13 @@
   {
     "key": "text_f53e5c9f",
     "default": "Zeptat se na postup",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4adf66a1",
+    "default": "Správa a úklid",
     "groups": [
       "Půdorys služeb"
     ]

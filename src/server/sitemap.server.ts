@@ -13,6 +13,7 @@ const staticPaths = [
   "/kontakt",
   "/odhad-ceny",
   "/proverka",
+  "/dan-z-prodeje",
   "/clanky/prvni-odhad-zdarma",
 ];
 

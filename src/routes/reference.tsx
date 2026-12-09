@@ -24,7 +24,11 @@ function Page() {
   return (
     <div className="container-page py-16 md:py-24">
       <div className="page-visual-head">
-        <SectionHead eyebrow="Reference" title="Spokojení klienti jsou moje nejlepší vizitka" />
+        <SectionHead
+          as="h1"
+          eyebrow="Reference"
+          title="Spokojení klienti jsou moje nejlepší vizitka"
+        />
         <ReferenceVisual />
       </div>
       <Testimonials />

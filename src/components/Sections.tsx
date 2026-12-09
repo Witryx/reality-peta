@@ -24,19 +24,22 @@ export function SectionHead({
   eyebrow,
   title,
   intro,
+  as: Heading = "h2",
 }: {
   eyebrow: string;
   title: string;
   intro?: string;
+  /** První nadpis stránky má být h1. */
+  as?: "h1" | "h2";
 }) {
   return (
     <div className="max-w-2xl">
       <p className="eyebrow">
         <SiteText>{eyebrow}</SiteText>
       </p>
-      <h2 className="mt-4 text-4xl md:text-6xl">
+      <Heading className="mt-4 text-4xl md:text-6xl">
         <SiteText>{title}</SiteText>
-      </h2>
+      </Heading>
       {intro && (
         <p className="mt-5 text-lg text-muted-foreground">
           <SiteText>{intro}</SiteText>

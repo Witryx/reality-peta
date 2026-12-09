@@ -31,6 +31,7 @@ function Page() {
     <div className="container-page grid items-start gap-14 py-16 md:py-24 lg:grid-cols-[1fr_1.2fr]">
       <div>
         <SectionHead
+          as="h1"
           eyebrow="Kontakt"
           title="Napište mi, nebo rovnou zavolejte"
           intro="Odpovídám osobně, obvykle ještě týž den."
