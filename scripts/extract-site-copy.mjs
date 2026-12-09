@@ -44,6 +44,13 @@ const groups = {
   "AdLanding.tsx": "Reklamní stránky",
   "ShareButtons.tsx": "Detail nemovitosti",
   "AdLandingChrome.tsx": "Reklamní stránky",
+  "Blueprint.tsx": "Půdorys služeb",
+  "proverka.tsx": "Prověrka nemovitosti",
+  "Proverka.tsx": "Prověrka nemovitosti",
+  "EgyptMap.tsx": "Egypt",
+  "ValuationWizard.tsx": "Odhad ceny",
+  "MortgageCalculator.tsx": "Kalkulačky",
+  "SaleTaxCheck.tsx": "Kalkulačky",
 };
 const files = [
   ...(await readdir("src/routes"))
@@ -282,6 +289,7 @@ for (const [filename, group] of [
   ["src/data/energy.ts", "Energetická třída"],
   ["src/data/nearby.ts", "Okolí nemovitosti"],
   ["src/data/types.ts", "Nabídka"],
+  ["src/data/floorplan.ts", "Půdorys služeb"],
 ]) {
   const source = await readFile(filename, "utf8");
   const ast = ts.createSourceFile(filename, source, ts.ScriptTarget.Latest, true);
@@ -293,7 +301,8 @@ for (const [filename, group] of [
         let declaration = node.parent;
         while (declaration && !ts.isVariableDeclaration(declaration))
           declaration = declaration.parent;
-        if (!declaration || !["site", "nav", "footerExtra"].includes(declaration.name.getText(ast))) return;
+        if (!declaration || !["site", "nav", "footerExtra"].includes(declaration.name.getText(ast)))
+          return;
       }
       const parent = ts.isArrayLiteralExpression(node.parent) ? node.parent.parent : node.parent;
       if (
@@ -317,6 +326,12 @@ for (const [filename, group] of [
           "days",
           "time",
           "schema",
+          "id",
+          "code",
+          "to",
+          "furniture",
+          "outline",
+          "wall",
         ].includes(parent.name.getText(ast))
       )
         register(node.text, group, parent.name.getText(ast) === "title", pagesFor(node, ast));

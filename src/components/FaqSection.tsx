@@ -15,6 +15,21 @@ export function FaqSection() {
       className="border-t bg-surface py-14 md:py-20"
       data-reveal="line"
     >
+      <script
+        type="application/ld+json"
+        // FAQPage structured data from the default questions (answers edited in admin may differ slightly).
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: frequentlyAskedQuestions.map((q) => ({
+              "@type": "Question",
+              name: q.question,
+              acceptedAnswer: { "@type": "Answer", text: q.answer },
+            })),
+          }).replace(/</g, "\u003c"),
+        }}
+      />
       <div className="container-page">
         <div className="grid items-end gap-5 lg:grid-cols-2 lg:gap-12">
           <div>

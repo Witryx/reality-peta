@@ -182,6 +182,34 @@ function Home() {
         </div>
       </section>
 
+      <section className="border-t py-16 md:py-24" aria-labelledby="proverka-uvod">
+        <div className="container-page grid items-center gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
+          <div>
+            <p className="bp-code">
+              <SiteText>{"Prověrka nemovitosti"}</SiteText>
+            </p>
+            <h2 id="proverka-uvod" className="mt-3 text-3xl leading-tight md:text-5xl">
+              <SiteText>{"Víte, co o Vaší nemovitosti říká katastr?"}</SiteText>
+            </h2>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
+              <SiteText>
+                {
+                  "Zadejte adresu. Ukážu Vám parcelu, katastrální mapu a co je dobré ověřit před prodejem."
+                }
+              </SiteText>
+            </p>
+          </div>
+          <div className="lg:justify-self-end">
+            <Link to="/proverka" className="btn btn-primary">
+              <SiteText>{"Prověřit nemovitost"}</SiteText>
+            </Link>
+            <p className="mt-3 text-sm text-muted-foreground">
+              <SiteText>{"Zdarma, z veřejných dat ČÚZK."}</SiteText>
+            </p>
+          </div>
+        </div>
+      </section>
+
       <EgyptTeaser properties={egypt} />
 
       <section className="py-16 md:py-24">

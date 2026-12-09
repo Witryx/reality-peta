@@ -2,782 +2,1258 @@
   {
     "key": "text_d7e5a881",
     "default": "Zásady používání cookies",
-    "groups": ["Cookies – vyhledávače"]
+    "groups": [
+      "Cookies – vyhledávače"
+    ]
   },
   {
     "key": "text_2742dade",
     "default": "Jaké cookies web používá a jak můžete změnit svůj souhlas.",
-    "groups": ["Cookies – vyhledávače"]
+    "groups": [
+      "Cookies – vyhledávače"
+    ]
   },
   {
     "key": "text_ddabb505",
     "default": "Právní informace",
-    "groups": ["Cookies", "Ochrana osobních údajů"]
+    "groups": [
+      "Cookies",
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_58f3dcc4",
     "default": "Cookies",
-    "groups": ["Cookies", "Reklamní stránky", "Patička"],
+    "groups": [
+      "Cookies",
+      "Reklamní stránky",
+      "Patička"
+    ],
     "role": "heading"
   },
   {
     "key": "text_3194b3b0",
     "default": "Nezbytné",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_1fbb6499",
     "default": "Uložení vaší volby souhlasu (localStorage „ppr-consent“). Bez nich web nefunguje správně.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_ef20775f",
     "default": "Administrace používá nezbytnou cookie „realty_session“ pro přihlášení správce. Je chráněná před čtením z JavaScriptu a platí nejdéle 8 hodin.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_c7cac61e",
     "default": "Analytické",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_d81c0c30",
     "default": "Google Analytics 4 / Google Tag Manager – anonymní statistiky návštěvnosti. Načtou se až po vašem souhlasu.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_3b10b7d1",
     "default": "Marketingové",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fd4f28d",
     "default": "Google Ads a Meta Pixel – měření účinnosti reklam. Meta Pixel se načte až po vašem souhlasu. Značka Google Ads se načítá vždy, ale bez souhlasu neukládá žádné cookies a neposílá osobní údaje – Googlu předá jen anonymní signál, že proběhla návštěva nebo odeslání formuláře (tzv. režim souhlasu Google).",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_96a3c1b0",
     "default": "Stejný souhlas umožní načtení externího obsahu: Google Map, videí YouTube / Vimeo a virtuálních prohlídek Matterport. Bez souhlasu se vložené mapy a přehrávače nenačítají. Google Mapy můžete otevřít samostatným odkazem.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_af4782f0",
     "default": "Změna souhlasu",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_f647b71f",
     "default": "Souhlas můžete kdykoli změnit nebo odvolat.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_17d6f6d3",
     "default": "Otevřít nastavení cookies",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_1c5b07d8",
     "default": "Nemovitosti v Egyptě – bydlení u Rudého moře",
-    "groups": ["Egypt – vyhledávače"]
+    "groups": [
+      "Egypt – vyhledávače"
+    ]
   },
   {
     "key": "text_936d8304",
     "default": "Nemovitosti v Egyptě s Petrem Pavlátem a partnerskými značkami. Druhý domov i využití majetku, s jasnými informacemi o postupu a rizicích.",
-    "groups": ["Egypt – vyhledávače"]
+    "groups": [
+      "Egypt – vyhledávače"
+    ]
   },
   {
     "key": "text_3988c7c7",
     "default": "Nemovitosti v Egyptě · Hurghada",
-    "groups": ["Egypt", "Úvodní stránka"]
+    "groups": [
+      "Egypt",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_4466e5fc",
     "default": "Váš byt u Rudého moře",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_83a2f634",
     "default": "Byty v centru Hurghady, 4,5 hodiny letu od Prahy. Celý proces v češtině, s právní kontrolou na místě.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_76fe145",
     "default": "od 1,15 mil. Kč",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_ca73befb",
     "default": "byt u moře",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_fe07c286",
     "default": "přímý let z Prahy",
-    "groups": ["Egypt", "Úvodní stránka"]
+    "groups": [
+      "Egypt",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_55996c50",
     "default": "v ceně",
-    "groups": ["Egypt", "Úvodní stránka"]
+    "groups": [
+      "Egypt",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_82d8ed3b",
     "default": "právní servis i provize",
-    "groups": ["Egypt", "Úvodní stránka"]
+    "groups": [
+      "Egypt",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_88145f6",
     "default": "Aktuální nabídka",
-    "groups": ["Egypt", "Úvodní stránka"]
+    "groups": [
+      "Egypt",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_5c66953",
     "default": "Byty u Rudého moře",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_d7e1af08",
     "default": "Egypt",
-    "groups": ["Egypt", "Identita", "Nabídka"]
+    "groups": [
+      "Egypt",
+      "Identita",
+      "Nabídka"
+    ]
   },
   {
     "key": "text_f752208d",
     "default": "Česko",
-    "groups": ["Egypt", "Společné sekce", "Nabídka"]
+    "groups": [
+      "Egypt",
+      "Společné sekce",
+      "Nabídka"
+    ]
   },
   {
     "key": "text_ec6d2622",
     "default": "Celá nabídka",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_ed900127",
     "default": "Nové nabídky pro vás právě připravuji. Mezitím mi napište, jakou nemovitost hledáte.",
-    "groups": ["Egypt", "Nabídka"]
+    "groups": [
+      "Egypt",
+      "Nabídka"
+    ]
+  },
+  {
+    "key": "text_8748d30",
+    "default": "Kde byty jsou",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_8d7158ed",
+    "default": "Centrum Hurghady, ne okraj",
+    "groups": [
+      "Egypt"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_6ca35a0a",
+    "default": "Na mapě vidíte byty z aktuální nabídky. Každý z nich jsem osobně prošel.",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_cf5a3519",
+    "default": "Co je v ceně",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_3dca1290",
+    "default": "Byt připravený k nastěhování",
+    "groups": [
+      "Egypt",
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_bc1b3804",
+    "default": "Vyberte si místnost a uvidíte, co pro Vás zařídím.",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_a737be8d",
+    "default": "BYT V HURGHADĚ · CO JE V CENĚ",
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_d8c8ab08",
     "default": "Proč se mnou",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_cac9d391",
     "default": "V každém bytě jsem osobně byl",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_9636f8b6",
     "default": "Nabízím jen byty v centru Hurghady, kde se žije celý rok. Víte přesně, co kupujete i kolik zaplatíte.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_ef0aa588",
     "default": "Praha – Hurghada",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_56dca3c4",
     "default": "Blíž, než si myslíte",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a3a12c32",
     "default": "Přímý let trvá 4,5 hodiny. Na hodinách vidíte, kolik je právě teď v Praze a kolik u moře.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_4edfdf5f",
     "default": "Egypt · srozumitelně a osobně",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_e9ad6159",
     "default": "Nejdřív otázky. Potom rozhodnutí.",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_53fe14fd",
     "default": "Společně si ujasníme, proč o nemovitosti v Egyptě přemýšlíte, jaký máte rozpočet a co od ní očekáváte.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_592aa94",
     "default": "Druhý domov",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_eba53b85",
     "default": "Pro vlastní pobyty, čas s rodinou nebo delší zimní měsíce u moře. Důležitá je lokalita i každodenní zázemí.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_6e6c9cfc",
     "default": "Využití majetku",
-    "groups": ["Egypt", "Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Egypt",
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_596eb72d",
     "default": "Projdeme možnosti pronájmu, správu a související výdaje. Výnos ani růst hodnoty nejsou zaručené.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_7a25e21b",
     "default": "Jasný postup",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_e69c3600",
     "default": "S partnery probereme dostupnou nabídku, právní režim vlastnictví, poplatky, kurzová rizika a správu na místě.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_db58642b",
     "default": "Kontakt pro Egypt",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_a253e3a6",
     "default": "Co vás láká k moři?",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_457358a",
     "default": "Napište mi, co hledáte. Probereme možnosti i otázky, které je dobré si položit před koupí.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_2c891d4f",
     "default": "WhatsApp pro Egypt:",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_b0787ed6",
     "default": "Pro kontakt na egyptském čísle prosím využijte WhatsApp. Komunikace přes WhatsApp je zdarma.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_9458cf88",
     "default": "Petr Pavlát reality. Prodej, koupě a pronájem napříč Českem a pomoc s nemovitostmi v Egyptě.",
-    "groups": ["Úvodní stránka – vyhledávače"]
+    "groups": [
+      "Úvodní stránka – vyhledávače"
+    ]
   },
   {
     "key": "text_2a680585",
     "default": "Bydlení v pohodě.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_f498b00e",
     "default": "U nás i u moře.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_9b5968c2",
     "default": "Řešíte změnu bydlení?",
-    "groups": ["Úvodní stránka", "Reklamní stránky", "Společné sekce", "Odhad ceny"]
+    "groups": [
+      "Úvodní stránka",
+      "Reklamní stránky",
+      "Společné sekce",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_5f5bdae9",
     "default": "Správná cena prodá rychleji.",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b3dd58ac",
     "default": "A často i dráž.",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b4683d6c",
     "default": "Přestřelená cena odradí zájemce a sleva pak přijde stejně. Řeknu Vám, za kolik se u Vás opravdu prodává.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_3e726a0",
     "default": "Zjistit reálnou cenu zdarma",
-    "groups": ["Úvodní stránka", "Navigace", "Články"]
+    "groups": [
+      "Úvodní stránka",
+      "Navigace",
+      "Články"
+    ]
   },
   {
     "key": "text_3b0037a3",
     "default": "Prohlédnout nabídku",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_7348ffae",
     "default": "Aktuálně v Česku",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fbd1e1a0",
     "default": "Celá nabídka i prodané",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_39109d5d",
+    "default": "Jak pracuji",
+    "groups": [
+      "Úvodní stránka",
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_837c2e90",
+    "default": "Celý prodej pod jednou střechou",
+    "groups": [
+      "Úvodní stránka"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_41839a2c",
+    "default": "Vyberte místnost a uvidíte, co v ní pro Vás udělám.",
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_eec67478",
+    "default": "PŮDORYS SLUŽEB · VÝKRES 01",
+    "groups": [
+      "Úvodní stránka",
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_883d106a",
+    "default": "Prověrka nemovitosti",
+    "groups": [
+      "Úvodní stránka",
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_ac167bd7",
+    "default": "Víte, co o Vaší nemovitosti říká katastr?",
+    "groups": [
+      "Úvodní stránka"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_b79a31af",
+    "default": "Zadejte adresu. Ukážu Vám parcelu, katastrální mapu a co je dobré ověřit před prodejem.",
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_22aa994f",
+    "default": "Prověřit nemovitost",
+    "groups": [
+      "Úvodní stránka",
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_be753f61",
+    "default": "Zdarma, z veřejných dat ČÚZK.",
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_adc8c33a",
     "default": "Reference",
-    "groups": ["Úvodní stránka", "Reference", "Identita"]
+    "groups": [
+      "Úvodní stránka",
+      "Reference",
+      "Identita"
+    ]
   },
   {
     "key": "text_c6bf9c85",
     "default": "Co na spolupráci říkají klienti",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_aaa3b6c4",
     "default": "Všechny reference",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_42ec9773",
     "default": "Kontakt",
-    "groups": ["Kontakt – vyhledávače", "Kontakt", "Patička", "Identita"]
+    "groups": [
+      "Kontakt – vyhledávače",
+      "Kontakt",
+      "Patička",
+      "Identita"
+    ]
   },
   {
     "key": "text_292cb62e",
     "default": "Kontaktujte realitního makléře Petra Pavláta – telefon, e-mail, WhatsApp nebo kontaktní formulář.",
-    "groups": ["Kontakt – vyhledávače"]
+    "groups": [
+      "Kontakt – vyhledávače"
+    ]
   },
   {
     "key": "text_213778a0",
     "default": "Napište mi, nebo rovnou zavolejte",
-    "groups": ["Kontakt"],
+    "groups": [
+      "Kontakt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_4dbb9b13",
     "default": "Odpovídám osobně, obvykle ještě týž den.",
-    "groups": ["Kontakt", "Společné sekce"]
+    "groups": [
+      "Kontakt",
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_2a160385",
     "default": "Realitní makléř ·",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_15c7536d",
     "default": "Kancelář",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_afc49570",
     "default": "Otevřít v Google Mapách",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_8678ccf4",
     "default": "Kdy mě zastihnete",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_91b000c8",
     "default": "Schůzky v kanceláři po domluvě.",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_6503818b",
     "default": "Sídlo společnosti:",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_26f24eff",
     "default": "Odeslat zprávu",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_90eeacd5",
     "default": "Nabídka spolupráce",
-    "groups": ["Nabídka spolupráce – vyhledávače", "Nabídka spolupráce", "Identita"],
+    "groups": [
+      "Nabídka spolupráce – vyhledávače",
+      "Nabídka spolupráce",
+      "Identita"
+    ],
     "role": "heading"
   },
   {
     "key": "text_78b5c18",
     "default": "Doporučte služby Petra Pavláta a získejte po úspěšném prodeji dohodnutou odměnu. Přečtěte si, jak doporučení funguje a jaké jsou další možnosti spolupráce.",
-    "groups": ["Nabídka spolupráce – vyhledávače"]
+    "groups": [
+      "Nabídka spolupráce – vyhledávače"
+    ]
   },
   {
     "key": "text_6674c9b3",
     "default": "Doporučení, které má hodnotu",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_a0975721",
     "default": "Víte o někom, kdo prodává? Propojte nás. O vše ostatní se postarám já – a Vy můžete získat až 100 000 Kč.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_f005e097",
     "default": "Chci se domluvit na spolupráci",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_9dfa4cc5",
     "default": "Za doporučení kontaktu můžete získat až 100 000 Kč",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_31046141",
     "default": "Konkrétní výši odměny a podmínky jejího vyplacení si domluvíme předem.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_ceb32034",
     "default": "Jak získat odměnu za doporučení",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a1a017c3",
     "default": "Nemusíte být z oboru. Stačí znát někoho, kdo chce prodat byt, dům nebo pozemek.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_33f62bad",
     "default": "1. Ozvěte se mi s doporučením",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_f3794b0c",
     "default": "Nejjednodušší je předat můj kontakt přímo majiteli. Jeho kontakt mi dejte jen s jeho souhlasem.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_d2661be0",
     "default": "2. Domluvíme si podmínky",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_e3f00ed3",
     "default": "Předem si potvrdíme, ke které nemovitosti se doporučení vztahuje, jaká bude Vaše odměna a za jakých podmínek.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_fbf3bbdf",
     "default": "3. Převezmu péči o prodej",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_14b7a63b",
     "default": "S majitelem proberu jeho situaci a když se dohodneme, postarám se o celý prodej. Vy nemusíte nic organizovat.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_5d0ef17b",
     "default": "4. Po úspěšném prodeji získáte odměnu",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_d3c1d1de",
     "default": "Když se doporučený prodej úspěšně dokončí a splní se předem domluvené podmínky, vyplatím vám sjednanou odměnu. Samotné předání kontaktu ještě nárok na odměnu nezakládá.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_3bea904f",
     "default": "Další možnosti spolupráce",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_e1063de1",
     "default": "Pravidelná doporučení",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_924b4a56",
     "default": "Setkáváte se ve svém okolí nebo při své práci s lidmi, kteří řeší prodej nemovitosti? Můžeme se domluvit na dlouhodobé spolupráci. Nastavíme si způsob předávání doporučení, komunikaci i odměňování za úspěšné obchody.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_935c2b02",
     "default": "Propojení služeb a společné projekty",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_e10ec8ad",
     "default": "Působíte v oboru, který s bydlením souvisí, nebo máte nápad na společný projekt? Rád si vyslechnu, co děláte a kde by se naše služby mohly doplňovat. Konkrétní podobu spolupráce vybereme podle toho, co přinese užitek klientům i nám oběma.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_561aef0c",
     "default": "Pojďme se propojit",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_fa33a339",
     "default": "Máte tip nebo nápad na spolupráci?",
-    "groups": ["Nabídka spolupráce"],
+    "groups": [
+      "Nabídka spolupráce"
+    ],
     "role": "heading"
   },
   {
     "key": "text_2afae909",
     "default": "Napište mi pár slov o tom, jakou spolupráci si představujete. Ozvu se vám osobně a společně probereme další postup.",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_9b2110df",
     "default": "Probrat spolupráci",
-    "groups": ["Nabídka spolupráce"]
+    "groups": [
+      "Nabídka spolupráce"
+    ]
   },
   {
     "key": "text_f00d2996",
     "default": "Nemovitost, kterou připravuji k prodeji. Dejte mi vědět a uvidíte ji jako první.",
-    "groups": ["Detail nemovitosti – vyhledávače"]
+    "groups": [
+      "Detail nemovitosti – vyhledávače"
+    ]
   },
   {
     "key": "text_64f41cce",
     "default": "Tato nemovitost už není v nabídce.",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_1b6e3349",
     "default": "Zpět na nabídku",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_d6415427",
     "default": "Nabídka",
-    "groups": ["Detail nemovitosti", "Nabídka", "Identita"]
+    "groups": [
+      "Detail nemovitosti",
+      "Nabídka",
+      "Identita"
+    ]
   },
   {
     "key": "text_c01fa4c9",
     "default": "Exkluzivní náhled: tuto nabídku zatím vidíte jen Vy, ještě před zveřejněním.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_276e402d",
     "default": "Ukázková nabídka",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_e0633d1f",
     "default": "sold",
-    "groups": ["Detail nemovitosti", "Nabídka"]
+    "groups": [
+      "Detail nemovitosti",
+      "Nabídka"
+    ]
   },
   {
     "key": "text_7c2e0074",
     "default": "Prodáno",
-    "groups": ["Detail nemovitosti", "Nabídka"]
+    "groups": [
+      "Detail nemovitosti",
+      "Nabídka"
+    ]
   },
   {
     "key": "text_85376d9f",
     "default": "Cena včetně provize RK.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
+  },
+  {
+    "key": "text_b10e5cbe",
+    "default": "sale",
+    "groups": [
+      "Detail nemovitosti"
+    ]
+  },
+  {
+    "key": "text_d975992f",
+    "default": "active",
+    "groups": [
+      "Detail nemovitosti"
+    ]
+  },
+  {
+    "key": "text_d4b5cafd",
+    "default": "reserved",
+    "groups": [
+      "Detail nemovitosti"
+    ]
+  },
+  {
+    "key": "text_4d2982f8",
+    "default": "cz",
+    "groups": [
+      "Detail nemovitosti",
+      "Nabídka"
+    ]
   },
   {
     "key": "text_df0edc4",
     "default": "Lokalita",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_145c9367",
     "default": "Video a virtuální prohlídka",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_54ed8dff",
     "default": "Hledáte podobnou nemovitost?",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_53ab002d",
     "default": "Domluvit prohlídku",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_e5612887",
     "default": "Tato nabídka už není dostupná. Napište mi, co hledáte – dám vědět jako prvním.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_bfde9286",
     "default": "Rád vám nemovitost ukážu osobně.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_3b0133d6",
     "default": "Vlastní nabídka makléře Petra Pavláta. Jednáte přímo se mnou – od první otázky až po předání klíčů.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_de8a1baf",
     "default": "Mohlo by Vás zajímat",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_f3df622a",
     "default": "Úvod",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_9004067b",
     "default": "Fotografie ukážu jako první zájemcům",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_1dbe259a",
     "default": "Typ",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_8a802a53",
     "default": "Dispozice",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_8f2f6ae0",
     "default": "Plocha",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_61fb5738",
     "default": "Pozemek",
-    "groups": ["Detail nemovitosti", "Formuláře"]
+    "groups": [
+      "Detail nemovitosti",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_9b557a1",
     "default": "Chci vědět více informací",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fe7335ee",
     "default": "Tuto nemovitost připravuji k prodeji. Pošlu Vám cenu, fotografie i popis dřív, než ji uvidí kdokoli jiný.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_e82ba952",
     "default": "Nabídka nemovitostí",
-    "groups": ["Nabídka – vyhledávače"]
+    "groups": [
+      "Nabídka – vyhledávače"
+    ]
   },
   {
     "key": "text_10470775",
     "default": "Nabídka nemovitostí Petr Pavlát reality pro klienty napříč Českem. Prohlédněte si aktivní, rezervované i prodané nemovitosti.",
-    "groups": ["Nabídka – vyhledávače"]
+    "groups": [
+      "Nabídka – vyhledávače"
+    ]
   },
   {
     "key": "text_647bfe6",
     "default": "Nemovitosti",
-    "groups": ["Nabídka"],
+    "groups": [
+      "Nabídka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_6a12e45d",
     "default": "Každou nemovitost osobně znám a rád vám o ní řeknu víc.",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_67fe8e9a",
     "default": "Nejsem jen pražský makléř. Pomáhám po celém Česku – a na mapě vidíte, kde všude už.",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_e740960e",
     "default": "Všechny země",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_22c9947",
     "default": "Vše",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_ad0a8872",
     "default": "V této kategorii teď nic není.",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_2c05d75f",
     "default": "Prodané nemovitosti",
-    "groups": ["Nabídka", "Reference"]
+    "groups": [
+      "Nabídka",
+      "Reference"
+    ]
   },
   {
     "key": "text_5b016778",
     "default": "Nemovitosti, které už mají nové majitele.",
-    "groups": ["Nabídka"]
-  },
-  {
-    "key": "text_4d2982f8",
-    "default": "cz",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_5e72c68",
     "default": "egypt",
-    "groups": ["Nabídka", "Detail nemovitosti"]
+    "groups": [
+      "Nabídka",
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_75531294",
     "default": "O mně – Petr Pavlát",
-    "groups": ["O mně – vyhledávače"]
+    "groups": [
+      "O mně – vyhledávače"
+    ]
   },
   {
     "key": "text_f593dcb2",
     "default": "Petr Pavlát, osobní realitní makléř pro klienty napříč Českem. Lidský přístup, jasné informace a spolupráce na nemovitostech v Egyptě.",
-    "groups": ["O mně – vyhledávače"]
+    "groups": [
+      "O mně – vyhledávače"
+    ]
   },
   {
     "key": "text_ecc46a43",
     "default": "Nejdřív vás vyslechnu.",
-    "groups": ["O mně"],
+    "groups": [
+      "O mně"
+    ],
     "role": "heading"
   },
   {
     "key": "text_4a67fb10",
     "default": "Každý přichází s jinou představou i jinými starostmi. Chci nejprve rozumět tomu, co je pro vás důležité. Pak spolu projdeme možnosti, cenu i jednotlivé kroky — otevřeně a bez tlaku na rychlé rozhodnutí.",
-    "groups": ["O mně"]
+    "groups": [
+      "O mně"
+    ]
   },
   {
     "key": "text_434d2036",
     "default": "Kdo za mnou stojí",
-    "groups": ["O mně"],
+    "groups": [
+      "O mně"
+    ],
     "role": "heading"
   },
   {
     "key": "text_766d2c2f",
     "default": "Spolupracuji se skupinou STELAR, která má vlastní nemovitostní fond Aurelia. Kancelář mám v City Tower na Pankráci, pomáhám po celém Česku. Osvědčení realitního zprostředkovatele mám od února 2024.",
-    "groups": ["O mně"]
+    "groups": [
+      "O mně"
+    ]
   },
   {
     "key": "text_be751ec1",
     "default": "Co je fond Aurelia a proč na tom záleží",
-    "groups": ["O mně"]
+    "groups": [
+      "O mně"
+    ]
   },
   {
     "key": "text_25c069a9",
     "default": "Ať prodáváte, hledáte nové bydlení nebo řešíte svůj majetek, začneme obyčejným rozhovorem.",
-    "groups": ["O mně"]
+    "groups": [
+      "O mně"
+    ]
   },
   {
     "key": "text_a5f6f72a",
     "default": "Ozvěte se mi",
-    "groups": ["O mně"]
+    "groups": [
+      "O mně"
+    ]
   },
   {
     "key": "text_c1dccbdc",
@@ -794,2442 +1270,5000 @@
   {
     "key": "text_8cd8906f",
     "default": "Správce",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b07bc14d",
     "default": ". Identifikační a kontaktní údaje budou doplněny.",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_6ed46230",
     "default": "Jaké údaje zpracovávám",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_8282564",
     "default": "Jméno, e-mail, telefon a obsah zprávy z kontaktních formulářů; u odhadu ceny také typ, lokalitu a plochu nemovitosti.",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_3df9fb41",
     "default": "Účel a právní základ",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_730267e7",
     "default": "Vyřízení vašeho dotazu a jednání o smlouvě (čl. 6 odst. 1 písm. b GDPR). Analytické a marketingové cookies pouze na základě souhlasu (čl. 6 odst. 1 písm. a GDPR).",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_a9f7fb23",
     "default": "Doba uložení",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_3d0b047f",
     "default": "Po dobu nezbytnou k vyřízení dotazu, nejdéle však 3 roky, pokud nevznikne smluvní vztah.",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_3c61e69f",
     "default": "Příjemci",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a8f94d84",
     "default": "Poskytovatel hostingu a databáze. Po udělení souhlasu s marketingovými cookies také Google (Analytics, Ads) a Meta (Facebook, Instagram) pro měření návštěvnosti a reklam. Pokud jste s marketingovými cookies souhlasili a odešlete formulář, předá se Googlu i váš e-mail a telefon v zašifrované (hashované) podobě, aby šlo změřit, zda poptávka přišla z reklamy (tzv. rozšířené konverze). Bez souhlasu se Googlu předává jen anonymní signál bez cookies a bez osobních údajů.",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_7d757962",
     "default": "Vaše práva",
-    "groups": ["Ochrana osobních údajů"],
+    "groups": [
+      "Ochrana osobních údajů"
+    ],
     "role": "heading"
   },
   {
     "key": "text_220418d7",
     "default": "Máte právo na přístup, opravu, výmaz, omezení zpracování, přenositelnost, vznesení námitky a odvolání souhlasu. Stížnost můžete podat u Úřadu pro ochranu osobních údajů.",
-    "groups": ["Ochrana osobních údajů"]
+    "groups": [
+      "Ochrana osobních údajů"
+    ]
   },
   {
     "key": "text_570d780",
     "default": "Odhad ceny nemovitosti zdarma",
-    "groups": ["Odhad ceny – vyhledávače"]
+    "groups": [
+      "Odhad ceny – vyhledávače"
+    ]
   },
   {
     "key": "text_eb545245",
     "default": "Zjistěte reálnou tržní cenu svého bytu, domu nebo pozemku. Nezávazný odhad podle skutečných prodejů v lokalitě.",
-    "groups": ["Odhad ceny – vyhledávače"]
+    "groups": [
+      "Odhad ceny – vyhledávače"
+    ]
+  },
+  {
+    "key": "text_3d19bd78",
+    "default": "Prověrka nemovitosti z katastru zdarma",
+    "groups": [
+      "Prověrka nemovitosti – vyhledávače"
+    ]
+  },
+  {
+    "key": "text_fd307689",
+    "default": "Zadejte adresu a hned uvidíte parcelu, katastrální území a druh pozemku. Celý report nemovitosti včetně plomb Vám pošlu zdarma.",
+    "groups": [
+      "Prověrka nemovitosti – vyhledávače"
+    ]
+  },
+  {
+    "key": "text_428ee115",
+    "default": "Co o Vaší nemovitosti říká katastr?",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_d89ee499",
+    "default": "Napište adresu. Ukážu Vám parcelu, katastrální území a druh pozemku. Zdarma a bez registrace.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
   },
   {
     "key": "text_afdda4ee",
     "default": "Reference klientů",
-    "groups": ["Reference – vyhledávače"]
+    "groups": [
+      "Reference – vyhledávače"
+    ]
   },
   {
     "key": "text_4f25dea3",
     "default": "Zkušenosti klientů s prodejem, koupí a pronájmem nemovitostí s makléřem Petrem Pavlátem.",
-    "groups": ["Reference – vyhledávače"]
+    "groups": [
+      "Reference – vyhledávače"
+    ]
   },
   {
     "key": "text_51d64ce5",
     "default": "Spokojení klienti jsou moje nejlepší vizitka",
-    "groups": ["Reference"],
+    "groups": [
+      "Reference"
+    ],
     "role": "heading"
   },
   {
     "key": "text_29e321fe",
     "default": "Pomoc s koupí",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_3c5571e8",
     "default": "Pomohl jsem najít a koupit",
-    "groups": ["Reference"],
+    "groups": [
+      "Reference"
+    ],
     "role": "heading"
   },
   {
     "key": "text_10741028",
     "default": "Byt 68 m² · Ruská, Praha",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_88605f03",
     "default": "Pomohl jsem klientům najít a koupit byt, včetně právní kontroly.",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_1cb9db57",
     "default": "Služby – prodej, koupě, pronájem, odhad",
-    "groups": ["Služby – vyhledávače"]
+    "groups": [
+      "Služby – vyhledávače"
+    ]
   },
   {
     "key": "text_5caea97d",
     "default": "Kompletní realitní servis: prodej, koupě, pronájem, odhad ceny, homestaging, marketing a právní i hypoteční služby.",
-    "groups": ["Služby – vyhledávače"]
+    "groups": [
+      "Služby – vyhledávače"
+    ]
   },
   {
     "key": "text_3827746f",
     "default": "Služby napříč Českem",
-    "groups": ["Služby"]
+    "groups": [
+      "Služby"
+    ]
   },
   {
     "key": "text_fe58fc18",
     "default": "Vše kolem vašeho bydlení na jednom místě",
-    "groups": ["Služby"],
+    "groups": [
+      "Služby"
+    ],
     "role": "heading"
   },
   {
-    "key": "text_d2d96365",
-    "default": "Ať prodáváte, kupujete, pronajímáte nebo hledáte cestu v náročné životní situaci, nejprve vás vyslechnu. Společně vybereme postup, který dává smysl právě vám.",
-    "groups": ["Služby"]
+    "key": "text_55e3fe71",
+    "default": "Projděte si prodej jako byt. Každá místnost je jedna část mé práce a jedna starost, kterou za Vás vyřeším.",
+    "groups": [
+      "Služby"
+    ]
   },
   {
     "key": "text_be11e776",
     "default": "Prezentace, která prodává",
-    "groups": ["Služby"],
+    "groups": [
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_ef89c5c0",
     "default": "Kvalitní fotografie, video a virtuální prohlídka dnes rozhodují o tom, kdo přijde na prohlídku. Proto každou nemovitost připravím tak, aby vynikla – bez přehánění a bez klišé.",
-    "groups": ["Služby"]
+    "groups": [
+      "Služby"
+    ]
   },
   {
     "key": "text_474a5434",
     "default": "Nezávazný odhad ceny",
-    "groups": ["Služby"]
-  },
-  {
-    "key": "text_39109d5d",
-    "default": "Jak pracuji",
-    "groups": ["Služby"]
+    "groups": [
+      "Služby"
+    ]
   },
   {
     "key": "text_f796213c",
     "default": "Proces prodeje",
-    "groups": ["Služby"],
+    "groups": [
+      "Služby"
+    ],
     "role": "heading"
+  },
+  {
+    "key": "text_565eb1b3",
+    "default": "Prodej obvykle trvá 2–6 měsíců při správné ceně",
+    "groups": [
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_aa753aa5",
+    "default": "Daň z prodeje",
+    "groups": [
+      "Služby"
+    ]
+  },
+  {
+    "key": "text_464d60fe",
+    "default": "Zaplatíte z prodeje daň?",
+    "groups": [
+      "Služby"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_b97247e0",
+    "default": "Odpovězte na několik otázek. Hned uvidíte, zda je příjem z prodeje pravděpodobně osvobozen od daně z příjmů.",
+    "groups": [
+      "Služby"
+    ]
   },
   {
     "key": "text_b80fe27d",
     "default": "PRAHA",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_d10c475d",
     "default": "HURGHADA",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_9b73f7a9",
     "default": "Egypt · Rudé moře",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_8245c44f",
     "default": "PŘÍMÝ LET 4,5 HODINY",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_2a446ffa",
     "default": "hodnocení na Googlu",
-    "groups": ["Společné sekce", "Úvodní stránka"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_1c57aa13",
     "default": "recenzí",
-    "groups": ["Společné sekce", "Reference"]
+    "groups": [
+      "Společné sekce",
+      "Reference"
+    ]
   },
   {
     "key": "text_f3979e1d",
     "default": "země, jeden makléř: Česko a Egypt",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_81e3414",
     "default": "prodaných a pronajatých nemovitostí",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_709410a0",
     "default": "Krok 1 ze 2",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_411a9d7",
     "default": "Krok 2 ze 2",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_7fbb37a7",
     "default": "Pokračovat",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_aa50366a",
     "default": "Kam se Vám mám ozvat?",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_dc4c9590",
     "default": "Jméno a příjmení *",
-    "groups": ["Reklamní stránky", "Formuláře"]
+    "groups": [
+      "Reklamní stránky",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_b16e277a",
     "default": "Telefon *",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_3ddc6c6e",
     "default": "E-mail *",
-    "groups": ["Reklamní stránky", "Formuláře"]
+    "groups": [
+      "Reklamní stránky",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_1a684df7",
     "default": "Souhlasím se zpracováním osobních údajů za účelem vyřízení dotazu dle",
-    "groups": ["Reklamní stránky", "Formuláře"]
+    "groups": [
+      "Reklamní stránky",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_7447c27d",
     "default": "zásad ochrany osobních údajů",
-    "groups": ["Reklamní stránky", "Formuláře"]
+    "groups": [
+      "Reklamní stránky",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_9b9a1df1",
     "default": "Odesílám…",
-    "groups": ["Reklamní stránky", "Formuláře"]
+    "groups": [
+      "Reklamní stránky",
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_de537d20",
     "default": "Zpět",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_164c6023",
     "default": "Ještě se nerozhodujete?",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_e720f097",
     "default": "5 chyb, které majitele při prodeji stojí nejvíc peněz",
-    "groups": ["Reklamní stránky"],
+    "groups": [
+      "Reklamní stránky"
+    ],
     "role": "heading"
   },
   {
     "key": "text_50cffde2",
     "default": "Krátký průvodce zdarma. Za deset minut budete vědět, čemu se vyhnout dřív, než nemovitost nabídnete.",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_86a2cd10",
     "default": "Děkuji, průvodce je Váš.",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_604456a6",
     "default": "Stáhnout průvodce (PDF)",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_cead1670",
     "default": "Souhlasím se zpracováním osobních údajů dle",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_bc80b051",
     "default": "Poslat průvodce zdarma",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_bb7103a6",
     "default": "Za kolik reálně prodáte svůj byt nebo dům?",
-    "groups": ["Reklamní stránky"],
+    "groups": [
+      "Reklamní stránky"
+    ],
     "role": "heading"
   },
   {
     "key": "text_8d399df8",
     "default": "Odhad postavím na skutečných prodejích ve Vašem okolí, ne na inzerátech. Nezávazně, diskrétně a pro nové klienty zdarma.",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_b1ec2471",
     "default": "Chci odhad zdarma",
-    "groups": ["Reklamní stránky", "Články"]
+    "groups": [
+      "Reklamní stránky",
+      "Články"
+    ]
   },
   {
     "key": "text_50bfa9ab",
     "default": "Jak to probíhá",
-    "groups": ["Reklamní stránky", "Články"],
+    "groups": [
+      "Reklamní stránky",
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_5514bff7",
     "default": "Hurghada · Egypt",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_bb62cfed",
     "default": "Vlastní byt u Rudého moře od 1,15 mil. Kč",
-    "groups": ["Reklamní stránky"],
+    "groups": [
+      "Reklamní stránky"
+    ],
     "role": "heading"
   },
   {
     "key": "text_5902b207",
     "default": "Zrekonstruované a zařízené byty v centru Hurghady, kde se žije a všude dojdete pěšky.",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_1e9074bf",
     "default": "Napsat přes WhatsApp",
-    "groups": ["Reklamní stránky", "Úvodní stránka"]
+    "groups": [
+      "Reklamní stránky",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_1ab45448",
     "default": "Jak koupě probíhá",
-    "groups": ["Reklamní stránky", "Úvodní stránka"],
+    "groups": [
+      "Reklamní stránky",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_cc27594c",
     "default": "Prohlédnout aktuální byty v Hurghadě",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_29473e3e",
     "default": "Poslat mi vhodné byty",
-    "groups": ["Reklamní stránky"]
+    "groups": [
+      "Reklamní stránky"
+    ]
   },
   {
     "key": "text_ac54b0d8",
     "default": "· IČO",
-    "groups": ["Reklamní stránky", "Patička"]
+    "groups": [
+      "Reklamní stránky",
+      "Patička"
+    ]
   },
   {
     "key": "text_9c40b789",
     "default": "Nastavení cookies",
-    "groups": ["Reklamní stránky", "Patička"]
+    "groups": [
+      "Reklamní stránky",
+      "Patička"
+    ]
+  },
+  {
+    "key": "text_e2d27ace",
+    "default": "Co pro Vás udělám",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_bc578dd4",
+    "default": ".bp-drawing,.bp-plan-dim{display:none!important}.bp-cut{display:grid!important}",
+    "groups": [
+      "Půdorys služeb"
+    ]
   },
   {
     "key": "text_12f36293",
     "default": "reality",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_10a88c41",
     "default": "Ve spolupráci s",
-    "groups": ["Partneři", "Egypt"]
+    "groups": [
+      "Partneři",
+      "Egypt"
+    ]
   },
   {
     "key": "text_dfa2efb1",
     "default": "map",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_3ff09346",
     "default": "Prohlédněte si okolí v Google Mapách",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_99ae89ab",
     "default": "Mapu poskytuje Google.",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_ea9955b2",
     "default": "Přehrávač poskytuje externí služba.",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_8ccb8459",
     "default": "Načte se po povolení marketingových cookies.",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_806e110d",
     "default": "Upravit souhlas",
-    "groups": ["Mapy a videa"]
+    "groups": [
+      "Mapy a videa"
+    ]
   },
   {
     "key": "text_26aba4db",
     "default": "Údaj zatím není vyplněn",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_f45fe915",
     "default": "Telefon – doplnit",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_743a6e51",
     "default": "E-mail – doplnit",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_b1332787",
     "default": "WhatsApp",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_43eac566",
     "default": "WhatsApp – doplnit",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_c57a0f9c",
     "default": "(doplnit)",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_3eec8e82",
     "default": "I tady mě můžete",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_82850f23",
     "default": "kontaktovat",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
   },
   {
     "key": "text_f37098e0",
     "default": "Souhlas s cookies",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_d23e8660",
     "default": "Díky cookies Vám ukážu nabídky, které Vás opravdu zajímají, místo náhodné reklamy. Zapnu je jen s Vaším souhlasem.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_edb8f946",
     "default": "Nastavení",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_c8504116",
     "default": "Více o cookies",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_73776c6b",
     "default": "Rozumím, povolit",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_c8c34c97",
     "default": "Jen nezbytné",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_92ef4d3c",
     "default": "Pomozte mi dělat web užitečnější",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_925ac7ad",
     "default": "S vaším souhlasem zjistím, které nabídky a informace jsou pro vás užitečné. Nezbytné technologie potřebuji pro správné fungování webu. Analytiku a marketing zapnu až s vaším souhlasem. Volbu můžete kdykoli změnit.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_53d59aae",
     "default": "Zajišťují správné fungování webu a uložení vaší volby. Jsou vždy aktivní.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_ce76eca",
     "default": "Pomáhají mi obecně zjistit návštěvnost a zájem o obsah. Zapnou se jen s vaším souhlasem.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_d5421228",
     "default": "Marketingové a externí obsah",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_8c7b7727",
     "default": "Umožní načíst Google Mapy, videa YouTube / Vimeo, virtuální prohlídky Matterport a měření reklam Google a Meta. Zapnou se jen s vaším souhlasem.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_427c3ef1",
     "default": "Uložit nastavení",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_43d4a68e",
     "default": "Stručně a srozumitelně: co tyto technologie dělají a co si můžete zvolit.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_6ac3c03a",
     "default": "Co jsou cookies?",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_794d61e4",
     "default": "Cookies jsou malé textové soubory nebo obdobné technologie, které web při návštěvě ukládá nebo čte ve vašem zařízení či prohlížeči.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_16456579",
     "default": "K čemu slouží?",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_97ae2de2",
     "default": "Pomáhají webu správně fungovat, pamatovat si vaše nastavení, obecně měřit návštěvnost a zájem o obsah a podle uděleného souhlasu vyhodnocovat marketing a reklamy.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_e806fdea",
     "default": "Jsou potřeba pro fungování webu a uložení vaší volby. Jsou vždy aktivní a nevyžadují souhlas.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_f63c8921",
     "default": "Pomáhají mi v obecné a anonymní podobě porozumět návštěvnosti a tomu, které informace lidi zajímají. Do udělení souhlasu jsou vypnuté.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_3eb4e4a4",
     "default": "Pomáhají vyhodnotit účinnost reklam a zobrazovat relevantnější sdělení. Do udělení souhlasu jsou vypnuté.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_3555949a",
     "default": "Externí nástroje",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_78c80172",
     "default": "Po vašem souhlasu může web využít Google Analytics, Google Tag Manager, Google Ads nebo Meta Pixel. Marketingový souhlas také umožní načíst Google Mapy, YouTube / Vimeo a virtuální prohlídky Matterport. Jejich poskytovatelé pak mohou související údaje zpracovávat podle svých podmínek. Před souhlasem se tyto nástroje neaktivují.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_592360ae",
     "default": "Volbu máte pod kontrolou",
-    "groups": ["Cookies"],
+    "groups": [
+      "Cookies"
+    ],
     "role": "heading"
   },
   {
     "key": "text_305eb48c",
     "default": "Souhlas můžete kdykoli změnit nebo odvolat přes odkaz „Nastavení cookies“ v patičce. Zavření tohoto okna vaši volbu nijak nemění.",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_610fc62c",
     "default": "Zavřít informace",
-    "groups": ["Cookies"]
+    "groups": [
+      "Cookies"
+    ]
   },
   {
     "key": "text_d16f4a49",
     "default": "aktivní nabídka",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_3f15b84a",
     "default": "úspěšně prodáno",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_c6419bfb",
+    "default": "© OpenStreetMap",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_bc88166a",
+    "default": "Hurghada · centrum",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_569b6545",
+    "default": "Zobrazit mapu",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_bf8b6709",
+    "default": "Mapa se načte ze serveru OpenStreetMap. Do té doby se nic neodesílá.",
+    "groups": [
+      "Egypt"
+    ]
+  },
+  {
+    "key": "text_84f73201",
+    "default": "Přesnou polohu každého bytu Vám pošlu na vyžádání.",
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_791d3fc7",
     "default": "DALŠÍ HORIZONT · EGYPTSKO ČESKÁ REALITY",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_4487af8",
     "default": "Jak Vám s koupí pomůžeme",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b0f8d4ec",
     "default": "Vaše místo",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a583c3eb",
     "default": "u Rudého moře.",
-    "groups": ["Egypt"],
+    "groups": [
+      "Egypt"
+    ],
     "role": "heading"
   },
   {
     "key": "text_82a21a10",
     "default": "Krásný apartmán u Rudého moře pořídíte od 1,15 mil. Kč, 4,5 hodiny letu od Prahy. Celý proces v češtině, s právníkem na místě.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_5ea0a98",
     "default": "Vy si vyberete. My byt prověříme, zajistíme právníka v češtině i arabštině a provedeme Vás až ke klíčům.",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_117eb6c5",
     "default": "Celým procesem vás provedu v češtině",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_25a15596",
     "default": "Ověření právního stavu nemovitosti a právní servis",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_1fc89efb",
     "default": "Hurghadu dobře známe",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_bf353012",
     "default": "Probrat možnosti",
-    "groups": ["Egypt", "Společné sekce", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Egypt",
+      "Společné sekce",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_b773a070",
     "default": "Nemovitosti v Egyptě",
-    "groups": ["Egypt"]
+    "groups": [
+      "Egypt"
+    ]
   },
   {
     "key": "text_bfb1d53a",
     "default": "Energetická náročnost",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_671fc9cc",
     "default": "Vypracováváme pro vás energetickou hodnotu.",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_e53d3a4b",
     "default": "Průkaz energetické náročnosti se nevyžaduje – stavba s plochou do 50 m².",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_a74b39dd",
     "default": "Energetická třída zatím není uvedena.",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_8d0ca1ae",
     "default": "Do dodání průkazu uvádíme třídu G. Skutečnou energetickou náročnost doplníme po jeho vypracování.",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_a0332921",
     "default": "Na rovinu, od začátku",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_7ef543e4",
     "default": "Vaše nejčastější dotazy",
-    "groups": ["Časté dotazy"],
+    "groups": [
+      "Časté dotazy"
+    ],
     "role": "heading"
   },
   {
     "key": "text_9a585d7f",
     "default": "Reality bez zbytečných slibů. S jasnou strategií a realistickým očekáváním.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_e8bfaaaa",
     "default": "„Řeknu vám, co dává smysl. I když to není vždy to, co chcete slyšet.“",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_828a98de",
     "default": "Zobrazit méně dotazů",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_b8febf2",
     "default": "Zobrazit další dotazy",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_1f597cb5",
     "default": "Nenašli jste svou odpověď?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_5130a0c4",
     "default": "Proberme vaši situaci",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_4c227656",
     "default": "Hodnocení klientů na Googlu",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_9ae11cb4",
     "default": "Přečíst recenze na Googlu",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_8d349e8c",
     "default": "Odkaz na Google profil doplníme",
-    "groups": ["Reference"]
+    "groups": [
+      "Reference"
+    ]
   },
   {
     "key": "text_d23804db",
     "default": "1 makléř",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_a921a992",
     "default": "od schůzky po klíče",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ab58389f",
     "default": "Právník a finance",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_8ea47a06",
     "default": "specialisté v týmu",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_e956e9bb",
     "default": "Líbí se Vám tato prezentace?",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_56efee87",
     "default": "Takhle představím i tu Vaši",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_82b5ef37",
     "default": "Cena a strategie",
-    "groups": ["Úvodní stránka", "Služby a reference", "Služby"],
+    "groups": [
+      "Úvodní stránka",
+      "Služby a reference",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_75959b65",
     "default": "Proč se dobře naceněná nemovitost často prodá dráž?",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_475e59c6",
     "default": "Protože přiláká víc zájemců naráz. A když o byt stojí víc lidí, vyjednáváte z pozice síly.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_cbc08fee",
     "default": "A i když se nakonec neprodá dráž, peníze máte dřív a můžete koupit to, co dává smysl.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_56dfcf4c",
     "default": "Spočítám, co se Vám vyplatí víc",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_1e71ff52",
     "default": "Skrýt",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_247dd969",
     "default": "Jak je to možné?",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_1150a72f",
     "default": "Přestřelená cena",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_440fb078",
     "default": "Málo prohlídek",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_4968f20b",
     "default": "Měsíce na trhu",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_727af495",
     "default": "Nabídka „okouká“",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_605d71e2",
     "default": "Sleva pod reálnou cenu",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ec70f2b5",
     "default": "Reálná cena",
-    "groups": ["Úvodní stránka", "Společné sekce", "Odhad ceny"]
+    "groups": [
+      "Úvodní stránka",
+      "Společné sekce",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_c8eb02be",
     "default": "Víc zájemců naráz",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_56ea0c96",
     "default": "Konkurence mezi nimi",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_99672c99",
     "default": "Silnější vyjednávání",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_d67a2f5",
     "default": "Prodej za férovou cenu",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_cb1ebc14",
     "default": "Ilustrativní srovnání. Výsledek vždy záleží na lokalitě, stavu nemovitosti a trhu.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_c4664940",
     "default": "Kolik stojí byt u Rudého moře?",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_6b343f8e",
     "default": "od",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_cbc4d5b2",
     "default": "1,15 mil. Kč",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_122e8f44",
     "default": "Byty v centru Hurghady u Sheratonu – tam, kde se žije a všude dojdete pěšky.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_442e2b66",
     "default": "Prohlédnout byty u moře",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ac838b2c",
     "default": "Hurghada · Rudé moře",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ec2fd744",
     "default": "česky",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_9a5e366c",
     "default": "celý proces i právník",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_605c15b3",
     "default": "Aktuálně u moře",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_23d87204",
     "default": "Celá nabídka v Egyptě",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_356d6d26",
     "default": "Zpráva úspěšně odeslána",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_39229e9",
     "default": "Děkuji za vaši zprávu.",
-    "groups": ["Formuláře"],
+    "groups": [
+      "Formuláře"
+    ],
     "role": "heading"
   },
   {
     "key": "text_8fb14db6",
     "default": "Ozvu se Vám osobně ještě dnes, nejpozději další pracovní den.",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_f341fdb",
     "default": "Těším se na společný další krok.",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_4bc65915",
     "default": "Můžete mě také najít zde",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_b063d907",
     "default": "Webová stránka",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_a1e6580",
     "default": "valuation",
-    "groups": ["Formuláře", "Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Formuláře",
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_ce6c3fec",
     "default": "Typ *",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_df7a92dd",
     "default": "property_type",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_6c22091e",
     "default": "Vyberte",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_c5f88540",
     "default": "Byt",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_53e8301b",
     "default": "Dům",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_bf0381c9",
     "default": "Komerční",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_b07b62cd",
     "default": "Jiné",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_16f7feb2",
     "default": "Lokalita *",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_b3db38f6",
     "default": "property_location",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_feb52b2a",
     "default": "Plocha (m²)",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_4f67504c",
     "default": "property_size",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
+  },
+  {
+    "key": "text_5b7f01b3",
+    "default": "Jak se Vám mám ozvat?",
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_b133e6a",
+    "default": "Chci prohlídku nebo hovor",
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_c70ab62f",
+    "default": "Stačí mi informace",
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_cd345cbd",
     "default": "consent",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_21918751",
     "default": "error",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_dc4c1237",
     "default": "Odeslání se nepovedlo. Zkuste to prosím znovu za chvíli.",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_53542549",
     "default": "sending",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_608c845b",
     "default": "Odeslat",
-    "groups": ["Formuláře"]
+    "groups": [
+      "Formuláře"
+    ]
   },
   {
     "key": "text_7949a0f8",
     "default": "Zavolat",
-    "groups": ["Kontakt"]
+    "groups": [
+      "Kontakt"
+    ]
+  },
+  {
+    "key": "text_9fd51f42",
+    "default": "Graf: zbývající jistina během splácení klesá, zaplacený úrok roste.",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_d7f826f8",
+    "default": "Orientační splátka hypotéky",
+    "groups": [
+      "Kalkulačky"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_5c52299f",
+    "default": "Zadejte vlastní čísla. Výpočet je orientační a nenahrazuje nabídku banky.",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_2c35056c",
+    "default": "Cena nemovitosti (Kč)",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_b44452a",
+    "default": "price",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_734203d7",
+    "default": "Vlastní zdroje (Kč)",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_190ef971",
+    "default": "ownFunds",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_a3ead64e",
+    "default": "Úrok (% ročně)",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_2c495332",
+    "default": "příklad, ne nabídka",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_ae839c67",
+    "default": "rate",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_b2518d6f",
+    "default": "Předvyplněná sazba je jen příklad. Zadejte tu, kterou Vám nabídla banka.",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_fc86cb23",
+    "default": "Splatnost (roky)",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_2166e5bd",
+    "default": "years",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_5ef1947d",
+    "default": "Měsíční splátka",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_70c9bc02",
+    "default": "Výše úvěru",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_1b8c8ea1",
+    "default": "Celkem zaplaceno",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_5c43aee3",
+    "default": "Z toho úrok",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_28ab9b32",
+    "default": "Zadejte cenu vyšší než vlastní zdroje, úrok a splatnost v letech. Splátku pak uvidíte hned.",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_3d7c57b6",
+    "default": "Doba splácení",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_71417e24",
+    "default": "Zbývající jistina",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_2c7b8ddc",
+    "default": "Zaplacený úrok",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_8c582623",
+    "default": "Úrok je cena za půjčené peníze: čím déle splácíte, tím víc na něm bance zaplatíte.",
+    "groups": [
+      "Kalkulačky"
+    ]
   },
   {
     "key": "text_cd10f9a8",
     "default": "Co najdete v okolí",
-    "groups": ["Okolí nemovitosti"],
+    "groups": [
+      "Okolí nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b4013e55",
     "default": "Důležitá místa a vzdálenosti od nemovitosti.",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_81c97f33",
     "default": "cs-CZ",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_7d605fc6",
     "default": "Vzdálenosti jsou orientační. U každého místa je uvedeno, zda jde o pěší trasu, nebo vzdálenost vzdušnou čarou.",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_31c145b7",
     "default": "Získejte odhad nemovitosti",
-    "groups": ["Akční lišta"]
+    "groups": [
+      "Akční lišta"
+    ]
   },
   {
     "key": "text_7cf4923e",
     "default": "zdarma",
-    "groups": ["Akční lišta"]
+    "groups": [
+      "Akční lišta"
+    ]
   },
   {
     "key": "text_91fe0fc8",
     "default": "Více",
-    "groups": ["Akční lišta"]
+    "groups": [
+      "Akční lišta"
+    ]
   },
   {
     "key": "text_df8a3c78",
     "default": "Fotografii připravujeme",
-    "groups": ["Nabídka", "Detail nemovitosti"]
+    "groups": [
+      "Nabídka",
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_86748b03",
     "default": "Novinka",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_c8d7259a",
     "default": "Ukázka",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_ecabacd1",
     "default": "Nastěhování:",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
+  },
+  {
+    "key": "text_b5c2f17a",
+    "default": "Právě prodáno",
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_e53d6982",
     "default": "Inzerát před zveřejněním",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_b9f7e416",
     "default": "Cena včetně provize a kompletního servisu zprostředkování",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_880a93ac",
     "default": "Detail nabídky",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_b4aab7f6",
     "default": "Předchozí nemovitost",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_2e709346",
     "default": "Další nemovitost",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_863daf0b",
     "default": "Nenašli jste ten pravý?",
-    "groups": ["Kontakt u nabídek"],
+    "groups": [
+      "Kontakt u nabídek"
+    ],
     "role": "heading"
   },
   {
     "key": "text_81dd2f44",
     "default": "Líbí se vám tato prezentace a uvažujete i o prodeji vaší nemovitosti?",
-    "groups": ["Kontakt u nabídek"],
+    "groups": [
+      "Kontakt u nabídek"
+    ],
     "role": "heading"
   },
   {
     "key": "text_3052a37b",
     "default": "Napište mi, co hledáte. Mám i byty, které ještě nejsou venku.",
-    "groups": ["Kontakt u nabídek"]
+    "groups": [
+      "Kontakt u nabídek"
+    ]
   },
   {
     "key": "text_538c536d",
     "default": "Kontaktujte mě:",
-    "groups": ["Kontakt u nabídek"]
+    "groups": [
+      "Kontakt u nabídek"
+    ]
   },
   {
     "key": "text_dfab331c",
     "default": "Načítám fotografii…",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_6c40c2e9",
     "default": "Fotografii se nepodařilo načíst.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_5764e2ef",
     "default": "Fotografie",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_7826658",
     "default": "Zvětšit",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_cb523042",
     "default": "Zobrazit všechny",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_f23f85ee",
     "default": "Přehled fotografií",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_b80eabe0",
     "default": "Cena",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_f93c4428",
     "default": "Cena včetně provize a kompletního servisu zprostředkování.",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_e413ce0a",
     "default": "Poznámka k ceně",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_4fea323a",
     "default": "Zálohy",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_e66fa983",
     "default": "Užitná plocha",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_684141ce",
     "default": "Podlaží",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_2b04caea",
     "default": "Vlastnictví",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_556781dd",
     "default": "Stav",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_d7c76e24",
     "default": "Stavba",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti",
+      "Prověrka nemovitosti"
+    ]
   },
   {
     "key": "text_e5e5252e",
     "default": "Termín nastěhování",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_2314f19e",
     "default": "Parametry",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_c181dd35",
     "default": "Další parametry",
-    "groups": ["Detail nemovitosti"],
+    "groups": [
+      "Detail nemovitosti"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fb79d1ed",
     "default": "Příslušenství",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
+  },
+  {
+    "key": "text_97d9fc98",
+    "default": "Adresa nemovitosti",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_dc063452",
+    "default": "Adresy našeptává veřejný registr RÚIAN. Vyberte svou adresu ze seznamu.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_1fb58fe8",
+    "default": "V plném reportu",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_cc81b22e",
+    "default": "neuvedeno",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_d3c7a77e",
+    "default": "Výpis z katastru nemovitostí",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_b60c883",
+    "default": "Parcela",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_e5ddf3d4",
+    "default": "Katastrální území",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_a0d79ead",
+    "default": "Druh pozemku",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_f002e63d",
+    "default": "Výměra",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_8e906f20",
+    "default": "List vlastnictví",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_6580c20e",
+    "default": "Způsob ochrany",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_9bbf2404",
+    "default": "Plomba",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_3a5ba0c2",
+    "default": "Údaje jsou z katastru nemovitostí (ČÚZK). Zástavní práva a věcná břemena jsou na listu vlastnictví, ty Vám ověřím osobně. Územní plán Vám ověřím osobně.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_954c7adb",
+    "default": "Uložit report jako PDF",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_cfa75ee1",
+    "default": "Celý report nemovitosti",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_a4f28e65",
+    "default": "Výměru, list vlastnictví, ochranu a plomby Vám zobrazím hned po odeslání. K tomu se Vám ozvu a projdu s Vámi, co z toho plyne pro prodej.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_2b87f877",
+    "default": "Zobrazit celý report",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_68cc88b7",
+    "default": "loading",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_5572b9ba",
+    "default": "Hledám v katastru nemovitostí…",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_a377624",
+    "default": "result",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_219101e3",
+    "default": "manual",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_c1d2fb37",
+    "default": "Prověřím ji pro Vás ručně",
+    "groups": [
+      "Prověrka nemovitosti"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_bfcd6346",
+    "default": "K této adrese jsem v katastru automaticky nenašel stavbu. Podívám se na ni osobně.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_4a26b025",
+    "default": "Automatická prověrka teď není dostupná. Pošlete mi adresu a report Vám připravím sám.",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
+  },
+  {
+    "key": "text_b6387af4",
+    "default": "Prověřit ručně",
+    "groups": [
+      "Prověrka nemovitosti"
+    ]
   },
   {
     "key": "text_38ba0044",
     "default": "Doporučte mě",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_99df700b",
     "default": "Víte o někom, kdo prodává, nebo by se mu hodila pomoc s prodejem?",
-    "groups": ["Úvodní stránka"],
+    "groups": [
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_4458e0a9",
     "default": "Odměna pro vás až",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_7af5b130",
     "default": "100 000 Kč",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_92ee19b2",
     "default": "Stačí nás propojit. Odměnu dostanete po úspěšném prodeji.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_af9d4c2",
     "default": "Doporučit kontakt",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_4e9f3590",
+    "default": "yes",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_4a797eb8",
+    "default": "Kolik celých let ji vlastníte?",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_5fe7049c",
+    "default": "direct",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_9dc20ecf",
+    "default": "Kolik celých let ji před Vámi vlastnil zůstavitel?",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_5a9840f9",
+    "default": "Vyhodnotit",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_150d0abc",
+    "default": "Osvobození od daně z příjmů",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_7baa16d1",
+    "default": "Pokud osvobození stojí na použití peněz na vlastní bydlení, zákon k tomu určuje lhůtu a oznámení finančnímu úřadu (§ 4b).",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_631e2569",
+    "default": "Propojím Vás s daňovým poradcem",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_e55cf913",
+    "default": "Výsledek je orientační a nenahrazuje daňové poradenství. Týká se fyzických osob a vychází z tohoto ustanovení:",
+    "groups": [
+      "Kalkulačky"
+    ]
+  },
+  {
+    "key": "text_229f4a6f",
+    "default": "§ 4 zákona č. 586/1992 Sb.",
+    "groups": [
+      "Kalkulačky"
+    ]
   },
   {
     "key": "text_d913e243",
     "default": "kind",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_9b2538b1",
     "default": "case",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference", "Služby a reference"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Reference",
+      "Služby a reference"
+    ]
   },
   {
     "key": "text_ff94e48b",
     "default": "Z praxe",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_698ac23d",
     "default": "Předchozí reference",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_761ddf6d",
     "default": "Další reference",
-    "groups": ["Společné sekce", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_3a92f27",
     "default": "Začněme jednoduše.",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"],
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ],
     "role": "heading"
   },
   {
     "key": "text_11e3b884",
     "default": "Víte, za kolik se prodal",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"],
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b84ea5f5",
     "default": "byt ve Vašem domě?",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"],
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ],
     "role": "heading"
   },
   {
     "key": "text_228e415c",
     "default": "Napište mi pár údajů. Odhad je pro nové klienty",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_74a1f2bc",
     "default": "Já to zjistím. Pro nové klienty",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_c501ef30",
     "default": "zdarma.",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_a2e06c7c",
     "default": "Napište mi pár základních údajů. Odhad postavím na skutečných prodejích v okolí — nezávazně a diskrétně.",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_f7f3f803",
     "default": "Proč na ceně tolik záleží",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_b4928eb",
     "default": "Vaše cena",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_e12d0109",
     "default": "Podhodnocená",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_93205b46",
     "default": "Přestřelená",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_90924986",
     "default": "Podhodnocená cena vás připraví o peníze. Přestřelená prodej zbytečně natahuje a nemovitost na trhu „okouká“. Odhad proto stavím na skutečných prodejích v okolí.",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_97914872",
     "default": "Ozvu se Vám ještě týž den, osobně",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_4c0b2e49",
     "default": "Bez závazků. Bez nátlaku.",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_bd3b4919",
     "default": "Zprávy čtu a odpovídám na ně osobně",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_960179c",
     "default": "S čím Vám mohu pomoci?",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_ae2e40db",
     "default": "Odhad ceny zdarma",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny", "Patička", "Navigace"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny",
+      "Patička",
+      "Navigace"
+    ]
   },
   {
     "key": "text_a846b85f",
     "default": "Dotaz k nemovitosti",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_49e626b5",
     "default": "Jiný dotaz",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
-  },
-  {
-    "key": "text_56d30349",
-    "default": "Získat odhad nemovitosti zdarma",
-    "groups": ["Společné sekce", "Úvodní stránka", "Odhad ceny"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_a03d3eee",
     "default": "O mně",
-    "groups": ["Společné sekce", "Úvodní stránka", "O mně", "Identita"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "O mně",
+      "Identita"
+    ]
   },
   {
     "key": "text_e35e2d15",
     "default": "Řeknu Vám i to, co slyšet nechcete.",
-    "groups": ["Společné sekce", "Úvodní stránka", "O mně"],
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "O mně"
+    ],
     "role": "heading"
   },
   {
     "key": "text_bb9bc319",
     "default": "Více o mně",
-    "groups": ["Společné sekce", "Úvodní stránka", "O mně"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "O mně"
+    ]
   },
   {
     "key": "text_a1266445",
     "default": "Odkaz zkopírován",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_fd5ab94a",
     "default": "Sdílet nabídku",
-    "groups": ["Detail nemovitosti"]
+    "groups": [
+      "Detail nemovitosti"
+    ]
   },
   {
     "key": "text_c6075a",
     "default": "Menu",
-    "groups": ["Patička"]
+    "groups": [
+      "Patička"
+    ]
   },
   {
     "key": "text_72d09b7a",
     "default": "Všechna práva vyhrazena. Texty, fotografie a design webu jsou chráněny autorským zákonem.",
-    "groups": ["Patička"]
+    "groups": [
+      "Patička"
+    ]
   },
   {
     "key": "text_8c278d49",
     "default": "Uložit kontakt do telefonu",
-    "groups": ["Patička"]
+    "groups": [
+      "Patička"
+    ]
   },
   {
     "key": "text_8980f9a9",
     "default": "Uložte si můj kontakt do telefonu",
-    "groups": ["Patička"]
+    "groups": [
+      "Patička"
+    ]
   },
   {
     "key": "text_c86552be",
     "default": "Namiřte fotoaparát telefonu na kód a kontakt se uloží.",
-    "groups": ["Patička"]
+    "groups": [
+      "Patička"
+    ]
   },
   {
     "key": "text_b52c1ebc",
     "default": "Přeskočit na obsah",
-    "groups": ["Navigace"]
+    "groups": [
+      "Navigace"
+    ]
   },
   {
     "key": "text_ab0f73af",
     "default": "Nabídka v Egyptě",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_13f5c122",
     "default": "Pro notáře",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_4ca3a129",
     "default": "dědictví, darování, vypořádání",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_75c0029f",
     "default": "Pro své účely",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_c4b68a5a",
     "default": "prodej, rozvod, rozhodování",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_e329d170",
     "default": "Jde o tržní odhad makléře, ne o znalecký posudek.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_efb77ad",
     "default": "Co právě řešíte?",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_c7d75ebd",
     "default": "Vyberte, co je vám nejblíž – hned uvidíte, jak vám pomohu.",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ec6fd4bd",
     "default": "Jak vám pomohu",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_d8918997",
     "default": "odhad",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_18f12d7c",
     "default": "Probrat moji situaci",
-    "groups": ["Úvodní stránka"]
+    "groups": [
+      "Úvodní stránka"
+    ]
+  },
+  {
+    "key": "text_29416730",
+    "default": "Podklady k odhadu odeslány",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_8d5fa310",
+    "default": "Děkuji, mám vše potřebné.",
+    "groups": [
+      "Odhad ceny"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_38a3ec3",
+    "default": "Odborný odhad Vám pošlu do 24 hodin v pracovní dny.",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_63b26019",
+    "default": "Dispozice *",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_5ba8b7ac",
+    "default": "Výměra pozemku (m²)",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_7e046953",
+    "default": "Užitná plocha (m²)",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_23a0d95c",
+    "default": "size",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_8b41c2ad",
+    "default": "Stačí přibližně. Přesnou výměru spolu ověříme.",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_81797df3",
+    "default": "U pozemku stav neřešíme. Pokračujte prosím dál.",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_8d39bde6",
+    "default": "name",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_773611af",
+    "default": "phone",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_8a8753c7",
+    "default": "email",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_b1696a0f",
+    "default": "Zpráva",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_24f208e4",
+    "default": "message",
+    "groups": [
+      "Odhad ceny"
+    ]
+  },
+  {
+    "key": "text_56d30349",
+    "default": "Získat odhad nemovitosti zdarma",
+    "groups": [
+      "Odhad ceny"
+    ]
   },
   {
     "key": "text_de98c133",
     "default": "Články pro klienty",
-    "groups": ["Články – vyhledávače"]
+    "groups": [
+      "Články – vyhledávače"
+    ]
   },
   {
     "key": "text_6df2ddaf",
     "default": "Informace a upozornění pro majitele nemovitostí: daň z nemovitosti, PNB a předání, hypotéky a úrokové sazby, bezpečný převod peněz.",
-    "groups": ["Články – vyhledávače"]
+    "groups": [
+      "Články – vyhledávače"
+    ]
   },
   {
     "key": "text_2de4e34a",
     "default": "Články",
-    "groups": ["Články", "Identita"]
+    "groups": [
+      "Články",
+      "Identita"
+    ]
   },
   {
     "key": "text_6077bc96",
     "default": "Informace, na které si dát pozor",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_f15defa8",
     "default": "Při prodeji, koupi i vlastnictví nemovitosti je potřeba hlídat spoustu povinností. Tady najdete přehledně shrnuté, co se klientů nejčastěji týká — daň z nemovitosti, předání, hypotéky i peníze.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_c56610e",
     "default": "min čtení",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_8f454525",
     "default": "Číst",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_eeb815cc",
     "default": "Články mají obecný informační charakter a nenahrazují daňové ani právní poradenství. U konkrétní nemovitosti vždy ověřte aktuální podmínky.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_b98d29",
     "default": "Tento článek už tu není.",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a7b94aa9",
     "default": "Zpět na články",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_6846a75a",
     "default": "Máte dotaz k tomu, co jste si přečetli?",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a8b8e314",
     "default": "Rád to s vámi projdu osobně — i u vaší konkrétní nemovitosti. Zavolejte nebo napište.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_915bb29b",
     "default": "Kontaktovat Petra",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_54aad685",
     "default": "První odhad ceny nemovitosti zdarma",
-    "groups": ["Články – vyhledávače"]
+    "groups": [
+      "Články – vyhledávače"
+    ]
   },
   {
     "key": "text_2a39996",
     "default": "Dědíte, potřebujete podklad pro notáře, nebo jen chcete vědět, na čem jste? Získejte reálnou tržní cenu své nemovitosti. První odhad zdarma a bez závazků.",
-    "groups": ["Články – vyhledávače"]
+    "groups": [
+      "Články – vyhledávače"
+    ]
   },
   {
     "key": "text_59f62998",
     "default": "Odhad ceny",
-    "groups": ["Články", "Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Články",
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_f689a88",
     "default": "Nabídka pro nové klienty",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_ee3dd677",
     "default": "Za kolik by se Vaše nemovitost opravdu prodala?",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fe3d1cb2",
     "default": "Inzertní ceny na portálech často neodpovídají tomu, za kolik se nemovitosti skutečně prodávají. Já Vám řeknu reálnou tržní cenu, opřenou o skutečné prodeje ve Vaší lokalitě. První odhad máte ode mě zcela zdarma.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_c69eb6b3",
     "default": "Bez závazků. Bez tlaku na prodej.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_73980e16",
     "default": "1. odhad",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_57b1ecfe",
     "default": "ZDARMA",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_26228ddf",
     "default": "byt · dům · pozemek",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_78905393",
     "default": "Kdy se Vám odhad hodí",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_edfd9a5e",
     "default": "Tři situace, ve kterých se vyplatí znát přesné číslo",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_41fe8406",
     "default": "Žádné odhady od stolu. Reálná data z Vaší lokality.",
-    "groups": ["Články"],
+    "groups": [
+      "Články"
+    ],
     "role": "heading"
   },
   {
     "key": "text_35b05c15",
     "default": "Dobré vědět",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_3cdd0cc3",
     "default": "Můj odhad vychází ze znalosti trhu a skutečných prodejů. Nejde o znalecký posudek. Pokud ho budete potřebovat, například při sporu mezi dědici nebo pro banku, poradím Vám, jak postupovat.",
-    "groups": ["Články"]
+    "groups": [
+      "Články"
+    ]
   },
   {
     "key": "text_c3cf5c48",
     "default": "Jak určíte reálnou cenu mé nemovitosti?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_acc7581d",
     "default": "Cena nevychází z pocitu ani z přání získat zakázku za každou cenu. Pracuji s daty, srovnatelnými prodeji, konkurencí na trhu a skutečnou poptávkou. Společně nastavíme cenu i realistická očekávání ohledně délky prodeje. Nemovitost nechci jen nabrat do nabídky. Chci ji skutečně prodat.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_3f8e04e0",
     "default": "Jaká je cena za úspěšný prodej?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_38fc4916",
     "default": "Odměnu za prodej domlouváme individuálně podle typu nemovitosti a rozsahu služeb. Přesnou výši provize, co zahrnuje a podmínky její úhrady si jasně odsouhlasíme ještě před začátkem spolupráce. Na úvodní konzultaci vám rád připravím konkrétní návrh.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_9de8628f",
     "default": "Jak připravíte nemovitost a oslovíte správné zájemce?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_650de872",
     "default": "Každá nemovitost potřebuje vlastní strategii: cenu, cílovou skupinu, prezentaci i reklamu. Profesionální fotografie a dobře napsaný inzerát jsou základ. Podle konkrétní nemovitosti navrhnu také video, dron, půdorys, 3D prohlídku nebo homestaging. Vybíráme to, co pro vaši nabídku dává smysl.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_52024dcf",
     "default": "Za co platím provizi a co je součástí služby?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_c6e9e948",
     "default": "Ještě před začátkem spolupráce si jasně řekneme rozsah služby, výši provize i náklady, které zahrnuje. Projdeme přípravu nabídky, marketing, prohlídky, vyjednávání i koordinaci smluv a předání. Budete vědět, co za své peníze dostáváte a jaké případné další výdaje vás čekají.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_587eea16",
     "default": "Budu mít přehled o tom, co se s nabídkou děje?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_4c3bad55",
     "default": "Ano. Pravidelně ode mě dostanete přehled o průběhu prodeje, zpětnou vazbu z prohlídek i výsledky reklamy. Vysvětlím, jak zájemci reagují, a doporučím další postup. Důležitá rozhodnutí děláme společně a s jasnými důvody.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_14576cd7",
     "default": "Co když se nemovitost neprodává podle očekávání?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_6ca3fc01",
     "default": "Podíváme se na reakce trhu, prezentaci i způsob oslovení zájemců a podle toho upravíme strategii. Snížení ceny není automaticky první ani jediné řešení. Při vyjednávání hájím vaše zájmy a řeším také termíny, financování a další podmínky celého obchodu.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_bbe57108",
     "default": "Vždy jednám o nejlepší možnou cenu. Cena ale není cíl, je to cesta k němu. Někdy dává větší smysl prodat o něco níž, mít peníze v ruce a pořídit si to, co opravdu chcete, než měsíce stát za cenou a vzdalovat se od toho, kvůli čemu prodáváte.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_a4160e1b",
     "default": "Pomůžete mi také s financováním, smlouvami a předáním?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_d9482a12",
     "default": "Ano. Propojuji realitní a finanční stránku obchodu a jednotlivé kroky koordinuji s příslušnými odborníky. Podle vaší situace zajistíme právní servis, úschovu, financování, katastr i předávací protokol a převody energií. Nemusíte celý proces držet pohromadě sami.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_179606e0",
     "default": "Můžeme se poradit, i když ještě nevím, zda chci prodávat?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_4f07e683",
     "default": "Určitě. Nezávazná konzultace je i pro chvíle, kdy jste teprve na rozcestí. Nejdřív probereme vaši situaci a možnosti. Prodej nemusí být vždy nejlepší řešení — někdy dává větší smysl pronájem, rekonstrukce, změna financování nebo počkat. Bez nátlaku na okamžité rozhodnutí.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_bc415af",
     "default": "Kdo bude mít můj obchod na starosti?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_b8f29ffe",
     "default": "Vaším hlavním kontaktem budu já. Víte, komu voláte a kdo koordinuje další kroky od prvního rozhovoru až po předání. Odborníky zapojuji tam, kde je potřebujeme, ale souvislosti a průběh obchodu hlídám osobně. Vy řešíte své věci, já držím obchod pohromadě.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_ee55ee14",
     "default": "Kolik zaplatíte za služby?",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_909b4950",
     "default": "Cena se odvíjí od vaší situace, typu nemovitosti a rozsahu služeb. Konkrétní odměnu, co zahrnuje a případné další náklady si domluvíme předem, ještě před začátkem spolupráce. Budete tak vědět, kolik zaplatíte a za co.",
-    "groups": ["Časté dotazy"]
+    "groups": [
+      "Časté dotazy"
+    ]
   },
   {
     "key": "text_2fd0bf5a",
     "default": "Prodej nemovitosti",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby", "Reference"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby",
+      "Reference"
+    ],
     "role": "heading"
   },
   {
     "key": "text_5620ddd9",
     "default": "Od reálné ceny až po předání klíčů. Srozumitelně, osobně a bez zbytečného tlaku.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_deb843f8",
     "default": "Společně stanovíme cenu, časový plán a způsob prezentace. Postarám se o zájemce, vyjednávání a koordinaci smluv i předání.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_3c7ac6a5",
     "default": "Odhad ceny nemovitosti",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_bdc5432f",
     "default": "Tržní odhad podle skutečných prodejů v okolí. Vyberte, k čemu ho potřebujete.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_b90fd83",
     "default": "Koupě",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_22356612",
     "default": "Domov, který vám bude sedět. Pomohu s výběrem, prověřením i vyjednáváním.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_2e144c21",
     "default": "Probereme vaše potřeby a rozpočet, projdeme dostupné možnosti i rizika. Rozhodnutí zůstává vždy na vás, bez tlaku na rychlou koupi.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_2ddc41ab",
     "default": "Pronájem",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b6df7237",
     "default": "Spolehlivý nájemník, jasná smlouva a klidnější správa vašeho majetku.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_8adc5c7b",
     "default": "Připravím nabídku, koordinuji prohlídky a pomohu prověřit zájemce. Ve spolupráci s právníkem zajistíme smlouvu a předávací protokol.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_ede2ed04",
     "default": "Pronajmout, prodat, nebo nechat? Spočítáme, co se Vám vyplatí.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_ea1a5fd8",
     "default": "Odhad vychází ze skutečných prodejů v konkrétní lokalitě. Probereme prodej, pronájem i další využití majetku, včetně nákladů a rizik, bez slibů zaručeného zhodnocení.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_893f6397",
     "default": "Prezentace a marketing",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_aeda6c5d",
     "default": "Fotografie, video a promyšlená příprava. Nemovitost ukážeme pravdivě a kvalitně.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_af3a8ead",
     "default": "Navrhnu úpravy, které mají smysl. Kvalitní fotografie, virtuální prohlídka a cílená prezentace pomohou oslovit relevantní zájemce.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_8480ee5",
     "default": "Právní a hypoteční servis",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_b6222f53",
     "default": "Odborníci, jasné smlouvy a bezpečný postup při zásadním životním rozhodnutí.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_31ff15cd",
     "default": "Ve spolupráci s advokáty a hypotečními specialisty projdeme financování, úschovu i převod. Podmínky a související náklady si vysvětlíme předem.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_869f5fa0",
     "default": "Nezávazná schůzka",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_fb8e4ef3",
     "default": "Poznáme se, prohlédnu nemovitost a probereme vaše představy i časový plán.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_497e31d3",
     "default": "Připravím analýzu trhu a navrhnu cenu i způsob prodeje, který dává smysl.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_c2de0b71",
     "default": "Někdy vyjde lépe prodat za reálnou cenu, mít peníze v ruce a koupit to, co chcete, než měsíce čekat na vysněnou částku. Spočítáme Vám obě varianty a rozhodnete se sám.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_6b5f3601",
     "default": "Příprava a prezentace",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_aa498825",
     "default": "Homestaging, fotografie, video a texty. Nemovitost ukážeme v nejlepším světle.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_1efcba93",
     "default": "Prohlídky a vyjednávání",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby",
+      "Půdorys služeb"
+    ],
     "role": "heading"
   },
   {
     "key": "text_7dfaadd9",
     "default": "Prověřím zájemce, vedu prohlídky a vyjednám nejlepší podmínky.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_a1e83519",
     "default": "Smlouvy a předání",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ],
     "role": "heading"
   },
   {
     "key": "text_11a945ad",
     "default": "Právní servis, úschova kupní ceny, převod na katastru a předání klíčů.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Služby"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Služby"
+    ]
   },
   {
     "key": "text_fddef165",
     "default": "Dan K.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_4f3792ad",
     "default": "Koupě bytu pro rodinu",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_b3943ae6",
     "default": "Pan Pavlát jedná rychle, dovedl značně stlačit prodejní cenu, a tak jsme díky němu nakonec koupili byt v lepší lokalitě, než jsme původně zamýšleli.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
-  },
-  {
-    "key": "text_2123c41e",
-    "default": "Během pár dnů našel naši vysněnou nemovitost v zahraničí a zajistil veškerý právní předpis. Děkujeme za profesionální přístup.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_3f76a8c3",
     "default": "Qido K.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_f6f183a0",
     "default": "Prodej bytu za 14 dní",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_4f0e7f33",
     "default": "Kvalitní pomoc s prodejem a řešením všech náležitostí spojených s prodejem nemovitosti, rychlé a férové jednání, mohu vřele doporučit. Prodávat sám a nervovat se s tím za to určitě nestojí.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_80c4ef80",
     "default": "Vera A.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_7c2b98c9",
     "default": "Koupě nemovitosti v zahraničí",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
+  },
+  {
+    "key": "text_2123c41e",
+    "default": "Během pár dnů našel naši vysněnou nemovitost v zahraničí a zajistil veškerý právní předpis. Děkujeme za profesionální přístup.",
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_ed2ae8fc",
     "default": "Aleš P.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_e448bb6b",
     "default": "Recenze na Googlu",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_420bc9a6",
     "default": "Pan Pavlát je velmi milý, pečlivý a ochotný člověk, se kterým se nám dobře komunikovalo. Vždy nás vyslechl a vyhověl nám v tom, co jsme potřebovali. Včas a dopodrobna nás informoval o všech záležitostech.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_4fee476",
     "default": "Martin F.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_bc80a349",
     "default": "Právně složitější prodej",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_94500fd6",
     "default": "Dokončili jsme prodej s p. Pavlátem. Tím, že se jednalo o právně i administrativně složitější obchod, bych chtěl dát pozitivní recenzi, že vše dopadlo dobře. Děkuji.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_5a6cdd8e",
     "default": "Miloš S.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_9d51d5a8",
     "default": "Se službami jsem byl velmi spokojen, hlavně byl zajištěn kompletní servis při koupi nemovitosti v zahraničí + nadstandardní služby. S čímkoli jsme se na něj obrátili, okamžitě byla zajištěna pomoc.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_1f855073",
     "default": "Jaroslava K.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_1152406",
     "default": "Prodej části domu",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_c174162d",
     "default": "Jsem velice spokojená s panem Pavlátem při prodeji části domu. Přes veškeré překážky s vlastníky domu má trpělivost. Moc mu za spolupráci děkuji.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_66cfa813",
     "default": "Spoluvlastnický podíl: férově a doložitelně",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ],
     "role": "heading"
   },
   {
     "key": "text_3a94fb22",
     "default": "Prodej spoluvlastnického podílu",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_fa5d7968",
     "default": "Podíl vždy nejdřív nabídnu k odkupu ostatním spoluvlastníkům, i s potřebnými podklady. Každý krok mám písemně zdokumentovaný. Ne vždy se všichni dohodnou – i tehdy ale můj klient může podíl prodat a postup zůstává korektní.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_1b67d54b",
     "default": "Denisa H.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_e08d8323",
     "default": "Velmi oceňuji jeho přístup, který byl nejen odborný, ale také osobní. Bylo vidět, že mu záleží na spokojenosti klienta a že jeho práce není jen o uzavření obchodu, ale o vytvoření dlouhodobé spokojenosti.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_550c6f26",
     "default": "Tomáš S.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_d1e16429",
     "default": "S panem Pavlátem mám za stranu prodávající jen velmi pozitivní zkušenost. Celý prodej proběhl rychle a bez komplikací. Přístup pana Pavláta je profesionální a jeho služby doporučuji.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_9817d84f",
     "default": "Linda",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_8fb1758c",
     "default": "Se vším nám trpělivě pomáhal, vše srozumitelně vysvětlil a vždy byl připraven poradit. Oceňujeme jeho profesionální, vstřícný a chápavý přístup.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_ec06ae3",
     "default": "Erika N.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_60564ea3",
     "default": "Pomoc i s rekonstrukcí",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_b479da67",
     "default": "Pan Pavlát byl moc ochotný, sehnal mi firmu na rekonstrukci nemovitosti. Celou dobu trvání rekonstrukce pečlivě dohlížel, aby rekonstrukce proběhla v pořádku.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_b9a9e82a",
     "default": "Jan J.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_2b2234b9",
     "default": "Skvělý přístup, velké nasazení, dobrá komunikace s druhou stranou, umí i slevy, to se vždycky hodí. Jistota a spolehlivost.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_394c9bc3",
     "default": "Kateřina B.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_cc530614",
     "default": "Oceňuji upřímné jednání, individuální přístup a rychlé jednání. Jste moje první volba!",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_342c96c8",
     "default": "Nura A.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_1d3f7ec",
     "default": "Pan Petr Pavlát byl velmi profesionální, ochotný a spolehlivý. Celý proces proběhl hladce díky jeho skvělé komunikaci a přístupu. Mohu jen doporučit!",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_f548022e",
     "default": "Tomáš K.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_2884e76a",
     "default": "Skvělé služby, profesionální a rychlý makléř.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_48006bf",
     "default": "Lenka M.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_4ec3b185",
     "default": "Super, nejlepší z nejlepších.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_5a2c6afe",
     "default": "Šárka D.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_dc2d8492",
     "default": "Služby pana Petra Pavláta vřele doporučuji.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_c1fb27b1",
     "default": "Barbora S.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_f2facff0",
     "default": "Perfektní služby, doporučuji.",
-    "groups": ["Služby a reference", "Úvodní stránka", "Reference"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka",
+      "Reference"
+    ]
   },
   {
     "key": "text_b16dac59",
     "default": "Prodávám",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_76b2597f",
     "default": "Každá situace je jiná. Začneme tou Vaší.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_88dde6d4",
     "default": "Nejvíc peněz se ztratí špatně nastavenou cenou, ne při vyjednávání. Nastavíme ji podle skutečných prodejů v okolí.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_645c7be7",
     "default": "Kupuji",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_d38c3d7c",
     "default": "Co Vám prodávající neřekne.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_70499e84",
     "default": "Prověřím i to, co v inzerátu nenajdete.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_a33cb438",
     "default": "Prodávám i kupuji",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_b4e00e77",
     "default": "Nejdřív prodat, nebo koupit?",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_889f6eec",
     "default": "Na pořadí může záviset víc peněz, než čekáte. Obojí hlídám já, Vy máte jeden kontakt.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_318ecce1",
     "default": "Pronajímám",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_ef1ed956",
     "default": "Spolehlivý nájemník a jasná smlouva.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_a74ddfed",
     "default": "Prověřím zájemce, smlouvu chystám s právníkem.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_723730c2",
     "default": "Dědím",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_e4c513e7",
     "default": "Zdědili jste nemovitost?",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_818465fe",
     "default": "Prodat, pronajmout, nebo nechat? Každá možnost má jiné daně i náklady.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_4735f4fe",
     "default": "Spoluvlastnický podíl",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_6f1f400e",
     "default": "Podíl jde prodat, i když se ostatní nedohodnou.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_22985446",
     "default": "Řeknu Vám otevřeně, jaké máte možnosti.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_373dd1fb",
     "default": "Exekuce nebo dluhy",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_930ec213",
     "default": "Diskrétně a bez hodnocení.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_29ba8cad",
     "default": "Čím dřív se ozvete, tím víc možností obvykle zbývá.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_43f183db",
     "default": "Apartmán v Egyptě",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_a37a3172",
     "default": "Krásný byt u moře od 1,15 milionu.",
-    "groups": ["Služby a reference", "Úvodní stránka"],
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ],
     "role": "heading"
   },
   {
     "key": "text_9be7ffba",
     "default": "4,5 hodiny letu od Prahy, celý proces v češtině.",
-    "groups": ["Služby a reference", "Úvodní stránka"]
+    "groups": [
+      "Služby a reference",
+      "Úvodní stránka"
+    ]
   },
   {
     "key": "text_69632327",
     "default": "Věřím, že dobře odvedená práce začíná pochopením toho, na čem Vám skutečně záleží. Proto svou práci stavím na osobním přístupu, otevřené komunikaci a pečlivé přípravě. Chci, abyste rozuměli každému kroku, měli se o koho opřít a došli k výsledku, který Vám přinese jistotu a posune Vás blíž k životu, jaký si přejete. Právě v tom vidím hodnotu své práce a důvod, proč ji dělám tak, jak ji dělám.",
-    "groups": ["Společné sekce", "Úvodní stránka", "O mně"]
+    "groups": [
+      "Společné sekce",
+      "Úvodní stránka",
+      "O mně"
+    ]
   },
   {
     "key": "text_6d17d0c8",
     "default": "Prodával jsem byty v Praze, naposledy v Holešovicích, i v Hlinsku, spoluvlastnické podíly i apartmány v Hurghadě. Některé projekty jsme sami zrekonstruovali a prodali.",
-    "groups": ["Společné sekce"]
+    "groups": [
+      "Společné sekce"
+    ]
   },
   {
     "key": "text_c8f9b370",
     "default": "Petr Pavlát reality",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_ca3b48a4",
     "default": "Bydlení v pohodě. U nás i u moře.",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_30deb718",
     "default": "Petr Pavlát",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_2e383e4",
     "default": "Celé Česko · zázemí v Praze a okolí",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_a5e58fca",
     "default": "Působím po celém Česku a v Hurghadě (Egypt).",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_550a0349",
     "default": "Petr Pavlát - reality s.r.o.",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_359c0a43",
     "default": "Varšavská 715/36, Vinohrady, 120 00 Praha 2",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_49f19a9f",
     "default": "zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl C, vložka 430714",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_4582c8d3",
     "default": "City Tower",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_ad4ecaa4",
     "default": "STELAR reality",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_9a8bd13f",
     "default": "STELAR Advisory",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_d310e30a",
     "default": "Egyptsko-Česká Reality",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_b168bdb8",
     "default": "Služby",
-    "groups": ["Identita"]
+    "groups": [
+      "Identita"
+    ]
   },
   {
     "key": "text_216c339d",
     "default": "Mimořádně úsporná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_3ed0f17b",
     "default": "Velmi úsporná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_73c0b3c2",
     "default": "Úsporná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_6dba65f1",
     "default": "Méně úsporná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_e5c861b",
     "default": "Nehospodárná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_84d292e0",
     "default": "Velmi nehospodárná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_e43fb7ea",
     "default": "Mimořádně nehospodárná",
-    "groups": ["Energetická třída"]
+    "groups": [
+      "Energetická třída"
+    ]
   },
   {
     "key": "text_578155da",
     "default": "Škola",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_7f81f6c7",
     "default": "Školka",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_1436fd25",
     "default": "Potraviny",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_7c4f7ecc",
     "default": "Pošta",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_b49388a1",
     "default": "Lékař",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_bd83d141",
     "default": "Lékárna",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_e54e30d0",
     "default": "Zastávka",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_ca5938d9",
     "default": "Park",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_2cd122c2",
     "default": "Další místo",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_bf14c487",
     "default": "pěšky",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_18e69149",
     "default": "vzdušnou čarou",
-    "groups": ["Okolí nemovitosti"]
+    "groups": [
+      "Okolí nemovitosti"
+    ]
   },
   {
     "key": "text_50d4349d",
     "default": "Aktivní",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_a9976168",
     "default": "Rezervováno",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
   },
   {
     "key": "text_4d38d9c2",
     "default": "Připravuji",
-    "groups": ["Nabídka"]
+    "groups": [
+      "Nabídka"
+    ]
+  },
+  {
+    "key": "text_bfafd53e",
+    "default": "Vstupní hala",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_60557b7c",
+    "default": "První hovor a prověrka nemovitosti",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_9d5954e7",
+    "default": "Nevím, kde začít.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_6b26e4a7",
+    "default": "Začneme krátkým hovorem. Řeknete mi, co řešíte, a já si nemovitost prověřím dřív, než cokoli navrhnu.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_85c1880c",
+    "default": "Projdu zápis v katastru nemovitostí",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_96e96f99",
+    "default": "Ověřím územní plán obce",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_61c1334d",
+    "default": "Zjistím stav domu u SVJ nebo družstva",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_48d0a0a7",
+    "default": "Navrhnu postup a časový plán",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4e1ed5ef",
+    "default": "Překvapení v katastru se ukáže na začátku, ne před podpisem smlouvy.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4624efab",
+    "default": "Pracovna",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_70a7ed00",
+    "default": "Ocenění a strategie ceny",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_30db60c8",
+    "default": "Bojím se, že prodám levně.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_3e105412",
+    "default": "Cenu stavím na skutečných prodejích v okolí, ne na cenách z inzerátů. Dostanete číslo i jeho zdůvodnění.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_7502ab13",
+    "default": "Porovnám skutečně prodané nemovitosti v okolí",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_f9182b22",
+    "default": "Vysvětlím, co cenu zvedá a co ji sráží",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_3ffa6710",
+    "default": "Navrhnu startovní cenu a další kroky",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_97b36623",
+    "default": "Spočítám i variantu pronájmu, pokud dává smysl",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_16620000",
+    "default": "Neprodáte pod cenou a nabídka na trhu zbytečně nezestárne.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_e8ed8ec5",
+    "default": "Zjistit reálnou cenu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_224662e9",
+    "default": "Knihovna",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_aca9d7b7",
+    "default": "Právní servis",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_5a797e2d",
+    "default": "Bojím se podvodu a chyb ve smlouvách.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_59062f74",
+    "default": "Smlouvy připravuje advokát a peníze jdou přes úschovu. Řeším i dědictví, spoluvlastnické podíly a exekuce.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_b3568cd8",
+    "default": "Smlouvy od advokáta, srozumitelně vysvětlené",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_28958abb",
+    "default": "Úschova kupní ceny",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_ce24f365",
+    "default": "Postup při dědictví a spoluvlastnictví",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_a2328e0f",
+    "default": "Řešení zástav a exekucí před prodejem",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_2f3b2fcd",
+    "default": "Peníze se uvolní až ve chvíli, kdy je převod bezpečně hotový.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_e7d0f682",
+    "default": "Probrat Vaši situaci",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_fccdea5",
+    "default": "Trezor",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_aa924224",
+    "default": "Financování a daně",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_fb1ff5a9",
+    "default": "Kupující nedostane hypotéku. Nevím, jestli budu danit.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_92d7cc99",
+    "default": "Financování kupujícího si ověřím dřív, než nemovitost zarezervuji. K daním Vás propojím s daňovým poradcem.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_aecc17ed",
+    "default": "Ověření financování kupujícího",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_7b238091",
+    "default": "Spolupráce s hypotečním specialistou",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_db5722e9",
+    "default": "Konzultace s daňovým poradcem",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_bbef4c",
+    "default": "Rezervace nespadne kvůli hypotéce, o které se dalo vědět předem.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_34b1c645",
+    "default": "Probrat financování",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_41e31423",
+    "default": "Ateliér",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_c5ffc361",
+    "default": "Foto, video a inzerce",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_a65a0c19",
+    "default": "Moje nemovitost se ztratí mezi ostatními.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_acf374a0",
+    "default": "Nemovitost ukážu pravdivě a v dobrém světle. Nabídku dostanu k lidem, kteří takové bydlení opravdu hledají.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_318e376",
+    "default": "Profesionální fotografie a video",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_205797f7",
+    "default": "Text inzerátu psaný pro Vaši nemovitost",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_e4a5daa5",
+    "default": "Inzerce na realitních portálech",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_47582246",
+    "default": "Cílená reklama na sociálních sítích",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_1341ed7d",
+    "default": "Nabídku uvidí správní zájemci hned v prvních dnech.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_340211e6",
+    "default": "Probrat prezentaci",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_6f867019",
+    "default": "Obývací pokoj",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_bc20123f",
+    "default": "Nechci cizí lidi bez kontroly.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_14e07155",
+    "default": "Zájemce si předem ověřím a prohlídky vedu osobně. O ceně a podmínkách jednám za Vás.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_be0b64ae",
+    "default": "Ověření zájemců před prohlídkou",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_58fb830f",
+    "default": "Prohlídky vedu osobně",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_42795699",
+    "default": "Vyjednávání ceny a podmínek",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_20b7309e",
+    "default": "Pravidelné zprávy o průběhu prodeje",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_3ed5f63b",
+    "default": "Domů Vám přijdou jen lidé, kteří o koupi opravdu uvažují.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_9bd07ce6",
+    "default": "Domluvit první hovor",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_cc8c3353",
+    "default": "Terasa",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_47bd220c",
+    "default": "Kupní smlouva a předání",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_7e443270",
+    "default": "Co když se to na konci pokazí?",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_f63b2c6b",
+    "default": "Dotáhnu podpis kupní smlouvy, zápis v katastru i předání. Jsem u toho až do posledního klíče.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_ad16d9b5",
+    "default": "Podpis kupní smlouvy a návrh na vklad",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_983bfb63",
+    "default": "Předávací protokol se stavy měřidel",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_18210b0a",
+    "default": "Přepis energií a služeb",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_15b6cbeb",
+    "default": "Nezůstanou po Vás nedoplatky ani nejasnosti kolem předání.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_1cdd4c82",
+    "default": "Plně zařízený byt",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_2e0e47da",
+    "default": "Nechci na dálku vybavovat byt.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_a3283b2f",
+    "default": "Byt přebíráte zařízený a připravený k bydlení. V každém bytě, který nabízím, jsem osobně byl.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_30ca7ac5",
+    "default": "Nábytek a vybavení v ceně",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_9df2bde8",
+    "default": "Osobní znalost každého bytu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_a08d85f",
+    "default": "Nekupujete byt jen podle fotografií.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_5c1e3323",
+    "default": "Zeptat se na byt",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_5d5f98ce",
+    "default": "Technická místnost",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_af7561ca",
+    "default": "Převod energií, vody a internetu",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_ec5e35c1",
+    "default": "Nevím, jak se v Egyptě přepisují služby.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_8f087523",
+    "default": "Převod elektřiny, vody a internetu vyřídíme za Vás na místě.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_9102a81a",
+    "default": "Převod elektřiny",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_cd8b7b96",
+    "default": "Převod vody",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_56c206ca",
+    "default": "Zřízení nebo převod internetu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_41127514",
+    "default": "Nemusíte na úřady v cizí zemi a v cizím jazyce.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_f53e5c9f",
+    "default": "Zeptat se na postup",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_f4c50d4d",
+    "default": "Předsíň",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_43e11e2d",
+    "default": "Správa a úklid v nepřítomnosti",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_a26aeeb1",
+    "default": "Kdo se o byt postará, když tam nebudu?",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_beca2f52",
+    "default": "Když jste v Česku, o byt se na místě staráme. Před Vaším příjezdem je uklizeno.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_36708a6f",
+    "default": "Pravidelná kontrola bytu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_ad458578",
+    "default": "Úklid před příjezdem",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_2cc905d9",
+    "default": "Česky mluvící kontakt na místě",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_36f9fe2d",
+    "default": "Byt nezůstane měsíce bez dozoru.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4d482ebf",
+    "default": "Zeptat se na správu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4117dfc0",
+    "default": "Právní servis v ceně",
+    "groups": [
+      "Půdorys služeb"
+    ],
+    "role": "heading"
+  },
+  {
+    "key": "text_2a0f859e",
+    "default": "Nerozumím egyptským smlouvám.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_5bccab9e",
+    "default": "Koupi provází egyptský právník, kterého osobně znám. Smlouvy Vám vysvětlím česky.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_ce19dbca",
+    "default": "Právní servis v ceně bytu",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_98897132",
+    "default": "Kupní smlouva s egyptským právníkem",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_d348fc41",
+    "default": "Vysvětlení každého kroku česky",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_f90b044b",
+    "default": "Podepisujete jen to, čemu rozumíte.",
+    "groups": [
+      "Půdorys služeb"
+    ]
+  },
+  {
+    "key": "text_4d8148c2",
+    "default": "Zeptat se na koupi",
+    "groups": [
+      "Půdorys služeb"
+    ]
   }
 ]

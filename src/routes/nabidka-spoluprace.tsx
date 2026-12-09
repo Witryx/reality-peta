@@ -165,7 +165,7 @@ function Page() {
             <ContactLinks className="mt-8" />
           </div>
           <div className="rounded-lg border bg-card p-6 md:p-8">
-            <LeadForm kind="contact" submitLabel="Probrat spolupráci" />
+            <LeadForm kind="contact" source="tipar" submitLabel="Probrat spolupráci" />
           </div>
         </div>
       </section>

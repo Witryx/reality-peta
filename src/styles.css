@@ -11,6 +11,8 @@
 @import "@fontsource/manrope/latin-600.css";
 @import "@fontsource/manrope/latin-700.css";
 @import "./blueprint.css";
+@import "./calculators.css";
+@import "./wizard.css";
 @source "../src";
 
 /* Rework (STELAR brandbook). Licensed web files go to public/fonts/; until they are
