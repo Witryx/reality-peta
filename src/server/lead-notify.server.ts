@@ -9,14 +9,24 @@ export type LeadNotice = {
   kind: "contact" | "valuation" | "property_inquiry";
   name: string;
   email: string;
-  phone?: string | null;
-  message?: string | null;
-  property_slug?: string | null;
-  property_type?: string | null;
-  property_location?: string | null;
-  property_size?: string | null;
-  attribution?: string | null;
+  phone?: string | null | undefined;
+  message?: string | null | undefined;
+  property_slug?: string | null | undefined;
+  property_type?: string | null | undefined;
+  property_location?: string | null | undefined;
+  property_size?: string | null | undefined;
+  attribution?: string | null | undefined;
+  intent?: "meeting" | "info" | null | undefined;
+  source?: "proverka" | "tipar" | "odhad" | null | undefined;
 };
+
+const sourceLabel = {
+  proverka: "Prověrka nemovitosti",
+  tipar: "Doporučení (tipař)",
+  odhad: "Průvodce odhadem",
+};
+/** Zájemce o prohlídku nebo hovor se nesmí ztratit mezi těmi, komu stačí informace. */
+const wantsMeeting = (lead: LeadNotice) => lead.intent === "meeting";
 
 const kindLabel: Record<LeadNotice["kind"], string> = {
   contact: "Zpráva z kontaktního formuláře",
@@ -33,7 +43,16 @@ const escape = (value: string) =>
 /** Plain rows shown in the e-mail, in reading order; empty values are left out. */
 export function leadRows(lead: LeadNotice, siteUrl: string): [string, string][] {
   const rows: [string, string | null | undefined][] = [
+    [
+      "Přání",
+      wantsMeeting(lead)
+        ? "CHCE PROHLÍDKU / HOVOR – zavolat"
+        : lead.intent === "info"
+          ? "Stačí informace"
+          : null,
+    ],
     ["Typ", kindLabel[lead.kind]],
+    ["Z části webu", lead.source ? sourceLabel[lead.source] : null],
     ["Jméno", lead.name],
     ["Telefon", lead.phone],
     ["E-mail", lead.email],
@@ -72,7 +91,7 @@ function render(lead: LeadNotice, siteUrl: string, test: boolean) {
   const title = test ? "Zkušební upozornění z webu" : kindLabel[lead.kind];
   const subject = test
     ? title
-    : `🔔 Nová poptávka – ${title}: ${lead.name}${lead.property_location ? `, ${lead.property_location}` : ""}`;
+    : `${wantsMeeting(lead) ? "📞 CHCE PROHLÍDKU / HOVOR" : "🔔 Nová poptávka"} – ${title}: ${lead.name}${lead.property_location ? `, ${lead.property_location}` : ""}`;
   const text = [
     ...(test ? ["Takhle Vám budou chodit nové poptávky z webu.", ""] : []),
     ...rows.map(([label, value]) => `${label}: ${value}`),

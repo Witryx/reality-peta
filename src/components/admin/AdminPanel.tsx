@@ -854,6 +854,9 @@ function Leads({ items, refresh }: { items: Lead[]; refresh: () => Promise<void>
         .toLowerCase()
         .includes(search.toLowerCase()),
   );
+  // Nové žádosti o prohlídku nebo hovor patří nahoru, ať se neztratí mezi „jen informacemi“.
+  const urgent = (l: Lead) => Number(l.status === "new" && l.intent === "meeting");
+  filtered.sort((x, y) => urgent(y) - urgent(x));
   useDialogFocus(Boolean(selected), () => setSelected(null));
   function select(l: Lead) {
     setSelected(l);
@@ -1066,6 +1069,17 @@ function Leads({ items, refresh }: { items: Lead[]; refresh: () => Promise<void>
               </p>
             )}
             <p className="admin-message">{selected.message || "Bez další zprávy."}</p>
+            {selected.intent && (
+              <p>
+                <strong>Přání:</strong>{" "}
+                {selected.intent === "meeting" ? "Chce prohlídku / hovor" : "Stačí informace"}
+              </p>
+            )}
+            {selected.source && (
+              <p>
+                <strong>Z části webu:</strong> {selected.source}
+              </p>
+            )}
             {selected.attribution && (
               <p>
                 <strong>Odkud přišel:</strong> {selected.attribution}

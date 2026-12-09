@@ -46,7 +46,7 @@ describe("watermark", () => {
       [1200, 1000],
       [900, 1200],
       [1200, 900],
-    ]) {
+    ] as const) {
       const framed = await toListingFrame(await make(width, height));
       const meta = await sharp(framed).metadata();
       expect(Math.abs(meta.width! / meta.height! - 4 / 3)).toBeLessThan(0.01);

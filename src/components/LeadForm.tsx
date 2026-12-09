@@ -96,11 +96,19 @@ export function LeadForm({
   propertySlug,
   defaultMessage,
   submitLabel,
+  source,
+  messageSuffix,
+  onDone,
 }: {
   kind: Kind;
-  propertySlug?: string;
-  defaultMessage?: string;
-  submitLabel?: string;
+  propertySlug?: string | undefined;
+  defaultMessage?: string | undefined;
+  submitLabel?: string | undefined;
+  /** Část webu, ze které formulář přišel (sloupec leads.source). */
+  source?: "proverka" | "tipar" | "odhad" | undefined;
+  /** Text připojený za zprávu návštěvníka, např. shrnutí prověrky pro makléře. */
+  messageSuffix?: string | undefined;
+  onDone?: (() => void) | undefined;
 }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -126,7 +134,9 @@ export function LeadForm({
     setErrors({});
     setState("sending");
     const d = parsed.data as Record<string, string | boolean | undefined>;
-    const meta = metaServerFields(eventMap[kind]);
+    const intent = fd.get("intent") === "meeting" ? "meeting" : "info";
+    const schedule = intent === "meeting";
+    const meta = metaServerFields(eventMap[kind], schedule);
     try {
       await api("/api/leads", {
         method: "POST",
@@ -135,12 +145,16 @@ export function LeadForm({
           name: d["name"] as string,
           email: d["email"] as string,
           phone: (d["phone"] as string) || null,
-          message: (d["message"] as string) || null,
+          message:
+            [d["message"] as string, messageSuffix].filter(Boolean).join("\n\n").slice(0, 3000) ||
+            null,
           property_slug: propertySlug ?? null,
           property_type: (d["property_type"] as string) || null,
           property_location: (d["property_location"] as string) || null,
           property_size: (d["property_size"] as string) || null,
           attribution: attributionSummary(),
+          intent,
+          source: source ?? null,
           consent: true,
           website: fd.get("website") || "",
           ...meta,
@@ -158,8 +172,10 @@ export function LeadForm({
         phone: (d["phone"] as string) || null,
       },
       meta.meta_event_id,
+      schedule,
     );
     setState("done");
+    onDone?.();
   }
 
   if (state === "done") {
@@ -263,6 +279,30 @@ export function LeadForm({
       >
         <textarea {...a("message")} rows={4} maxLength={3000} defaultValue={defaultMessage} />
       </Field>
+      <fieldset className="intent-choice">
+        <legend className="mb-2 block text-sm font-medium">
+          <SiteText>{"Jak se Vám mám ozvat?"}</SiteText>
+        </legend>
+        <div className="grid gap-2 sm:grid-cols-2">
+          <label>
+            <input
+              type="radio"
+              name="intent"
+              value="meeting"
+              defaultChecked={kind === "valuation"}
+            />
+            <span>
+              <SiteText>{"Chci prohlídku nebo hovor"}</SiteText>
+            </span>
+          </label>
+          <label>
+            <input type="radio" name="intent" value="info" defaultChecked={kind !== "valuation"} />
+            <span>
+              <SiteText>{"Stačí mi informace"}</SiteText>
+            </span>
+          </label>
+        </div>
+      </fieldset>
       <div>
         <label className="flex items-start gap-3 text-sm text-muted-foreground">
           <input

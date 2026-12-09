@@ -8,7 +8,8 @@ export type ConversionEvent =
   | "phone_click"
   | "email_click"
   | "whatsapp_click"
-  | "guide_download";
+  | "guide_download"
+  | "view_content";
 
 declare global {
   interface Window {
@@ -18,13 +19,15 @@ declare global {
   }
 }
 
-const metaMap: Partial<Record<ConversionEvent, "Contact" | "Lead" | "CompleteRegistration">> = {
+type MetaName = "Contact" | "Lead" | "CompleteRegistration" | "Schedule" | "ViewContent";
+const metaMap: Partial<Record<ConversionEvent, MetaName>> = {
   form_submit_contact: "Contact",
   form_submit_valuation: "Lead",
   property_inquiry: "Lead",
   guide_download: "CompleteRegistration",
   phone_click: "Contact",
   whatsapp_click: "Contact",
+  view_content: "ViewContent",
 };
 
 const cookie = (name: string) =>
@@ -35,10 +38,13 @@ const cookie = (name: string) =>
  * na /api/leads. Server je použije jen se souhlasem s marketingovými cookies. Vrácené meta_event_id
  * se pak předá do track(), aby Meta prohlížečovou a serverovou událost spárovala.
  */
-export function metaServerFields(event: ConversionEvent) {
+/** `schedule` = žádost o prohlídku nebo hovor: Meta ji dostane jako událost Schedule. */
+export function metaServerFields(event: ConversionEvent, schedule = false) {
   if (typeof window === "undefined") return {};
   return {
-    meta_event: metaMap[event],
+    meta_event: schedule
+      ? ("Schedule" as const)
+      : (metaMap[event] as Exclude<MetaName, "ViewContent"> | undefined),
     meta_event_id: crypto.randomUUID(),
     meta_consent: readConsent()?.marketing === true,
     meta_fbp: cookie("_fbp"),
@@ -66,6 +72,7 @@ export function track(
   params: Record<string, string | number | undefined> = {},
   user?: { email?: string | null; phone?: string | null },
   eventId?: string,
+  schedule = false,
 ) {
   if (typeof window === "undefined") return;
   const consent = readConsent();
@@ -90,7 +97,7 @@ export function track(
   }
   if (consent.marketing) {
     if (window.fbq && tracking.metaPixelId) {
-      const m = metaMap[event];
+      const m = schedule ? "Schedule" : metaMap[event];
       // Stejné eventID jako u serverové kopie (Conversions API) – Meta je spáruje a nezapočítá dvakrát.
       if (m)
         window.fbq("track", m, { content_name: event }, eventId ? { eventID: eventId } : undefined);

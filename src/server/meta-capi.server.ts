@@ -11,7 +11,7 @@ import { toE164 } from "@/lib/analytics";
 export type MetaLead = {
   email: string;
   phone?: string | null | undefined;
-  meta_event?: "Contact" | "Lead" | "CompleteRegistration" | undefined;
+  meta_event?: "Contact" | "Lead" | "CompleteRegistration" | "Schedule" | undefined;
   meta_event_id?: string | undefined;
   meta_consent?: boolean | undefined;
   meta_fbp?: string | undefined;

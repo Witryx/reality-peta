@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as BytyUMoreRouteImport } from './routes/byty-u-more'
 import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as Design20RouteImport } from './routes/design-2-0'
 import { Route as EgyptRouteImport } from './routes/egypt'
 import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as NabidkaSpolupraceRouteImport } from './routes/nabidka-spoluprace'
@@ -20,6 +21,7 @@ import { Route as OMneRouteImport } from './routes/o-mne'
 import { Route as OchranaOsobnichUdajuRouteImport } from './routes/ochrana-osobnich-udaju'
 import { Route as OdhadCenyRouteImport } from './routes/odhad-ceny'
 import { Route as OdhadZdarmaRouteImport } from './routes/odhad-zdarma'
+import { Route as ProverkaRouteImport } from './routes/proverka'
 import { Route as ReferenceRouteImport } from './routes/reference'
 import { Route as SluzbyRouteImport } from './routes/sluzby'
 import { Route as ClankyIndexRouteImport } from './routes/clanky/index'
@@ -46,6 +48,11 @@ const BytyUMoreRoute = BytyUMoreRouteImport.update({
 const CookiesRoute = CookiesRouteImport.update({
   id: '/cookies',
   path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Design20Route = Design20RouteImport.update({
+  id: '/design-2-0',
+  path: '/design-2-0',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EgyptRoute = EgyptRouteImport.update({
@@ -81,6 +88,11 @@ const OdhadCenyRoute = OdhadCenyRouteImport.update({
 const OdhadZdarmaRoute = OdhadZdarmaRouteImport.update({
   id: '/odhad-zdarma',
   path: '/odhad-zdarma',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProverkaRoute = ProverkaRouteImport.update({
+  id: '/proverka',
+  path: '/proverka',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReferenceRoute = ReferenceRouteImport.update({
@@ -124,6 +136,7 @@ export interface FileRoutesByFullPath {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
   '/nabidka-spoluprace': typeof NabidkaSpolupraceRoute
@@ -131,6 +144,7 @@ export interface FileRoutesByFullPath {
   '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/odhad-ceny': typeof OdhadCenyRoute
   '/odhad-zdarma': typeof OdhadZdarmaRoute
+  '/proverka': typeof ProverkaRoute
   '/reference': typeof ReferenceRoute
   '/sluzby': typeof SluzbyRoute
   '/clanky/$slug': typeof ClankySlugRoute
@@ -144,6 +158,7 @@ export interface FileRoutesByTo {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
   '/nabidka-spoluprace': typeof NabidkaSpolupraceRoute
@@ -151,6 +166,7 @@ export interface FileRoutesByTo {
   '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/odhad-ceny': typeof OdhadCenyRoute
   '/odhad-zdarma': typeof OdhadZdarmaRoute
+  '/proverka': typeof ProverkaRoute
   '/reference': typeof ReferenceRoute
   '/sluzby': typeof SluzbyRoute
   '/clanky/$slug': typeof ClankySlugRoute
@@ -165,6 +181,7 @@ export interface FileRoutesById {
   '/admin': typeof AdminRoute
   '/byty-u-more': typeof BytyUMoreRoute
   '/cookies': typeof CookiesRoute
+  '/design-2-0': typeof Design20Route
   '/egypt': typeof EgyptRoute
   '/kontakt': typeof KontaktRoute
   '/nabidka-spoluprace': typeof NabidkaSpolupraceRoute
@@ -172,6 +189,7 @@ export interface FileRoutesById {
   '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/odhad-ceny': typeof OdhadCenyRoute
   '/odhad-zdarma': typeof OdhadZdarmaRoute
+  '/proverka': typeof ProverkaRoute
   '/reference': typeof ReferenceRoute
   '/sluzby': typeof SluzbyRoute
   '/clanky/$slug': typeof ClankySlugRoute
@@ -187,6 +205,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/design-2-0'
     | '/egypt'
     | '/kontakt'
     | '/nabidka-spoluprace'
@@ -194,6 +213,7 @@ export interface FileRouteTypes {
     | '/ochrana-osobnich-udaju'
     | '/odhad-ceny'
     | '/odhad-zdarma'
+    | '/proverka'
     | '/reference'
     | '/sluzby'
     | '/clanky/$slug'
@@ -207,6 +227,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/design-2-0'
     | '/egypt'
     | '/kontakt'
     | '/nabidka-spoluprace'
@@ -214,6 +235,7 @@ export interface FileRouteTypes {
     | '/ochrana-osobnich-udaju'
     | '/odhad-ceny'
     | '/odhad-zdarma'
+    | '/proverka'
     | '/reference'
     | '/sluzby'
     | '/clanky/$slug'
@@ -227,6 +249,7 @@ export interface FileRouteTypes {
     | '/admin'
     | '/byty-u-more'
     | '/cookies'
+    | '/design-2-0'
     | '/egypt'
     | '/kontakt'
     | '/nabidka-spoluprace'
@@ -234,6 +257,7 @@ export interface FileRouteTypes {
     | '/ochrana-osobnich-udaju'
     | '/odhad-ceny'
     | '/odhad-zdarma'
+    | '/proverka'
     | '/reference'
     | '/sluzby'
     | '/clanky/$slug'
@@ -248,6 +272,7 @@ export interface RootRouteChildren {
   AdminRoute: typeof AdminRoute
   BytyUMoreRoute: typeof BytyUMoreRoute
   CookiesRoute: typeof CookiesRoute
+  Design20Route: typeof Design20Route
   EgyptRoute: typeof EgyptRoute
   KontaktRoute: typeof KontaktRoute
   NabidkaSpolupraceRoute: typeof NabidkaSpolupraceRoute
@@ -255,6 +280,7 @@ export interface RootRouteChildren {
   OchranaOsobnichUdajuRoute: typeof OchranaOsobnichUdajuRoute
   OdhadCenyRoute: typeof OdhadCenyRoute
   OdhadZdarmaRoute: typeof OdhadZdarmaRoute
+  ProverkaRoute: typeof ProverkaRoute
   ReferenceRoute: typeof ReferenceRoute
   SluzbyRoute: typeof SluzbyRoute
   ClankySlugRoute: typeof ClankySlugRoute
@@ -292,6 +318,13 @@ declare module '@tanstack/react-router' {
       path: '/cookies'
       fullPath: '/cookies'
       preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/design-2-0': {
+      id: '/design-2-0'
+      path: '/design-2-0'
+      fullPath: '/design-2-0'
+      preLoaderRoute: typeof Design20RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/egypt': {
@@ -341,6 +374,13 @@ declare module '@tanstack/react-router' {
       path: '/odhad-zdarma'
       fullPath: '/odhad-zdarma'
       preLoaderRoute: typeof OdhadZdarmaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/proverka': {
+      id: '/proverka'
+      path: '/proverka'
+      fullPath: '/proverka'
+      preLoaderRoute: typeof ProverkaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/reference': {
@@ -400,6 +440,7 @@ const rootRouteChildren: RootRouteChildren = {
   AdminRoute: AdminRoute,
   BytyUMoreRoute: BytyUMoreRoute,
   CookiesRoute: CookiesRoute,
+  Design20Route: Design20Route,
   EgyptRoute: EgyptRoute,
   KontaktRoute: KontaktRoute,
   NabidkaSpolupraceRoute: NabidkaSpolupraceRoute,
@@ -407,6 +448,7 @@ const rootRouteChildren: RootRouteChildren = {
   OchranaOsobnichUdajuRoute: OchranaOsobnichUdajuRoute,
   OdhadCenyRoute: OdhadCenyRoute,
   OdhadZdarmaRoute: OdhadZdarmaRoute,
+  ProverkaRoute: ProverkaRoute,
   ReferenceRoute: ReferenceRoute,
   SluzbyRoute: SluzbyRoute,
   ClankySlugRoute: ClankySlugRoute,

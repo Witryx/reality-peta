@@ -38,7 +38,9 @@ export async function applyWatermark(
  * trimmed from the centre; upright photos are kept whole on a softly blurred
  * fill of themselves, so no part of the room is lost.
  */
-export async function toListingFrame(bytes: Uint8Array<ArrayBuffer>): Promise<Uint8Array<ArrayBuffer>> {
+export async function toListingFrame(
+  bytes: Uint8Array<ArrayBuffer>,
+): Promise<Uint8Array<ArrayBuffer>> {
   const { width = 0, height = 0 } = await sharp(bytes, {
     limitInputPixels: 40_000_000,
     animated: false,

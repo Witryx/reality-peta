@@ -125,7 +125,7 @@ export function SituationPicker() {
           <p className="mt-3 max-w-xl leading-relaxed text-muted-foreground">
             <SiteText>{current.text}</SiteText>
           </p>
-          {current.slug === "odhad" ? (
+          {(current.slug as string) === "odhad" ? (
             <ValuationPurpose />
           ) : (
             <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">

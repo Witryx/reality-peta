@@ -12,7 +12,7 @@ const purposeMessage = {
 
 export const Route = createFileRoute("/odhad-ceny")({
   validateSearch: (search: Record<string, unknown>): ValuationSearch =>
-    search.ucel === "notar" || search.ucel === "vlastni" ? { ucel: search.ucel } : {},
+    search["ucel"] === "notar" || search["ucel"] === "vlastni" ? { ucel: search["ucel"] } : {},
   head: ({ matches }) =>
     pageHead(
       {

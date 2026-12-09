@@ -277,7 +277,7 @@ export function ValuationSection({
 }: {
   standalone?: boolean;
   /** Pre-filled first line of the message (e.g. valuation for a notary). */
-  defaultMessage?: string;
+  defaultMessage?: string | undefined;
   /** Homepage: just the pitch and the form, without the price compass. */
   compact?: boolean;
   /** Homepage: one form with two tabs (valuation / other question) and the contacts once. */

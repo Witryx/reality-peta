@@ -18,6 +18,8 @@ export interface Lead {
   property_location: string | null;
   property_size: string | null;
   attribution?: string | null;
+  intent?: "meeting" | "info" | null;
+  source?: string | null;
   status: "new" | "contacted" | "in_progress" | "closed";
   notes: string;
   created_at: string;

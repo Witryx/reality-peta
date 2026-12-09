@@ -48,6 +48,9 @@ ALTER TABLE leads ADD COLUMN IF NOT EXISTS notes text NOT NULL DEFAULT '';
 ALTER TABLE leads ADD COLUMN IF NOT EXISTS updated_at timestamptz NOT NULL DEFAULT now();
 -- Which campaign, ad or page brought the enquiry (summary line, no personal data).
 ALTER TABLE leads ADD COLUMN IF NOT EXISTS attribution text;
+-- Web 2.0: co zájemce chce (prohlídka/hovor, nebo jen informace) a ze které části webu přišel.
+ALTER TABLE leads ADD COLUMN IF NOT EXISTS intent text CHECK (intent IN ('meeting','info'));
+ALTER TABLE leads ADD COLUMN IF NOT EXISTS source text;
 CREATE INDEX IF NOT EXISTS leads_created ON leads(created_at DESC);
 CREATE TABLE IF NOT EXISTS media (
   id uuid PRIMARY KEY, filename text NOT NULL UNIQUE, original_name text NOT NULL,
@@ -96,6 +99,15 @@ CREATE TABLE IF NOT EXISTS audit_log (
 CREATE TABLE IF NOT EXISTS rate_limits (
   key text PRIMARY KEY, count integer NOT NULL DEFAULT 1, reset_at timestamptz NOT NULL
 );
+-- Web 2.0: odpovědi veřejných registrů (API KN) se drží 24 hodin, aby se šetřil denní limit klíče.
+CREATE TABLE IF NOT EXISTS api_cache (
+  key text PRIMARY KEY, body jsonb NOT NULL, expires_at timestamptz NOT NULL
+);
+DO $$ BEGIN
+  IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname='realty_app') THEN
+    GRANT SELECT,INSERT,UPDATE,DELETE ON api_cache TO realty_app;
+  END IF;
+END $$;
 CREATE TABLE IF NOT EXISTS website_content (
   id text PRIMARY KEY CHECK (id='main'), data jsonb NOT NULL DEFAULT '{}'::jsonb,
   version integer NOT NULL DEFAULT 1, updated_at timestamptz NOT NULL DEFAULT now()
@@ -110,7 +122,7 @@ GRANT realty_anon TO CURRENT_USER;
 GRANT USAGE ON SCHEMA public TO realty_anon;
 REVOKE ALL ON leads FROM realty_anon;
 GRANT INSERT (id, kind, name, email, phone, message, property_slug, property_type,
-  property_location, property_size, consent, attribution) ON leads TO realty_anon;
+  property_location, property_size, consent, attribution, intent, source) ON leads TO realty_anon;
 ALTER TABLE leads ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS realty_lead_insert ON leads;
 CREATE POLICY realty_lead_insert ON leads FOR INSERT TO realty_anon WITH CHECK (consent = true);

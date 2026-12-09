@@ -25,6 +25,7 @@ import { adminProperty, audit, saveProperty } from "./properties.server";
 import { leadSchema } from "./validation";
 import { notifyNewLead, sendLeadEmail } from "./lead-notify.server";
 import { sendMetaLead } from "./meta-capi.server";
+import { handleProverka } from "./proverka.server";
 import {
   loadNotifyConfig,
   notificationSettingsView,
@@ -86,7 +87,7 @@ const ip = (request: Request) =>
 
 async function photoReferences(db: Database, pathname: string) {
   const articleReferences = await hasArticleTable(db);
-  return db.query(
+  return db.query<{ kind: unknown; key: unknown }>(
     `SELECT 'listing' AS kind, NULL::text AS key FROM properties WHERE publication='published'
     AND (data->>'publishedAt')::date <= (now() AT TIME ZONE 'Europe/Prague')::date AND EXISTS
     (SELECT 1 FROM jsonb_array_elements(data->'images') image WHERE image->>'src'=$1)
@@ -203,6 +204,10 @@ export async function handleApi(request: Request, suppliedDb?: Database): Promis
         },
       });
     }
+    if (url.pathname.startsWith("/api/proverka")) {
+      const response = await handleProverka(db, request, url, ip(request));
+      if (response) return response;
+    }
     if (url.pathname === "/api/leads" && request.method === "POST") {
       await rateLimit(db, `lead:${ip(request)}`, 10, 600);
       const parsed = leadSchema.safeParse(await body(request));
@@ -219,8 +224,8 @@ export async function handleApi(request: Request, suppliedDb?: Database): Promis
       await db.transaction(async (tx) => {
         await tx.query("SET LOCAL ROLE realty_anon");
         await tx.query(
-          `INSERT INTO leads(id,kind,name,email,phone,message,property_slug,property_type,property_location,property_size,attribution,consent)
-          VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,true)`,
+          `INSERT INTO leads(id,kind,name,email,phone,message,property_slug,property_type,property_location,property_size,attribution,intent,source,consent)
+          VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,true)`,
           [
             randomUUID(),
             d.kind,
@@ -233,6 +238,8 @@ export async function handleApi(request: Request, suppliedDb?: Database): Promis
             d.property_location || null,
             d.property_size || null,
             d.attribution || null,
+            d.intent || null,
+            d.source || null,
           ],
         );
       });

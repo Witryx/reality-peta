@@ -162,10 +162,13 @@ export const leadSchema = z
     property_location: text(200).nullable().optional(),
     property_size: text(40).nullable().optional(),
     attribution: text(500).nullable().optional(),
+    // meeting = chce prohlídku nebo hovor, info = stačí informace.
+    intent: z.enum(["meeting", "info"]).nullable().optional(),
+    source: z.enum(["proverka", "tipar", "odhad"]).nullable().optional(),
     consent: z.literal(true),
     website: text(200).optional(),
     // Serverová kopie události pro Meta Conversions API; posílá se jen se souhlasem s marketingem.
-    meta_event: z.enum(["Contact", "Lead", "CompleteRegistration"]).optional(),
+    meta_event: z.enum(["Contact", "Lead", "CompleteRegistration", "Schedule"]).optional(),
     meta_event_id: text(64).optional(),
     meta_consent: z.boolean().optional(),
     meta_fbp: text(200).optional(),
